@@ -1,6 +1,6 @@
 [package]
 name = "rust-booster-mobile"
-version = "0.2.0"
+version = "0.1.0"
 description = "Rust Booster for Android and iPhone"
 authors = ["Aaditya Shah"]
 license = "MIT"

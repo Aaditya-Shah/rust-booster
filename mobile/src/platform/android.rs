@@ -24,7 +24,9 @@ fn with_env<R>(f: impl FnOnce(&mut JNIEnv, &JObject) -> jni::errors::Result<R>) 
     let ctx = ndk_context::android_context();
     let vm = unsafe { JavaVM::from_raw(ctx.vm().cast()) }.ok()?;
     let mut env = vm.attach_current_thread().ok()?;
-    let activity = unsafe { JObject::from_raw(ctx.context().cast()) };
+    // ndk-context holds the Application; the Activity is needed for its launch intent.
+    let raw = APP.get().map(|a| a.activity_as_ptr()).unwrap_or(ctx.context());
+    let activity = unsafe { JObject::from_raw(raw.cast()) };
     let r = env.with_local_frame(64, |env| f(env, &activity));
     if env.exception_check().unwrap_or(false) {
         let _ = env.exception_describe();

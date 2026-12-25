@@ -23,6 +23,6 @@ bundle() { # target platform dest
 bundle aarch64-apple-ios iPhoneOS "$OUT/device/Payload"
 bundle aarch64-apple-ios-sim iPhoneSimulator "$OUT/sim"
 codesign --force -s - "$OUT/sim/Rust Booster.app"   # Simulator accepts an ad-hoc signature
-(cd "$OUT/device" && zip -q -r -y "../RustBooster-$VERSION-ios-unsigned.ipa" Payload)
-(cd "$OUT/sim" && zip -q -r -y "../RustBooster-$VERSION-ios-simulator.zip" "Rust Booster.app")
+(cd "$OUT/device" && zip -q -r -y "../RustBooster-ios-unsigned.ipa" Payload)
+(cd "$OUT/sim" && zip -q -r -y "../RustBooster-ios-simulator.zip" "Rust Booster.app")
 ls -la "$OUT"/*.ipa "$OUT"/*.zip

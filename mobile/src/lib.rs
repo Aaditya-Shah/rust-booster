@@ -20,14 +20,26 @@ mod platform;
 pub const VERSION: &str = env!("CARGO_PKG_VERSION");
 
 fn options() -> eframe::NativeOptions {
-    eframe::NativeOptions {
+    #[allow(unused_mut)]
+    let mut o = eframe::NativeOptions {
         viewport: egui::ViewportBuilder::default()
             .with_title("Rust Booster")
             .with_app_id("rust-booster-mobile")
             // Phone-sized window for the desktop preview; ignored on phones.
             .with_inner_size([412.0, 892.0]),
         ..Default::default()
+    };
+    // Ask the GPU only for what it has. The iPhone Simulator, for one, offers
+    // less than wgpu's defaults, and asking for more stops the app at start.
+    #[cfg(target_os = "ios")]
+    if let eframe::egui_wgpu::WgpuSetup::CreateNew(c) = &mut o.wgpu_options.wgpu_setup {
+        c.device_descriptor = std::sync::Arc::new(|adapter| eframe::wgpu::DeviceDescriptor {
+            label: Some("Rust Booster"),
+            required_limits: adapter.limits(),
+            ..Default::default()
+        });
     }
+    o
 }
 
 /// Prints log lines to stderr (seen in Xcode, the Simulator console and terminals).
