@@ -13,7 +13,7 @@
 ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Linux%20%7C%20macOS-60a5fa)
 [![Stars](https://img.shields.io/github/stars/Aaditya-Shah/rust-booster?style=social)](https://github.com/Aaditya-Shah/rust-booster/stargazers)
 
-**🎉 Rust Booster 0.1.0 is out for Windows, Linux and macOS, and now for Android and iPhone too. [Get it here](https://github.com/Aaditya-Shah/rust-booster/releases/tag/v0.1.0).**
+**🎉 Rust Booster 0.2.0 is out for Windows, Linux and macOS, now with crash-safe restore, and there's an app for Android and iPhone too. [Get it here](https://github.com/Aaditya-Shah/rust-booster/releases/tag/v0.2.0).**
 
 [**Download**](#download) · [**Website**](https://skillaaditya.me/rust-booster/) · [**Features**](#features) · [**Screenshots**](#screenshots)
 
@@ -60,13 +60,13 @@
 
 ## Download
 
-| System | File (v0.1.0) | How to run |
+| System | File | How to run |
 |---|---|---|
 | **Windows 10/11** | [RustBooster-windows-x64.zip](https://github.com/Aaditya-Shah/rust-booster/releases/latest/download/RustBooster-windows-x64.zip) (3.4 MB) | Unzip and run `Rust Booster.exe`. If SmartScreen warns, choose *More info → Run anyway*. |
 | **Linux x64** | [RustBooster-linux-x64.tar.gz](https://github.com/Aaditya-Shah/rust-booster/releases/latest/download/RustBooster-linux-x64.tar.gz) (4.1 MB) | Extract, then run `./install.sh` (adds it to your app menu) or `./rust-booster`. |
 | **macOS 11+** | [RustBooster-macos-universal.dmg](https://github.com/Aaditya-Shah/rust-booster/releases/latest/download/RustBooster-macos-universal.dmg) (7.0 MB, Apple Silicon and Intel) | Drag to Applications. First launch: right-click → *Open* (the app isn't notarised yet). |
-| **Android 8+** | [RustBooster-android.apk](https://github.com/Aaditya-Shah/rust-booster/releases/latest/download/RustBooster-android.apk) (15 MB) | Open the APK on your phone and allow *Install unknown apps* when Android asks. |
-| **iPhone and iPad, iOS 15+** | [RustBooster-ios-unsigned.ipa](https://github.com/Aaditya-Shah/rust-booster/releases/latest/download/RustBooster-ios-unsigned.ipa) (4 MB) | Not on the App Store yet, and iOS only installs signed apps. Sideload it with [AltStore](https://altstore.io) or [Sideloadly](https://sideloadly.io) and your own Apple ID (a free ID needs re-signing every 7 days), or sign it with an Apple Developer account. |
+| **Android 8+** | [RustBooster-android.apk](https://github.com/Aaditya-Shah/rust-booster/releases/download/v0.1.0/RustBooster-android.apk) (15 MB) | Open the APK on your phone and allow *Install unknown apps* when Android asks. |
+| **iPhone and iPad, iOS 15+** | [RustBooster-ios-unsigned.ipa](https://github.com/Aaditya-Shah/rust-booster/releases/download/v0.1.0/RustBooster-ios-unsigned.ipa) (4 MB) | Not on the App Store yet, and iOS only installs signed apps. Sideload it with [AltStore](https://altstore.io) or [Sideloadly](https://sideloadly.io) and your own Apple ID (a free ID needs re-signing every 7 days), or sign it with an Apple Developer account. |
 
 All versions are on the [Releases page](https://github.com/Aaditya-Shah/rust-booster/releases). Every commit is also built by [GitHub Actions](https://github.com/Aaditya-Shah/rust-booster/actions).
 
@@ -126,7 +126,7 @@ Needs Rust 1.85 or newer. No extra system libraries are needed to build on Linux
 
 ## What's new
 
-**0.2.0:** crash-safe restore. If Rust Booster closes unexpectedly during a boost, it undoes the boost the next time it starts.
+**0.2.0 (Dec 25, 2026):** crash-safe restore. If Rust Booster closes unexpectedly during a boost, it undoes the boost the next time it starts.
 
 **Phones (Dec 25, 2026):** Android app (APK) and iPhone app (unsigned .ipa), with live monitor, games list, game mode, latency test and storage.
 
