@@ -13,7 +13,7 @@
 ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Linux%20%7C%20macOS-60a5fa)
 [![Stars](https://img.shields.io/github/stars/Aaditya-Shah/rust-booster?style=social)](https://github.com/Aaditya-Shah/rust-booster/stargazers)
 
-[**Download**](#download) · [**Website**](https://aaditya-shah.github.io/rust-booster/) · [**Features**](#features) · [**Screenshots**](#screenshots)
+[**Download**](#download) · [**Website**](https://skillaaditya.me/rust-booster/) · [**Features**](#features) · [**Screenshots**](#screenshots)
 
 <img src="docs/screenshots/dashboard.png" alt="Rust Booster dashboard" width="900">
 
