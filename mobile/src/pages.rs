@@ -277,7 +277,7 @@ impl MobileApp {
             for (i, st) in steps.iter().enumerate() {
                 ui.horizontal_top(|ui| {
                     widgets::badge(ui, &format!("{}", i + 1), pal.a);
-                    ui.label(RichText::new(*st).color(TEXT));
+                    ui.add(egui::Label::new(RichText::new(*st).color(TEXT)).wrap());
                 });
             }
             ui.add_space(8.0);
