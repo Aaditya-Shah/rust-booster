@@ -14,6 +14,13 @@ xcrun simctl boot "$DEV" || true
 xcrun simctl bootstatus "$DEV" -b
 xcrun simctl status_bar "$DEV" override --time 9:41 --batteryState charged --batteryLevel 100 --cellularBars 4 --wifiBars 3 || true
 xcrun simctl install "$DEV" "$APP"
+# First launch with the app's own output captured, to catch start-up errors.
+export SIMCTL_CHILD_RUST_BACKTRACE=1 SIMCTL_CHILD_RUST_LOG=info
+xcrun simctl launch --console-pty "$DEV" "$ID" --demo --page=home > "$SHOTS/ios-console.txt" 2>&1 &
+CPID=$!
+sleep 12
+kill $CPID 2>/dev/null || true
+echo "--- app output ---"; cat "$SHOTS/ios-console.txt"; echo "------------------"
 for p in home games boost network more; do
   xcrun simctl terminate "$DEV" "$ID" 2>/dev/null || true
   xcrun simctl launch "$DEV" "$ID" --demo "--page=$p"

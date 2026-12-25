@@ -51,7 +51,7 @@ jobs:
       - uses: actions/upload-artifact@v4
         with:
           name: RustBooster-android
-          path: mobile/build/android/*.apk
+          path: mobile/build/android/RustBooster-*.apk
 
   android-test:
     needs: android
@@ -76,7 +76,7 @@ jobs:
           profile: pixel_6
           emulator-options: -no-window -gpu swiftshader_indirect -no-snapshot -noaudio -no-boot-anim
           disable-animations: true
-          script: mobile/android/screenshots.sh apk/*.apk shots
+          script: mobile/android/screenshots.sh "$(ls apk/RustBooster-*.apk | head -1)" shots
       - uses: actions/upload-artifact@v4
         if: always()
         with:

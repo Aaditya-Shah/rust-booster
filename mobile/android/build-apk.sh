@@ -31,5 +31,5 @@ fi
 "$BT/apksigner" sign --ks "$KEYSTORE" --ks-pass "pass:$KEYSTORE_PASS" --ks-key-alias "$KEY_ALIAS" \
   --out "$OUT/RustBooster-$VERSION-android.apk" "$OUT/aligned.apk"
 "$BT/apksigner" verify "$OUT/RustBooster-$VERSION-android.apk"
-rm -f "$OUT/throwaway.jks"
+rm -f "$OUT/throwaway.jks" "$OUT/unsigned.apk" "$OUT/aligned.apk"
 ls -la "$OUT"/*.apk
