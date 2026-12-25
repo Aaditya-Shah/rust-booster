@@ -30,8 +30,28 @@ fn options() -> eframe::NativeOptions {
     }
 }
 
+/// Prints log lines to stderr (seen in Xcode, the Simulator console and terminals).
+#[cfg(not(target_os = "android"))]
+struct StderrLog;
+
+#[cfg(not(target_os = "android"))]
+impl log::Log for StderrLog {
+    fn enabled(&self, m: &log::Metadata) -> bool {
+        m.level() <= log::Level::Warn || (m.level() <= log::Level::Info && (m.target().starts_with("eframe") || m.target().starts_with("egui")))
+    }
+    fn log(&self, r: &log::Record) {
+        if self.enabled(r.metadata()) {
+            eprintln!("[{}] {}: {}", r.level(), r.target(), r.args());
+        }
+    }
+    fn flush(&self) {}
+}
+
 #[cfg(not(target_os = "android"))]
 pub fn run_native() -> eframe::Result {
+    static LOGGER: StderrLog = StderrLog;
+    let _ = log::set_logger(&LOGGER).map(|()| log::set_max_level(log::LevelFilter::Info));
+    std::panic::set_hook(Box::new(|p| eprintln!("Rust Booster panicked: {p}")));
     eframe::run_native("Rust Booster", options(), Box::new(|cc| Ok(Box::new(app::MobileApp::new(cc)))))
 }
 
