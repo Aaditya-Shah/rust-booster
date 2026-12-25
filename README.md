@@ -33,7 +33,7 @@
 | | |
 |---|---|
 | 🎮 **Game library** | Finds games from Steam, Epic Games, GOG and Heroic, plus anything you add. Favourites, search, filters, play stats. |
-| ⚡ **One-click boost** | Per-game profiles: close chosen apps, high CPU priority, performance power mode, memory clean-up, DNS flush, Feral GameMode on Linux. Ends and restores itself when the game closes. |
+| ⚡ **One-click boost** | Per-game profiles: close chosen apps, high CPU priority, performance power mode, memory clean-up, DNS flush, Feral GameMode on Linux. Ends and restores itself when the game closes, and even recovers after a crash or power cut. |
 | 📈 **Live monitor** | CPU per core, memory, GPU load, temperatures, disks and network, with smooth live charts and a health score. |
 | 🧩 **Processes** | Search, sort, change priority or end any process. System processes are protected from boosts. |
 | 🧹 **Memory clean-up** | Working-set trim on Windows, page-cache drop on Linux, `purge` on macOS. |
@@ -107,6 +107,7 @@ The app says plainly inside which of these your phone allows. Screenshots use ma
 ## Safety
 
 - Rust Booster saves the old value before every tweak and restores it on undo.
+- **Crash-safe restore:** a running boost is saved to disk, so if Rust Booster or your PC crashes mid-game, the next launch puts your power mode back and offers to reopen the apps it closed.
 - It only closes apps on your list, never system processes.
 - Anything that needs admin or root asks inside the app first, then your system shows its own UAC or password prompt.
 - It makes no network connections except the latency check you start yourself.
@@ -124,6 +125,8 @@ The phone app lives in [`mobile/`](mobile) and is built by the *Mobile* workflow
 Needs Rust 1.85 or newer. No extra system libraries are needed to build on Linux. Run with `--demo` to see the app with made-up data.
 
 ## What's new
+
+**0.2.0:** crash-safe restore. If Rust Booster closes unexpectedly during a boost, it undoes the boost the next time it starts.
 
 **Phones (Dec 25, 2026):** Android app (APK) and iPhone app (unsigned .ipa), with live monitor, games list, game mode, latency test and storage.
 

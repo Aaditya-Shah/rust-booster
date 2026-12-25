@@ -102,6 +102,7 @@ pub enum Job {
     TweakApplied(String, Result<AppliedTweak, String>),
     TweakUndone(String, Result<(), String>),
     MemCleaned(Result<String, String>, u64),
+    Recovered(Report, Vec<boost::ClosedApp>),
 }
 
 #[derive(Clone)]
@@ -115,6 +116,7 @@ pub enum Confirm {
     FlushDns,
     RemoveGame(String),
     ResetAll,
+    ReopenApps(Vec<boost::ClosedApp>),
 }
 
 pub struct Toast {
@@ -235,6 +237,13 @@ impl RustBooster {
         } else {
             if app.cfg.settings.auto_scan_on_start {
                 app.scan_games();
+            }
+            if let Some(left) = boost::take_leftover() {
+                app.restoring = true;
+                app.spawn(move || {
+                    let closed: Vec<boost::ClosedApp> = left.closed.iter().filter(|c| c.exe.is_some()).cloned().collect();
+                    Job::Recovered(boost::recover(left), closed)
+                });
             }
         }
         app.refresh_tweaks();
@@ -451,6 +460,7 @@ impl RustBooster {
                     self.cfg.apps_closed += closed;
                     self.cfg.memory_freed_mb += freed;
                     let name = s.game.as_ref().map(|g| g.name.clone());
+                    boost::persist(&s);
                     self.session = Some(s);
                     let msg = match name {
                         Some(n) if !errors => format!("Boost on. Enjoy {n}!"),
@@ -462,10 +472,29 @@ impl RustBooster {
                 }
                 Job::Restored(rep) => {
                     self.restoring = false;
+                    if !rep.iter().any(|(k, _)| *k == LogKind::Error) {
+                        boost::clear_persisted();
+                    }
                     for (k, t) in rep {
                         self.cfg.log(k, t);
                     }
                     self.toast(LogKind::Undo, "Boost ended and your settings are restored.");
+                    self.cfg.save();
+                }
+                Job::Recovered(rep, closed) => {
+                    self.restoring = false;
+                    let ok = !rep.iter().any(|(k, _)| *k == LogKind::Error);
+                    for (k, t) in rep {
+                        self.cfg.log(k, t);
+                    }
+                    if ok {
+                        self.toast(LogKind::Undo, "Rust Booster closed unexpectedly during a boost last time. Your power mode is back.");
+                    } else {
+                        self.toast(LogKind::Error, "Rust Booster couldn't fully undo the boost left from last time. See Activity.");
+                    }
+                    if !closed.is_empty() {
+                        self.confirm = Some(Confirm::ReopenApps(closed));
+                    }
                     self.cfg.save();
                 }
                 Job::Log(k, t) => self.cfg.log(k, t),
@@ -561,10 +590,16 @@ impl RustBooster {
         }
         self.ticks_seen = self.snap.seq;
         let mut rep = Vec::new();
+        let before = self.session.as_ref().map(|s| (s.game_seen, s.boosted_pids.len()));
         let ended = match self.session.as_mut() {
             Some(s) => boost::watch(s, &self.snap.processes, &mut rep),
             None => false,
         };
+        if let Some(s) = &self.session {
+            if before != Some((s.game_seen, s.boosted_pids.len())) {
+                boost::persist(s);
+            }
+        }
         for (k, t) in rep {
             self.cfg.log(k, t);
         }
@@ -576,6 +611,7 @@ impl RustBooster {
                 self.end_boost();
             } else if let Some(s) = self.session.as_mut() {
                 s.game = None;
+                boost::persist(s);
                 self.toast(LogKind::Info, format!("{name} closed. The boost stays on until you end it."));
             }
         }
@@ -808,6 +844,15 @@ impl RustBooster {
                 let name = self.cfg.games.iter().find(|g| &g.id == id).map(|g| g.name.clone()).unwrap_or_default();
                 (format!("Remove {name}?"), "It's only removed from Rust Booster's library. The game itself stays installed.".into(), "Remove".into(), true)
             }
+            Confirm::ReopenApps(apps) => (
+                "Reopen the apps the boost closed?".into(),
+                format!(
+                    "Last time, these apps were closed for a boost before Rust Booster closed unexpectedly:\n\n{}",
+                    apps.iter().map(|a| format!("•  {}", a.name)).collect::<Vec<_>>().join("\n")
+                ),
+                format!("{}  Reopen them", ic::ARROW_COUNTER_CLOCKWISE),
+                false,
+            ),
             Confirm::ResetAll => (
                 "Reset Rust Booster?".into(),
                 "This clears your library, profiles, settings and activity log. Tweaks that are still applied stay applied, so undo them first if you want them gone.".into(),
@@ -865,6 +910,17 @@ impl RustBooster {
                     self.cfg.games.retain(|g| g.id != id);
                     self.cfg.profiles.remove(&id);
                     self.cfg.save();
+                }
+                Confirm::ReopenApps(apps) => {
+                    let mut n = 0;
+                    for a in &apps {
+                        if let Some(exe) = &a.exe {
+                            if platform::launch_exe(exe, false).is_ok() {
+                                n += 1;
+                            }
+                        }
+                    }
+                    self.log_toast(LogKind::Undo, format!("Reopened {n} app(s) that the last boost closed."));
                 }
                 Confirm::ResetAll => {
                     let log_keep = Vec::new();
@@ -989,7 +1045,11 @@ impl eframe::App for RustBooster {
             return;
         }
         if let Some(s) = self.session.take() {
-            for (k, t) in boost::restore(s) {
+            let rep = boost::restore(s);
+            if !rep.iter().any(|(k, _)| *k == LogKind::Error) {
+                boost::clear_persisted();
+            }
+            for (k, t) in rep {
                 self.cfg.log(k, t);
             }
         }

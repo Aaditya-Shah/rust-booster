@@ -6,13 +6,13 @@ use crate::monitor::ProcInfo;
 use crate::platform::{self, Priority};
 use std::path::PathBuf;
 
-#[derive(Clone, Debug)]
+#[derive(Clone, Debug, serde::Serialize, serde::Deserialize)]
 pub struct ClosedApp {
     pub name: String,
     pub exe: Option<PathBuf>,
 }
 
-#[derive(Clone, Debug)]
+#[derive(Clone, Debug, serde::Serialize, serde::Deserialize)]
 pub struct BoostSession {
     pub game: Option<Game>,
     pub profile: BoostProfile,
@@ -326,5 +326,69 @@ pub fn restore(s: BoostSession) -> Report {
     }
     let mins = (crate::config::now() - s.started).max(0) / 60;
     rep.push((LogKind::Undo, format!("Boost ended after {mins} min. Everything it changed is back.")));
+    rep
+}
+
+// ---- Crash-safe restore ------------------------------------------------------
+
+fn session_file() -> PathBuf {
+    crate::config::config_dir().join("active-boost.json")
+}
+
+/// Saves the running boost so it can be undone even if Rust Booster crashes.
+pub fn persist(s: &BoostSession) {
+    if crate::demo::enabled() {
+        return;
+    }
+    let dir = crate::config::config_dir();
+    let _ = std::fs::create_dir_all(&dir);
+    if let Ok(json) = serde_json::to_string(s) {
+        let tmp = dir.join("active-boost.json.tmp");
+        if std::fs::write(&tmp, json).is_ok() {
+            let _ = std::fs::rename(&tmp, session_file());
+        }
+    }
+}
+
+/// Forgets the saved boost once everything has been restored.
+pub fn clear_persisted() {
+    let _ = std::fs::remove_file(session_file());
+}
+
+/// A boost left behind by a crash or power cut, if any.
+pub fn take_leftover() -> Option<BoostSession> {
+    if crate::demo::enabled() {
+        return None;
+    }
+    let text = std::fs::read_to_string(session_file()).ok()?;
+    match serde_json::from_str::<BoostSession>(&text) {
+        Ok(s) => Some(s),
+        Err(_) => {
+            clear_persisted();
+            None
+        }
+    }
+}
+
+/// Undoes a boost left by a crash. Closed apps are not reopened here; the app asks first.
+pub fn recover(mut s: BoostSession) -> Report {
+    s.profile.relaunch_closed_apps = false;
+    s.boosted_pids.clear(); // those processes are gone or reused after a crash
+    let mut rep: Report = vec![(LogKind::Warning, format!(
+        "Rust Booster closed unexpectedly during a boost on {}. Undoing it now.",
+        crate::config::fmt_time(s.started)
+    ))];
+    if s.prev_power.is_none() {
+        rep.push((LogKind::Info, "The boost hadn't changed your power mode, so there was nothing to put back.".into()));
+    }
+    let mut r = restore(s);
+    // restore() always ends with a summary line meant for a normal end; drop it here
+    r.retain(|(_, t)| !t.starts_with("Boost ended after") && !t.contains("left closed"));
+    rep.extend(r);
+    // Clear the file either way, so one failed undo doesn't repeat at every launch.
+    clear_persisted();
+    if !rep.iter().any(|(k, _)| *k == LogKind::Error) {
+        rep.push((LogKind::Undo, "Recovered from the unexpected close. Your settings are back.".into()));
+    }
     rep
 }
