@@ -1,0 +1,13 @@
+--------- beginning of main
+I/RustBooster( 4863): rust_booster_mobile::platform::android: launch extra demo: Some("1")
+I/RustBooster( 4863): rust_booster_mobile::platform::android: launch extra page: Some("home")
+I/RustBooster( 5175): rust_booster_mobile::platform::android: launch extra demo: Some("1")
+I/RustBooster( 5175): rust_booster_mobile::platform::android: launch extra page: Some("games")
+I/RustBooster( 5445): rust_booster_mobile::platform::android: launch extra demo: Some("1")
+I/RustBooster( 5445): rust_booster_mobile::platform::android: launch extra page: Some("boost")
+I/RustBooster( 5693): rust_booster_mobile::platform::android: launch extra demo: Some("1")
+I/RustBooster( 5693): rust_booster_mobile::platform::android: launch extra page: Some("network")
+I/RustBooster( 5868): rust_booster_mobile::platform::android: launch extra demo: Some("1")
+I/RustBooster( 5868): rust_booster_mobile::platform::android: launch extra page: Some("more")
+I/RustBooster( 6004): rust_booster_mobile::platform::android: launch extra demo: None
+I/RustBooster( 6004): rust_booster_mobile::platform::android: launch extra page: None

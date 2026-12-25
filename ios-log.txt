@@ -1,0 +1,1004 @@
+getpwuid_r did not find a match for uid 501
+Timestamp               Ty Process[PID:TID]
+2026-12-25 16:13:54.099 Df rust-booster-mobile[11480:9547] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-25 16:13:54.099 Df rust-booster-mobile[11480:9551] [com.apple.xpc:connection] [0x103605510] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2026-12-25 16:13:54.102 Df rust-booster-mobile[11480:9551] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-25 16:13:54.102 Df rust-booster-mobile[11480:9551] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-25 16:13:54.103 Df rust-booster-mobile[11480:9551] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x60000210ab70>
+2026-12-25 16:13:54.103 Df rust-booster-mobile[11480:9551] [com.apple.runningboard:connection] Initializing connection
+2026-12-25 16:13:54.103 Df rust-booster-mobile[11480:9551] [com.apple.runningboard:process] Removing all cached process handles
+2026-12-25 16:13:54.103 Df rust-booster-mobile[11480:9547] [com.apple.BoardServices:XPCErrors] [C:1] Alloc com.apple.frontboard.systemappservices
+2026-12-25 16:13:54.104 Df rust-booster-mobile[11480:9551] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
+2026-12-25 16:13:54.105 Df rust-booster-mobile[11480:9551] [com.apple.xpc:connection] [0x103505b00] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-25 16:13:54.105 Df rust-booster-mobile[11480:9547] [com.apple.xpc:connection] [0x103606240] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 16:13:54.108 Df rust-booster-mobile[11480:9552] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
+2026-12-25 16:13:54.122 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:Application] Deactivation reason added: 10; deactivation reasons: 0 -> 1024; animating application lifecycle event: 0
+2026-12-25 16:13:54.122 Df rust-booster-mobile[11480:9547] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.open
+2026-12-25 16:13:54.123 Df rust-booster-mobile[11480:9547] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.workspace-service
+2026-12-25 16:13:54.124 Df rust-booster-mobile[11480:9547] [com.apple.FrontBoard:Common] FBSWorkspace registering source: com.apple.frontboard.systemappservices
+2026-12-25 16:13:54.125 Df rust-booster-mobile[11480:9552] [com.apple.runningboard:connection] Handshake succeeded
+2026-12-25 16:13:54.125 Df rust-booster-mobile[11480:9552] [com.apple.runningboard:connection] Identity resolved as app<com.aadityashah.rustbooster((null))>
+2026-12-25 16:13:54.128 Df rust-booster-mobile[11480:9547] [com.apple.FrontBoard:Common] FBSWorkspace connected to endpoint : <BSServiceConnectionEndpoint: 0x60000020d5c0; target: com.apple.frontboard.systemappservices; service: com.apple.frontboard.workspace-service>
+2026-12-25 16:13:54.128 Df rust-booster-mobile[11480:9547] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x600003000480 com.apple.frontboard.systemappservices> attempting immediate handshake from activate
+2026-12-25 16:13:54.130 Df rust-booster-mobile[11480:9547] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x600003000480 com.apple.frontboard.systemappservices> sent handshake
+2026-12-25 16:13:54.131 Df rust-booster-mobile[11480:9547] [com.apple.runningboard:general] Added observer for process assertions expiration warning: <_RBSExpirationWarningClient: 0x60000020f340>
+2026-12-25 16:13:54.138 Df rust-booster-mobile[11480:9551] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x60000210ab70>
+2026-12-25 16:13:54.139 Df rust-booster-mobile[11480:9551] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x60000170d440>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 639 (elapsed = 0).
+2026-12-25 16:13:54.139 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UIApplicationSceneKeyboardSettings on FBSSceneSettings
+2026-12-25 16:13:54.141 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneOcclusionSettings> on FBSSceneSettings
+2026-12-25 16:13:54.142 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneInterfaceProtectionSettings> on FBSSceneSettings
+2026-12-25 16:13:54.142 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferencesHostSettingsExtension on FBSSceneSettings
+2026-12-25 16:13:54.144 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneSafeAreaSettingsExtension on FBSSceneSettings
+2026-12-25 16:13:54.145 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x103706a80> for initial
+2026-12-25 16:13:54.145 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x103706a80> for CADisplay KVO
+2026-12-25 16:13:54.146 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferenceClientSettingsExtension on FBSSceneClientSettings
+2026-12-25 16:13:54.146 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UIHomeAffordanceHostSceneSettings> on FBSSceneSettings
+2026-12-25 16:13:54.147 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISystemShellSceneHostingEnvironmentSettings on FBSSceneSettings
+2026-12-25 16:13:54.147 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneRenderingEnvironmentSettings on FBSSceneSettings
+2026-12-25 16:13:54.148 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneRenderingEnvironmentClientSettings> on FBSSceneClientSettings
+2026-12-25 16:13:54.148 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneTransitioningHostSettings> on FBSSceneSettings
+2026-12-25 16:13:54.148 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneFocusSystemSettings> on FBSSceneSettings
+2026-12-25 16:13:54.148 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationSettingsExtension on FBSSceneSettings
+2026-12-25 16:13:54.148 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationClientSettingsExtension on FBSSceneClientSettings
+2026-12-25 16:13:54.148 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneWindowingControlClientSettings on FBSSceneClientSettings
+2026-12-25 16:13:54.148 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingContentSizePreferenceClientSettings> on FBSSceneClientSettings
+2026-12-25 16:13:54.148 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneHostingTraitCollectionPropagationSettings on FBSSceneSettings
+2026-12-25 16:13:54.149 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationSettings> on FBSSceneSettings
+2026-12-25 16:13:54.149 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationClientSettings> on FBSSceneClientSettings
+2026-12-25 16:13:54.149 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingEventDeferringSettings> on FBSSceneSettings
+2026-12-25 16:13:54.149 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneSettings
+2026-12-25 16:13:54.149 Df rust-booster-mobile[11480:9547] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 1, category name = (null)
+2026-12-25 16:13:54.150 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneClientSettings
+2026-12-25 16:13:54.150 Df rust-booster-mobile[11480:9547] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 0, category name = (null)
+2026-12-25 16:13:54.150 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingViewControllerPreferencePropagationClientSettings> on FBSSceneClientSettings
+2026-12-25 16:13:54.150 Df rust-booster-mobile[11480:9551] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneZoomTransitionSettings> on FBSSceneSettings
+2026-12-25 16:13:54.150 Df rust-booster-mobile[11480:9556] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneSettingsCore on FBSSceneSettings
+2026-12-25 16:13:54.151 Df rust-booster-mobile[11480:9556] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneClientSettingsCore on FBSSceneClientSettings
+2026-12-25 16:13:54.164 A  rust-booster-mobile[11480:9552] (RunningBoardServices) didChangeInheritances
+2026-12-25 16:13:54.182 Df rust-booster-mobile[11480:9556] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneSettings setting counterpart class: UIApplicationSceneSettings
+2026-12-25 16:13:54.182 Df rust-booster-mobile[11480:9556] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneClientSettings setting counterpart class: UIApplicationSceneClientSettings
+2026-12-25 16:13:54.183 Df rust-booster-mobile[11480:9547] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
+2026-12-25 16:13:54.183 Df rust-booster-mobile[11480:9556] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneTransitionContextCore on FBSSceneTransitionContext
+2026-12-25 16:13:54.186 Df rust-booster-mobile[11480:9547] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-25 16:13:54.186 Df rust-booster-mobile[11480:9547] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-25 16:13:54.186 Df rust-booster-mobile[11480:9547] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-25 16:13:54.188 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:UpdateScheduler] Selected display: name=LCD (PurpleMain), id=1
+2026-12-25 16:13:54.190 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: Persistent SceneSession Map Update, expirationHandler: <__NSGlobalBlock__: 0x1e61729e0>
+2026-12-25 16:13:54.190 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x60000210ab70>
+2026-12-25 16:13:54.190 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x60000210ab70>
+2026-12-25 16:13:54.190 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001715100>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 639 (elapsed = 0).
+2026-12-25 16:13:54.190 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:Application] Deactivation reason added: 5; deactivation reasons: 1024 -> 1056; animating application lifecycle event: 1
+2026-12-25 16:13:54.191 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103506260> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:13:54.191 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <UIWindowScene: 0x103506260> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:13:54.192 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103506260> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:13:54.192 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x600002910fc0>; with scene: <UIWindowScene: 0x103506260>
+2026-12-25 16:13:54.193 Df rust-booster-mobile[11480:9547] [com.apple.BacklightServices:scenes] 0x600000c0e520 setDelegate:<0x600000c0e160 _UIBacklightEnvironment> hasDelegate:YES for environment:sceneID:com.aadityashah.rustbooster-default
+2026-12-25 16:13:54.194 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103506260> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:13:54.194 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:EventDeferring] [0x600002911b20] Initialized with scene: <UIWindowScene: 0x103506260>; behavior: <_UIEventDeferringBehavior_iOS: 0x6000002013c0>; availableForProcess: 1, systemShellManagesKeyboardFocus: 1
+2026-12-25 16:13:54.198 Df rust-booster-mobile[11480:9547] [com.apple.BoardServices:XPCErrors] [C:2] Alloc com.apple.backboard.hid-services.xpc
+2026-12-25 16:13:54.199 Df rust-booster-mobile[11480:9547] [com.apple.xpc:connection] [0x10360a780] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 16:13:54.215 Df rust-booster-mobile[11480:9547] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x600002600f00; process scope; status: target> was:none
+2026-12-25 16:13:54.215 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to LastOneWins
+2026-12-25 16:13:54.215 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:KeyWindow] Scene target of keyboard event deferring environment did change: 1; scene: UIWindowScene: 0x103506260; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:13:54.215 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:EventDeferring] [0x600002911b20] Scene target of event deferring environments did update: scene: 0x103506260; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-25 16:13:54.215 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x103506260; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:13:54.215 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:KeyWindow] Stack[KeyWindow] 0x600000c0f510: Taking no further action for migration from LastOneWins -> SystemShellManaged as there are no scenes
+2026-12-25 16:13:54.215 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to SystemShellManaged
+2026-12-25 16:13:54.215 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:KeyWindow] Key window needs update: 0; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x103506260; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x0; reason: UIWindowScene: 0x103506260: Window scene became target of keyboard environment
+2026-12-25 16:13:54.215 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103506260> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:13:54.216 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103506260> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:13:54.216 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103506260> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:13:54.217 F  rust-booster-mobile[11480:9547] [com.apple.runtime-issues:UIKit App Config] `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+2026-12-25 16:13:54.217 A  rust-booster-mobile[11480:9547] (libsystem_trace.dylib) Activity for state dumps
+2026-12-25 16:13:54.217 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103506260> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:13:54.217 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:13:54.218 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:Application] Ignoring already applied deactivation reason: 5; deactivation reasons: 1056
+2026-12-25 16:13:54.218 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:Application] Deactivation reason added: 11; deactivation reasons: 1056 -> 3104; animating application lifecycle event: 1
+2026-12-25 16:13:54.218 Df rust-booster-mobile[11480:9547] [com.apple.KeyboardArbiter:Client] startConnection
+2026-12-25 16:13:54.232 Df rust-booster-mobile[11480:9547] [com.apple.xpc:connection] [0x103609130] activating connection: mach=true listener=false peer=false name=com.apple.UIKit.KeyboardManagement.hosted
+2026-12-25 16:13:54.245 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:Application] Deactivation reason removed: 10; deactivation reasons: 3104 -> 2080; animating application lifecycle event: 1
+2026-12-25 16:13:54.246 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:Application] Deactivation reason added: 12; deactivation reasons: 2080 -> 6176; animating application lifecycle event: 1
+2026-12-25 16:13:54.246 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:Application] Deactivation reason removed: 11; deactivation reasons: 6176 -> 4128; animating application lifecycle event: 1
+2026-12-25 16:13:54.248 Df rust-booster-mobile[11480:9547] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneIntelligenceSupportSettings> on FBSSceneSettings
+2026-12-25 16:13:54.255 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103506260> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:13:54.266 Df rust-booster-mobile[11480:9547] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:1 [D5AC283B-B392-41CB-AD8C-47766EF9980D] (reporting strategy default)>
+2026-12-25 16:13:54.266 Df rust-booster-mobile[11480:9547] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:2 [3E196BE2-6A61-4B4C-8586-948049EEFB42] (reporting strategy default)>
+2026-12-25 16:13:54.266 Df rust-booster-mobile[11480:9547] [com.apple.network:activity] Set activity <nw_activity 50:1 [D5AC283B-B392-41CB-AD8C-47766EF9980D] (reporting strategy default)> as the global parent
+2026-12-25 16:13:54.266 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 1
+2026-12-25 16:13:54.267 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:BackgroundTask] Ending task with identifier 1 and description: <_UIBackgroundTaskInfo: 0x60000170d440>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 639 (elapsed = 0), _expireHandler: (null)
+2026-12-25 16:13:54.267 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x60000210ab70> (used by background task with identifier 1: <_UIBackgroundTaskInfo: 0x60000170d440>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 639 (elapsed = 0))
+2026-12-25 16:13:54.267 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:EventBus] Event Timing Profile for Touch: not found, path="/System/Library/EventTimingProfiles/Sim.Touch.plist"
+2026-12-25 16:13:54.267 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:EventBus] Event Timing Profile for Pencil: not found, path="/System/Library/EventTimingProfiles/Sim.Pencil.plist"
+2026-12-25 16:13:54.268 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:13:54.269 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103506260> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:13:54.269 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103506260> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:13:54.270 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:13:54.270 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:Application] Deactivation reason removed: 12; deactivation reasons: 4128 -> 32; animating application lifecycle event: 1
+2026-12-25 16:13:54.270 Df rust-booster-mobile[11480:9547] [com.apple.KeyboardArbiter:Client] Send setDeactivating: N (-DeactivationReason:SuspendedEventsOnly)
+2026-12-25 16:13:54.270 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:Application] Deactivation reason removed: 5; deactivation reasons: 32 -> 0; animating application lifecycle event: 0
+2026-12-25 16:13:54.270 A  rust-booster-mobile[11480:9553] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-12-25 16:13:54.273 Df rust-booster-mobile[11480:9552] [com.apple.BackBoard:EventDelivery] BKSHIDEventObserver - connection activation
+2026-12-25 16:13:54.281 Df rust-booster-mobile[11480:9557] [com.apple.UIIntelligenceSupport:xpc] establishing connection to agent
+2026-12-25 16:13:54.293 Df rust-booster-mobile[11480:9557] [com.apple.xpc:session] [0x600002109720] Session created.
+2026-12-25 16:13:54.294 Df rust-booster-mobile[11480:9557] [com.apple.xpc:session] [0x600002109720] Session created from connection [0x1037097d0]
+2026-12-25 16:13:54.303 Df rust-booster-mobile[11480:9557] [com.apple.xpc:connection] [0x1037097d0] activating connection: mach=true listener=false peer=false name=com.apple.uiintelligencesupport.agent
+2026-12-25 16:13:54.318 A  rust-booster-mobile[11480:9552] (RunningBoardServices) didChangeInheritances
+2026-12-25 16:13:54.318 Df rust-booster-mobile[11480:9557] [com.apple.xpc:session] [0x600002109720] Session activated
+2026-12-25 16:13:54.339 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:Orientation] <UIWindowScene: 0x103506260> (48CE1486-6B23-41F0-8DD5-447726EC14B1) Scene updated orientation preferences: none -> ( Pu )
+2026-12-25 16:13:54.341 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:KeyWindow] Key window API is scene-level: YES
+2026-12-25 16:13:54.341 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:KeyWindow] UIWindowScene: 0x103506260: Window became key in scene: WinitUIWindow: 0x10370b030; contextId: 0xFF6357E8: reason: UIWindowScene: 0x103506260: Window requested to become key in scene: 0x10370b030
+2026-12-25 16:13:54.341 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x103506260; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x10370b030; reason: UIWindowScene: 0x103506260: Window requested to become key in scene: 0x10370b030
+2026-12-25 16:13:54.341 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:KeyWindow] Window did become application key: WinitUIWindow: 0x10370b030; contextId: 0xFF6357E8; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:13:54.342 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:EventDeferring] [0x600002911b20] Begin local event deferring requested for token: 0x600002605440; environments: 1; reason: UIWindowScene: 0x103506260: Begin event deferring in keyboardFocus for window: 0x10370b030
+2026-12-25 16:13:54.350 Df rust-booster-mobile[11480:9559] [com.apple.BackBoard:EventDelivery] BKSHIDEventDeliveryManager - connection activation
+2026-12-25 16:13:54.384 Df rust-booster-mobile[11480:9547] [com.apple.xpc:connection] [0x10370d230] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-12-25 16:13:54.387 Df rust-booster-mobile[11480:9547] [com.apple.xpc:connection] [0x103509050] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-12-25 16:13:54.387 Df rust-booster-mobile[11480:9547] [com.apple.xpc:connection] [0x103509180] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-12-25 16:13:54.422 Df rust-booster-mobile[11480:9557] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x600002600f00; token: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default; status: ancestor> was:target
+2026-12-25 16:13:54.468 E  rust-booster-mobile[11480:9547] (libCoreFSCache.dylib) fopen failed for data file: errno = 2 (No such file or directory)
+2026-12-25 16:13:54.468 E  rust-booster-mobile[11480:9547] (libCoreFSCache.dylib) Errors found! Invalidating cache...
+2026-12-25 16:13:54.469 Df rust-booster-mobile[11480:9547] [com.apple.xpc:connection] [0x103510e40] activating connection: mach=false listener=false peer=false name=com.apple.MTLCompilerService
+2026-12-25 16:13:54.711 Df rust-booster-mobile[11480:9559] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 2
+2026-12-25 16:13:54.711 Df rust-booster-mobile[11480:9559] [com.apple.UIKit:BackgroundTask] Ending task with identifier 2 and description: <_UIBackgroundTaskInfo: 0x600001715100>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 639 (elapsed = 1), _expireHandler: <__NSGlobalBlock__: 0x1e61729e0>
+2026-12-25 16:13:54.711 Df rust-booster-mobile[11480:9559] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x60000210ab70> (used by background task with identifier 2: <_UIBackgroundTaskInfo: 0x600001715100>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 639 (elapsed = 1))
+2026-12-25 16:13:54.711 Df rust-booster-mobile[11480:9559] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x60000210ab70> for task identifier: 2
+2026-12-25 16:13:54.790 Df rust-booster-mobile[11480:9547] [com.apple.xpc:connection] [0x103605ee0] activating connection: mach=false listener=false peer=false name=com.apple.MTLCompilerService
+2026-12-25 16:13:54.790 A  rust-booster-mobile[11480:9557] (Metal) Metal Compiling Shader
+2026-12-25 16:13:55.300 A  rust-booster-mobile[11480:9559] (RunningBoardServices) didChangeInheritances
+2026-12-25 16:13:56.298 E  rust-booster-mobile[11480:9547] [com.apple.Metal:Metal Compiler Warning] Warning: Compilation succeeded with: 
+
+program_source:22:15: warning: unused variable 'TEX_FLAG_NEAREST' [-Wunused-const-variable]
+constant uint TEX_FLAG_NEAREST = 1u;
+              ^
+program_source:23:15: warning: unused variable 'WRAP_MODE_CLAMP_TO_EDGE' [-Wunused-const-variable]
+constant uint WRAP_MODE_CLAMP_TO_EDGE = 0u;
+              ^
+program_source:24:15: warning: unused variable 'WRAP_MODE_REPEAT' [-Wunused-const-variable]
+constant uint WRAP_MODE_REPEAT = 1u;
+              ^
+program_source:25:15: warning: unused variable 'WRAP_MODE_MIRRORED_REPEAT' [-Wunused-const-variable]
+constant uint WRAP_MODE_MIRRORED_REPEAT = 2u;
+              ^
+2026-12-25 16:13:56.299 A  rust-booster-mobile[11480:9559] (Metal) Metal Compiling Shader
+2026-12-25 16:13:56.534 E  rust-booster-mobile[11480:9547] [com.apple.Metal:Metal Compiler Warning] Warning: Compilation succeeded with: 
+
+program_source:19:15: warning: unused variable 'WRAP_MODE_CLAMP_TO_EDGE' [-Wunused-const-variable]
+constant uint WRAP_MODE_CLAMP_TO_EDGE = 0u;
+              ^
+2026-12-25 16:13:56.535 E  rust-booster-mobile[11480:9547] (libCoreFSCache.dylib) fopen failed for data file: errno = 2 (No such file or directory)
+2026-12-25 16:13:56.535 E  rust-booster-mobile[11480:9547] (libCoreFSCache.dylib) Errors found! Invalidating cache...
+2026-12-25 16:13:56.535 A  rust-booster-mobile[11480:9557] (Metal) Metal Compiling Shader
+2026-12-25 16:13:56.558 A  rust-booster-mobile[11480:9559] (Metal) Metal Compiling Shader
+2026-12-25 16:13:56.612 A  rust-booster-mobile[11480:9552] (Metal) Metal Compiling Shader
+2026-12-25 16:13:56.627 A  rust-booster-mobile[11480:9552] (Metal) Metal Compiling Shader
+2026-12-25 16:13:56.636 A  rust-booster-mobile[11480:9557] (Metal) Metal Compiling Shader
+2026-12-25 16:13:56.637 A  rust-booster-mobile[11480:9552] (Metal) Metal Compiling Shader
+2026-12-25 16:13:56.664 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:UpdateScheduler] Target list changed: <CADisplay:LCD PurpleMain>
+2026-12-25 16:13:56.752 Df rust-booster-mobile[11480:9547] [com.apple.xpc:connection] [0x10360cd00] activating connection: mach=true listener=false peer=false name=com.apple.IOSurface.Remote
+2026-12-25 16:13:56.761 Df rust-booster-mobile[11480:9547] [com.apple.xpc:connection] [0x103505fb0] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-12-25 16:13:56.778 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:EventDeferring] [0x600002911b20] Scene target of event deferring environments did update: scene: 0x103506260; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-25 16:13:56.778 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x103506260; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:13:56.778 Df rust-booster-mobile[11480:9547] [com.apple.Accessibility:AXCommon] Read Per-App on Init: Smart invert = (null)
+2026-12-25 16:13:56.779 Df rust-booster-mobile[11480:9547] [com.apple.KeyboardArbiter:Client] startConnection
+2026-12-25 16:13:56.779 Df rust-booster-mobile[11480:9547] [com.apple.KeyboardArbiter:Client] handleKeyboardChange: set currentKeyboard:N (wasKeyboard:N)
+2026-12-25 16:13:56.788 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:KeyboardArbiterClientLog] isWritingToolsHandlingKeyboardTracking:Y (WT ready:Y, Arbiter ready:Y)
+2026-12-25 16:13:56.790 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:13:56.936 Sd rust-booster-mobile[11480:0] (79E72B83-2384-3A91-8EE7-4315E85E9A91) IOHIDManager State
+{
+    DispatchQueue = 0;
+    RunLoop = 1;
+    createOptions = 0;
+    isOpen = 0;
+    openOptions = 0;
+}
+2026-12-25 16:13:56.999 Df rust-booster-mobile[11480:9547] [com.apple.network:activity] <nw_activity 50:1 [D5AC283B-B392-41CB-AD8C-47766EF9980D] (global parent) (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 3996ms
+2026-12-25 16:13:57.000 Df rust-booster-mobile[11480:9547] [com.apple.network:activity] <nw_activity 50:2 [3E196BE2-6A61-4B4C-8586-948049EEFB42] (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 3997ms
+2026-12-25 16:13:57.000 Df rust-booster-mobile[11480:9547] [com.apple.network:activity] Unsetting the global parent activity <nw_activity 50:1 [D5AC283B-B392-41CB-AD8C-47766EF9980D] (global parent) (reporting strategy default) complete (reason success)>
+2026-12-25 16:13:57.000 Df rust-booster-mobile[11480:9547] [com.apple.network:activity] Unset the global parent activity
+2026-12-25 16:14:00.630 Df rust-booster-mobile[11480:9547] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:14:03.444 Df rust-booster-mobile[11480:9547] [com.apple.KeyboardArbiter:Client] RX sceneBecameFocused:(null)
+2026-12-25 16:14:57.856 Df rust-booster-mobile[12448:a0cc] [com.apple.xpc:connection] [0x103e06950] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2026-12-25 16:14:57.856 Df rust-booster-mobile[12448:a0c6] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-25 16:14:57.866 Df rust-booster-mobile[12448:a0cf] [com.apple.BoardServices:XPCErrors] [C:1] Alloc com.apple.frontboard.systemappservices
+2026-12-25 16:14:57.868 Df rust-booster-mobile[12448:a0cf] [com.apple.xpc:connection] [0x103d07850] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 16:14:57.876 Df rust-booster-mobile[12448:a0cc] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-25 16:14:57.878 Df rust-booster-mobile[12448:a0cc] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-25 16:14:57.878 Df rust-booster-mobile[12448:a0cc] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x600002108be0>
+2026-12-25 16:14:57.879 Df rust-booster-mobile[12448:a0cc] [com.apple.runningboard:connection] Initializing connection
+2026-12-25 16:14:57.879 Df rust-booster-mobile[12448:a0cc] [com.apple.runningboard:process] Removing all cached process handles
+2026-12-25 16:14:57.880 Df rust-booster-mobile[12448:a0cc] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
+2026-12-25 16:14:57.880 Df rust-booster-mobile[12448:a0cc] [com.apple.xpc:connection] [0x103f04c60] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-25 16:14:57.881 Df rust-booster-mobile[12448:a0d2] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
+2026-12-25 16:14:57.882 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:Application] Deactivation reason added: 10; deactivation reasons: 0 -> 1024; animating application lifecycle event: 0
+2026-12-25 16:14:57.883 Df rust-booster-mobile[12448:a0c6] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.open
+2026-12-25 16:14:57.883 Df rust-booster-mobile[12448:a0c6] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.workspace-service
+2026-12-25 16:14:57.885 Df rust-booster-mobile[12448:a0c6] [com.apple.FrontBoard:Common] FBSWorkspace registering source: com.apple.frontboard.systemappservices
+2026-12-25 16:14:57.885 Df rust-booster-mobile[12448:a0d2] [com.apple.runningboard:connection] Handshake succeeded
+2026-12-25 16:14:57.885 Df rust-booster-mobile[12448:a0d2] [com.apple.runningboard:connection] Identity resolved as app<com.aadityashah.rustbooster((null))>
+2026-12-25 16:14:57.886 Df rust-booster-mobile[12448:a0cc] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002108be0>
+2026-12-25 16:14:57.886 Df rust-booster-mobile[12448:a0cc] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001709a80>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 703 (elapsed = 0).
+2026-12-25 16:14:57.887 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UIApplicationSceneKeyboardSettings on FBSSceneSettings
+2026-12-25 16:14:57.889 Df rust-booster-mobile[12448:a0c6] [com.apple.FrontBoard:Common] FBSWorkspace connected to endpoint : <BSServiceConnectionEndpoint: 0x600000209ca0; target: com.apple.frontboard.systemappservices; service: com.apple.frontboard.workspace-service>
+2026-12-25 16:14:57.889 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneOcclusionSettings> on FBSSceneSettings
+2026-12-25 16:14:57.889 Df rust-booster-mobile[12448:a0c6] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x6000030082d0 com.apple.frontboard.systemappservices> attempting immediate handshake from activate
+2026-12-25 16:14:57.890 Df rust-booster-mobile[12448:a0c6] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x6000030082d0 com.apple.frontboard.systemappservices> sent handshake
+2026-12-25 16:14:57.890 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneInterfaceProtectionSettings> on FBSSceneSettings
+2026-12-25 16:14:57.890 Df rust-booster-mobile[12448:a0c6] [com.apple.runningboard:general] Added observer for process assertions expiration warning: <_RBSExpirationWarningClient: 0x600000210440>
+2026-12-25 16:14:57.891 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferencesHostSettingsExtension on FBSSceneSettings
+2026-12-25 16:14:57.892 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneSafeAreaSettingsExtension on FBSSceneSettings
+2026-12-25 16:14:57.893 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferenceClientSettingsExtension on FBSSceneClientSettings
+2026-12-25 16:14:57.893 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UIHomeAffordanceHostSceneSettings> on FBSSceneSettings
+2026-12-25 16:14:57.894 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISystemShellSceneHostingEnvironmentSettings on FBSSceneSettings
+2026-12-25 16:14:57.894 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneRenderingEnvironmentSettings on FBSSceneSettings
+2026-12-25 16:14:57.894 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneRenderingEnvironmentClientSettings> on FBSSceneClientSettings
+2026-12-25 16:14:57.897 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneTransitioningHostSettings> on FBSSceneSettings
+2026-12-25 16:14:57.898 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneFocusSystemSettings> on FBSSceneSettings
+2026-12-25 16:14:57.898 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationSettingsExtension on FBSSceneSettings
+2026-12-25 16:14:57.899 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationClientSettingsExtension on FBSSceneClientSettings
+2026-12-25 16:14:57.899 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneWindowingControlClientSettings on FBSSceneClientSettings
+2026-12-25 16:14:57.899 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingContentSizePreferenceClientSettings> on FBSSceneClientSettings
+2026-12-25 16:14:57.900 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneHostingTraitCollectionPropagationSettings on FBSSceneSettings
+2026-12-25 16:14:57.900 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationSettings> on FBSSceneSettings
+2026-12-25 16:14:57.901 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationClientSettings> on FBSSceneClientSettings
+2026-12-25 16:14:57.901 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingEventDeferringSettings> on FBSSceneSettings
+2026-12-25 16:14:57.901 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneSettings
+2026-12-25 16:14:57.901 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneClientSettings
+2026-12-25 16:14:57.902 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x103e082a0> for initial
+2026-12-25 16:14:57.903 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingViewControllerPreferencePropagationClientSettings> on FBSSceneClientSettings
+2026-12-25 16:14:57.903 Df rust-booster-mobile[12448:a0cc] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneZoomTransitionSettings> on FBSSceneSettings
+2026-12-25 16:14:57.904 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x103e082a0> for CADisplay KVO
+2026-12-25 16:14:57.905 Df rust-booster-mobile[12448:a0d3] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneSettingsCore on FBSSceneSettings
+2026-12-25 16:14:57.909 Df rust-booster-mobile[12448:a0d3] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneClientSettingsCore on FBSSceneClientSettings
+2026-12-25 16:14:57.927 Df rust-booster-mobile[12448:a0c6] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 1, category name = (null)
+2026-12-25 16:14:57.928 Df rust-booster-mobile[12448:a0c6] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 0, category name = (null)
+2026-12-25 16:14:57.929 Df rust-booster-mobile[12448:a0d3] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneSettings setting counterpart class: UIApplicationSceneSettings
+2026-12-25 16:14:57.929 Df rust-booster-mobile[12448:a0d3] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneClientSettings setting counterpart class: UIApplicationSceneClientSettings
+2026-12-25 16:14:57.929 Df rust-booster-mobile[12448:a0d3] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneTransitionContextCore on FBSSceneTransitionContext
+2026-12-25 16:14:57.939 Df rust-booster-mobile[12448:a0c6] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
+2026-12-25 16:14:57.939 Df rust-booster-mobile[12448:a0c6] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-25 16:14:57.940 Df rust-booster-mobile[12448:a0c6] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-25 16:14:57.941 Df rust-booster-mobile[12448:a0c6] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-25 16:14:57.945 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:UpdateScheduler] Selected display: name=LCD (PurpleMain), id=1
+2026-12-25 16:14:57.963 A  rust-booster-mobile[12448:a0cd] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-12-25 16:14:57.964 A  rust-booster-mobile[12448:a0ce] (RunningBoardServices) didChangeInheritances
+2026-12-25 16:14:57.966 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:Application] Deactivation reason added: 5; deactivation reasons: 1024 -> 1056; animating application lifecycle event: 1
+2026-12-25 16:14:57.976 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103f06820> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:14:57.976 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <UIWindowScene: 0x103f06820> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:14:57.980 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103f06820> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:14:57.981 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x600002912c30>; with scene: <UIWindowScene: 0x103f06820>
+2026-12-25 16:14:57.984 Df rust-booster-mobile[12448:a0c6] [com.apple.BacklightServices:scenes] 0x600000c0f210 setDelegate:<0x600000c06d30 _UIBacklightEnvironment> hasDelegate:YES for environment:sceneID:com.aadityashah.rustbooster-default
+2026-12-25 16:14:57.985 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103f06820> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:14:57.988 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:EventDeferring] [0x60000290b2c0] Initialized with scene: <UIWindowScene: 0x103f06820>; behavior: <_UIEventDeferringBehavior_iOS: 0x600000211be0>; availableForProcess: 1, systemShellManagesKeyboardFocus: 1
+2026-12-25 16:14:57.989 Df rust-booster-mobile[12448:a0c6] [com.apple.BoardServices:XPCErrors] [C:2] Alloc com.apple.backboard.hid-services.xpc
+2026-12-25 16:14:57.989 Df rust-booster-mobile[12448:a0c6] [com.apple.xpc:connection] [0x103d0daa0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 16:14:57.993 Df rust-booster-mobile[12448:a0c6] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x60000260de60; process scope; status: target> was:none
+2026-12-25 16:14:57.993 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to LastOneWins
+2026-12-25 16:14:57.993 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:KeyWindow] Scene target of keyboard event deferring environment did change: 1; scene: UIWindowScene: 0x103f06820; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:14:57.994 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:EventDeferring] [0x60000290b2c0] Scene target of event deferring environments did update: scene: 0x103f06820; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-25 16:14:57.994 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x103f06820; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:14:57.994 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:KeyWindow] Stack[KeyWindow] 0x600000c120a0: Taking no further action for migration from LastOneWins -> SystemShellManaged as there are no scenes
+2026-12-25 16:14:57.994 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to SystemShellManaged
+2026-12-25 16:14:57.994 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:KeyWindow] Key window needs update: 0; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x103f06820; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x0; reason: UIWindowScene: 0x103f06820: Window scene became target of keyboard environment
+2026-12-25 16:14:57.996 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103f06820> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:14:57.998 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103f06820> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:14:58.002 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103f06820> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:14:58.002 F  rust-booster-mobile[12448:a0c6] [com.apple.runtime-issues:UIKit App Config] `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+2026-12-25 16:14:58.002 A  rust-booster-mobile[12448:a0c6] (libsystem_trace.dylib) Activity for state dumps
+2026-12-25 16:14:58.003 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103f06820> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:14:58.004 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:14:58.004 Df rust-booster-mobile[12448:a0d8] [com.apple.BackBoard:EventDelivery] BKSHIDEventObserver - connection activation
+2026-12-25 16:14:58.006 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:Application] Ignoring already applied deactivation reason: 5; deactivation reasons: 1056
+2026-12-25 16:14:58.006 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:Application] Deactivation reason added: 11; deactivation reasons: 1056 -> 3104; animating application lifecycle event: 1
+2026-12-25 16:14:58.006 Df rust-booster-mobile[12448:a0c6] [com.apple.KeyboardArbiter:Client] startConnection
+2026-12-25 16:14:58.006 Df rust-booster-mobile[12448:a0c6] [com.apple.xpc:connection] [0x103e0eb40] activating connection: mach=true listener=false peer=false name=com.apple.UIKit.KeyboardManagement.hosted
+2026-12-25 16:14:58.007 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:Application] Deactivation reason removed: 10; deactivation reasons: 3104 -> 2080; animating application lifecycle event: 1
+2026-12-25 16:14:58.008 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:Application] Deactivation reason added: 12; deactivation reasons: 2080 -> 6176; animating application lifecycle event: 1
+2026-12-25 16:14:58.008 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:Application] Deactivation reason removed: 11; deactivation reasons: 6176 -> 4128; animating application lifecycle event: 1
+2026-12-25 16:14:58.009 Df rust-booster-mobile[12448:a0c6] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneIntelligenceSupportSettings> on FBSSceneSettings
+2026-12-25 16:14:58.015 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103f06820> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:14:58.024 Df rust-booster-mobile[12448:a0c6] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:1 [F05AC395-7533-440E-8D66-BFBA20634E06] (reporting strategy default)>
+2026-12-25 16:14:58.024 Df rust-booster-mobile[12448:a0c6] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:2 [554D8A00-CB74-49D0-8A98-0F57E94BF92D] (reporting strategy default)>
+2026-12-25 16:14:58.024 Df rust-booster-mobile[12448:a0c6] [com.apple.network:activity] Set activity <nw_activity 50:1 [F05AC395-7533-440E-8D66-BFBA20634E06] (reporting strategy default)> as the global parent
+2026-12-25 16:14:58.024 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 1
+2026-12-25 16:14:58.024 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:BackgroundTask] Ending task with identifier 1 and description: <_UIBackgroundTaskInfo: 0x600001709a80>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 703 (elapsed = 0), _expireHandler: (null)
+2026-12-25 16:14:58.024 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002108be0> (used by background task with identifier 1: <_UIBackgroundTaskInfo: 0x600001709a80>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 703 (elapsed = 0))
+2026-12-25 16:14:58.024 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x600002108be0> for task identifier: 1
+2026-12-25 16:14:58.025 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:EventBus] Event Timing Profile for Touch: not found, path="/System/Library/EventTimingProfiles/Sim.Touch.plist"
+2026-12-25 16:14:58.026 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:EventBus] Event Timing Profile for Pencil: not found, path="/System/Library/EventTimingProfiles/Sim.Pencil.plist"
+2026-12-25 16:14:58.026 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:14:58.027 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103f06820> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:14:58.028 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x103f06820> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:14:58.028 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:14:58.029 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:Application] Deactivation reason removed: 12; deactivation reasons: 4128 -> 32; animating application lifecycle event: 1
+2026-12-25 16:14:58.029 Df rust-booster-mobile[12448:a0d3] [com.apple.UIIntelligenceSupport:xpc] establishing connection to agent
+2026-12-25 16:14:58.031 Df rust-booster-mobile[12448:a0c6] [com.apple.KeyboardArbiter:Client] Send setDeactivating: N (-DeactivationReason:SuspendedEventsOnly)
+2026-12-25 16:14:58.031 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:Application] Deactivation reason removed: 5; deactivation reasons: 32 -> 0; animating application lifecycle event: 0
+2026-12-25 16:14:58.033 Sd rust-booster-mobile[12448:0] (79E72B83-2384-3A91-8EE7-4315E85E9A91) IOHIDManager State
+{
+    DispatchQueue = 0;
+    RunLoop = 1;
+    createOptions = 0;
+    isOpen = 0;
+    openOptions = 0;
+}
+2026-12-25 16:14:58.033 Df rust-booster-mobile[12448:a0d3] [com.apple.xpc:session] [0x600002108be0] Session created.
+2026-12-25 16:14:58.033 Df rust-booster-mobile[12448:a0d3] [com.apple.xpc:session] [0x600002108be0] Session created from connection [0x103f04a50]
+2026-12-25 16:14:58.034 Df rust-booster-mobile[12448:a0d3] [com.apple.xpc:connection] [0x103f04a50] activating connection: mach=true listener=false peer=false name=com.apple.uiintelligencesupport.agent
+2026-12-25 16:14:58.037 Df rust-booster-mobile[12448:a0d3] [com.apple.xpc:session] [0x600002108be0] Session activated
+2026-12-25 16:14:58.043 A  rust-booster-mobile[12448:a0d9] (RunningBoardServices) didChangeInheritances
+2026-12-25 16:14:58.089 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:Orientation] <UIWindowScene: 0x103f06820> (48CE1486-6B23-41F0-8DD5-447726EC14B1) Scene updated orientation preferences: none -> ( Pu )
+2026-12-25 16:14:58.092 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:KeyWindow] Key window API is scene-level: YES
+2026-12-25 16:14:58.093 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:KeyWindow] UIWindowScene: 0x103f06820: Window became key in scene: WinitUIWindow: 0x103f04dc0; contextId: 0x5D03E170: reason: UIWindowScene: 0x103f06820: Window requested to become key in scene: 0x103f04dc0
+2026-12-25 16:14:58.093 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x103f06820; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x103f04dc0; reason: UIWindowScene: 0x103f06820: Window requested to become key in scene: 0x103f04dc0
+2026-12-25 16:14:58.093 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:KeyWindow] Window did become application key: WinitUIWindow: 0x103f04dc0; contextId: 0x5D03E170; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:14:58.093 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:EventDeferring] [0x60000290b2c0] Begin local event deferring requested for token: 0x60000260c600; environments: 1; reason: UIWindowScene: 0x103f06820: Begin event deferring in keyboardFocus for window: 0x103f04dc0
+2026-12-25 16:14:58.095 Df rust-booster-mobile[12448:a0d3] [com.apple.BackBoard:EventDelivery] BKSHIDEventDeliveryManager - connection activation
+2026-12-25 16:14:58.108 Df rust-booster-mobile[12448:a0d3] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x60000260de60; token: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default; status: ancestor> was:target
+2026-12-25 16:14:58.117 Df rust-booster-mobile[12448:a0c6] [com.apple.xpc:connection] [0x103d0f360] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-12-25 16:14:58.118 Df rust-booster-mobile[12448:a0c6] [com.apple.xpc:connection] [0x103e12630] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-12-25 16:14:58.119 Df rust-booster-mobile[12448:a0c6] [com.apple.xpc:connection] [0x103d0f490] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-12-25 16:14:58.155 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:UpdateScheduler] Target list changed: <CADisplay:LCD PurpleMain>
+2026-12-25 16:14:58.212 Df rust-booster-mobile[12448:a0c6] [com.apple.xpc:connection] [0x103e1a390] activating connection: mach=true listener=false peer=false name=com.apple.IOSurface.Remote
+2026-12-25 16:14:58.233 Df rust-booster-mobile[12448:a0c6] [com.apple.xpc:connection] [0x103e0d2a0] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-12-25 16:14:58.267 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:EventDeferring] [0x60000290b2c0] Scene target of event deferring environments did update: scene: 0x103f06820; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-25 16:14:58.267 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x103f06820; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:14:58.267 Df rust-booster-mobile[12448:a0c6] [com.apple.KeyboardArbiter:Client] startConnection
+2026-12-25 16:14:58.268 Df rust-booster-mobile[12448:a0c6] [com.apple.KeyboardArbiter:Client] handleKeyboardChange: set currentKeyboard:N (wasKeyboard:N)
+2026-12-25 16:14:58.269 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:KeyboardArbiterClientLog] isWritingToolsHandlingKeyboardTracking:Y (WT ready:Y, Arbiter ready:Y)
+2026-12-25 16:14:58.270 Df rust-booster-mobile[12448:a0c6] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:14:58.440 Df rust-booster-mobile[12448:a0c6] [com.apple.Accessibility:AXCommon] Read Per-App on Init: Smart invert = (null)
+2026-12-25 16:14:58.470 Df rust-booster-mobile[12448:a0c6] [com.apple.network:activity] <nw_activity 50:1 [F05AC395-7533-440E-8D66-BFBA20634E06] (global parent) (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 1023ms
+2026-12-25 16:14:58.470 Df rust-booster-mobile[12448:a0c6] [com.apple.network:activity] <nw_activity 50:2 [554D8A00-CB74-49D0-8A98-0F57E94BF92D] (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 1023ms
+2026-12-25 16:14:58.470 Df rust-booster-mobile[12448:a0c6] [com.apple.network:activity] Unsetting the global parent activity <nw_activity 50:1 [F05AC395-7533-440E-8D66-BFBA20634E06] (global parent) (reporting strategy default) complete (reason success)>
+2026-12-25 16:14:58.470 Df rust-booster-mobile[12448:a0c6] [com.apple.network:activity] Unset the global parent activity
+2026-12-25 16:14:59.048 A  rust-booster-mobile[12448:a0d9] (RunningBoardServices) didChangeInheritances
+2026-12-25 16:15:08.705 Df rust-booster-mobile[13137:a6f2] [com.apple.xpc:connection] [0x101805cc0] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2026-12-25 16:15:08.716 Df rust-booster-mobile[13137:a6ef] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-25 16:15:08.735 A  rust-booster-mobile[13137:a6f4] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-12-25 16:15:08.752 Df rust-booster-mobile[13137:a6f3] [com.apple.BoardServices:XPCErrors] [C:1] Alloc com.apple.frontboard.systemappservices
+2026-12-25 16:15:08.756 Df rust-booster-mobile[13137:a6f3] [com.apple.xpc:connection] [0x100f07160] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 16:15:08.774 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:Application] Deactivation reason added: 10; deactivation reasons: 0 -> 1024; animating application lifecycle event: 0
+2026-12-25 16:15:08.775 Df rust-booster-mobile[13137:a6f2] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-25 16:15:08.775 Df rust-booster-mobile[13137:a6ef] [com.apple.runningboard:connection] Initializing connection
+2026-12-25 16:15:08.775 Df rust-booster-mobile[13137:a6f2] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-25 16:15:08.775 Df rust-booster-mobile[13137:a6ef] [com.apple.runningboard:process] Removing all cached process handles
+2026-12-25 16:15:08.775 Df rust-booster-mobile[13137:a6ef] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.open
+2026-12-25 16:15:08.775 Df rust-booster-mobile[13137:a6f2] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x600002107200>
+2026-12-25 16:15:08.775 Df rust-booster-mobile[13137:a6ef] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.workspace-service
+2026-12-25 16:15:08.776 Df rust-booster-mobile[13137:a6f5] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
+2026-12-25 16:15:08.777 Df rust-booster-mobile[13137:a6f5] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
+2026-12-25 16:15:08.777 Df rust-booster-mobile[13137:a6f5] [com.apple.xpc:connection] [0x100f072a0] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-25 16:15:08.779 Df rust-booster-mobile[13137:a6ef] [com.apple.FrontBoard:Common] FBSWorkspace registering source: com.apple.frontboard.systemappservices
+2026-12-25 16:15:08.783 Df rust-booster-mobile[13137:a6f5] [com.apple.runningboard:connection] Handshake succeeded
+2026-12-25 16:15:08.783 Df rust-booster-mobile[13137:a6f5] [com.apple.runningboard:connection] Identity resolved as app<com.aadityashah.rustbooster((null))>
+2026-12-25 16:15:08.786 Df rust-booster-mobile[13137:a6f2] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002107200>
+2026-12-25 16:15:08.794 Df rust-booster-mobile[13137:a6f2] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001704a00>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 714 (elapsed = 0).
+2026-12-25 16:15:08.794 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UIApplicationSceneKeyboardSettings on FBSSceneSettings
+2026-12-25 16:15:08.806 A  rust-booster-mobile[13137:a6f4] (RunningBoardServices) didChangeInheritances
+2026-12-25 16:15:08.813 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneOcclusionSettings> on FBSSceneSettings
+2026-12-25 16:15:08.815 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneInterfaceProtectionSettings> on FBSSceneSettings
+2026-12-25 16:15:08.817 Df rust-booster-mobile[13137:a6ef] [com.apple.FrontBoard:Common] FBSWorkspace connected to endpoint : <BSServiceConnectionEndpoint: 0x600000210da0; target: com.apple.frontboard.systemappservices; service: com.apple.frontboard.workspace-service>
+2026-12-25 16:15:08.823 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferencesHostSettingsExtension on FBSSceneSettings
+2026-12-25 16:15:08.827 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneSafeAreaSettingsExtension on FBSSceneSettings
+2026-12-25 16:15:08.827 Df rust-booster-mobile[13137:a6ef] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x6000030041b0 com.apple.frontboard.systemappservices> attempting immediate handshake from activate
+2026-12-25 16:15:08.832 Df rust-booster-mobile[13137:a6ef] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x6000030041b0 com.apple.frontboard.systemappservices> sent handshake
+2026-12-25 16:15:08.833 Df rust-booster-mobile[13137:a6ef] [com.apple.runningboard:general] Added observer for process assertions expiration warning: <_RBSExpirationWarningClient: 0x600000207ee0>
+2026-12-25 16:15:08.836 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferenceClientSettingsExtension on FBSSceneClientSettings
+2026-12-25 16:15:08.842 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UIHomeAffordanceHostSceneSettings> on FBSSceneSettings
+2026-12-25 16:15:08.842 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISystemShellSceneHostingEnvironmentSettings on FBSSceneSettings
+2026-12-25 16:15:08.842 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneRenderingEnvironmentSettings on FBSSceneSettings
+2026-12-25 16:15:08.846 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x100f079f0> for initial
+2026-12-25 16:15:08.846 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneRenderingEnvironmentClientSettings> on FBSSceneClientSettings
+2026-12-25 16:15:08.847 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneTransitioningHostSettings> on FBSSceneSettings
+2026-12-25 16:15:08.848 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneFocusSystemSettings> on FBSSceneSettings
+2026-12-25 16:15:08.848 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x100f079f0> for CADisplay KVO
+2026-12-25 16:15:08.849 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationSettingsExtension on FBSSceneSettings
+2026-12-25 16:15:08.852 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationClientSettingsExtension on FBSSceneClientSettings
+2026-12-25 16:15:08.852 Df rust-booster-mobile[13137:a6ef] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 1, category name = (null)
+2026-12-25 16:15:08.852 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneWindowingControlClientSettings on FBSSceneClientSettings
+2026-12-25 16:15:08.852 Df rust-booster-mobile[13137:a6ef] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 0, category name = (null)
+2026-12-25 16:15:08.853 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingContentSizePreferenceClientSettings> on FBSSceneClientSettings
+2026-12-25 16:15:08.859 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneHostingTraitCollectionPropagationSettings on FBSSceneSettings
+2026-12-25 16:15:08.869 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationSettings> on FBSSceneSettings
+2026-12-25 16:15:08.870 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationClientSettings> on FBSSceneClientSettings
+2026-12-25 16:15:08.872 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingEventDeferringSettings> on FBSSceneSettings
+2026-12-25 16:15:08.872 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneSettings
+2026-12-25 16:15:08.874 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneClientSettings
+2026-12-25 16:15:08.874 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingViewControllerPreferencePropagationClientSettings> on FBSSceneClientSettings
+2026-12-25 16:15:08.875 Df rust-booster-mobile[13137:a6ef] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
+2026-12-25 16:15:08.875 Df rust-booster-mobile[13137:a6f2] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneZoomTransitionSettings> on FBSSceneSettings
+2026-12-25 16:15:08.876 Df rust-booster-mobile[13137:a6ef] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-25 16:15:08.876 Df rust-booster-mobile[13137:a6ef] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-25 16:15:08.877 Df rust-booster-mobile[13137:a6ef] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-25 16:15:08.878 Df rust-booster-mobile[13137:a6f3] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneSettingsCore on FBSSceneSettings
+2026-12-25 16:15:08.880 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:UpdateScheduler] Selected display: name=LCD (PurpleMain), id=1
+2026-12-25 16:15:08.893 Df rust-booster-mobile[13137:a6f3] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneClientSettingsCore on FBSSceneClientSettings
+2026-12-25 16:15:08.926 Df rust-booster-mobile[13137:a6f3] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneSettings setting counterpart class: UIApplicationSceneSettings
+2026-12-25 16:15:08.926 Df rust-booster-mobile[13137:a6f3] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneClientSettings setting counterpart class: UIApplicationSceneClientSettings
+2026-12-25 16:15:08.927 Df rust-booster-mobile[13137:a6f3] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneTransitionContextCore on FBSSceneTransitionContext
+2026-12-25 16:15:08.957 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: Persistent SceneSession Map Update, expirationHandler: <__NSGlobalBlock__: 0x1e61729e0>
+2026-12-25 16:15:08.957 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x600002107200>
+2026-12-25 16:15:08.957 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002107200>
+2026-12-25 16:15:08.957 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000017106c0>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 714 (elapsed = 0).
+2026-12-25 16:15:08.957 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:Application] Deactivation reason added: 5; deactivation reasons: 1024 -> 1056; animating application lifecycle event: 1
+2026-12-25 16:15:08.958 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10180b1b0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:08.958 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <UIWindowScene: 0x10180b1b0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:08.960 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10180b1b0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:08.961 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x600002914a10>; with scene: <UIWindowScene: 0x10180b1b0>
+2026-12-25 16:15:08.962 Df rust-booster-mobile[13137:a6ef] [com.apple.BacklightServices:scenes] 0x600000c080f0 setDelegate:<0x600000c16670 _UIBacklightEnvironment> hasDelegate:YES for environment:sceneID:com.aadityashah.rustbooster-default
+2026-12-25 16:15:08.962 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10180b1b0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:08.962 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:EventDeferring] [0x600002914c40] Initialized with scene: <UIWindowScene: 0x10180b1b0>; behavior: <_UIEventDeferringBehavior_iOS: 0x600000214380>; availableForProcess: 1, systemShellManagesKeyboardFocus: 1
+2026-12-25 16:15:08.963 Df rust-booster-mobile[13137:a6ef] [com.apple.BoardServices:XPCErrors] [C:2] Alloc com.apple.backboard.hid-services.xpc
+2026-12-25 16:15:08.963 Df rust-booster-mobile[13137:a6ef] [com.apple.xpc:connection] [0x101a05600] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 16:15:08.968 Df rust-booster-mobile[13137:a6ef] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x6000026083c0; process scope; status: target> was:none
+2026-12-25 16:15:08.970 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to LastOneWins
+2026-12-25 16:15:08.970 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:KeyWindow] Scene target of keyboard event deferring environment did change: 1; scene: UIWindowScene: 0x10180b1b0; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:15:08.970 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:EventDeferring] [0x600002914c40] Scene target of event deferring environments did update: scene: 0x10180b1b0; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-25 16:15:08.970 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x10180b1b0; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:15:08.970 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:KeyWindow] Stack[KeyWindow] 0x600000c12e50: Taking no further action for migration from LastOneWins -> SystemShellManaged as there are no scenes
+2026-12-25 16:15:08.970 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to SystemShellManaged
+2026-12-25 16:15:08.971 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:KeyWindow] Key window needs update: 0; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x10180b1b0; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x0; reason: UIWindowScene: 0x10180b1b0: Window scene became target of keyboard environment
+2026-12-25 16:15:08.971 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10180b1b0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:08.972 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10180b1b0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:08.973 Df rust-booster-mobile[13137:a6fc] [com.apple.BackBoard:EventDelivery] BKSHIDEventObserver - connection activation
+2026-12-25 16:15:08.974 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10180b1b0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:08.974 F  rust-booster-mobile[13137:a6ef] [com.apple.runtime-issues:UIKit App Config] `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+2026-12-25 16:15:08.974 A  rust-booster-mobile[13137:a6ef] (libsystem_trace.dylib) Activity for state dumps
+2026-12-25 16:15:08.977 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10180b1b0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:08.977 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:15:08.978 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:Application] Ignoring already applied deactivation reason: 5; deactivation reasons: 1056
+2026-12-25 16:15:08.978 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:Application] Deactivation reason added: 11; deactivation reasons: 1056 -> 3104; animating application lifecycle event: 1
+2026-12-25 16:15:08.979 Df rust-booster-mobile[13137:a6ef] [com.apple.KeyboardArbiter:Client] startConnection
+2026-12-25 16:15:08.980 Df rust-booster-mobile[13137:a6ef] [com.apple.xpc:connection] [0x101a04bb0] activating connection: mach=true listener=false peer=false name=com.apple.UIKit.KeyboardManagement.hosted
+2026-12-25 16:15:08.982 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:Application] Deactivation reason removed: 10; deactivation reasons: 3104 -> 2080; animating application lifecycle event: 1
+2026-12-25 16:15:08.988 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:Application] Deactivation reason added: 12; deactivation reasons: 2080 -> 6176; animating application lifecycle event: 1
+2026-12-25 16:15:08.988 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:Application] Deactivation reason removed: 11; deactivation reasons: 6176 -> 4128; animating application lifecycle event: 1
+2026-12-25 16:15:08.988 Df rust-booster-mobile[13137:a6ef] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneIntelligenceSupportSettings> on FBSSceneSettings
+2026-12-25 16:15:08.992 Df rust-booster-mobile[13137:a6f5] [com.apple.UIIntelligenceSupport:xpc] establishing connection to agent
+2026-12-25 16:15:08.992 Df rust-booster-mobile[13137:a6f5] [com.apple.xpc:session] [0x60000210e670] Session created.
+2026-12-25 16:15:08.992 Df rust-booster-mobile[13137:a6f5] [com.apple.xpc:session] [0x60000210e670] Session created from connection [0x1018041a0]
+2026-12-25 16:15:08.992 Df rust-booster-mobile[13137:a6f5] [com.apple.xpc:connection] [0x1018041a0] activating connection: mach=true listener=false peer=false name=com.apple.uiintelligencesupport.agent
+2026-12-25 16:15:08.992 Df rust-booster-mobile[13137:a6f5] [com.apple.xpc:session] [0x60000210e670] Session activated
+2026-12-25 16:15:08.993 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10180b1b0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:08.996 Df rust-booster-mobile[13137:a6ef] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:1 [B96985D7-55A4-4EA0-AB3E-EC3DAE902BC6] (reporting strategy default)>
+2026-12-25 16:15:08.997 Df rust-booster-mobile[13137:a6ef] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:2 [2B2A38D7-122D-499E-82A8-485969A94EBB] (reporting strategy default)>
+2026-12-25 16:15:08.997 Df rust-booster-mobile[13137:a6ef] [com.apple.network:activity] Set activity <nw_activity 50:1 [B96985D7-55A4-4EA0-AB3E-EC3DAE902BC6] (reporting strategy default)> as the global parent
+2026-12-25 16:15:08.997 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 1
+2026-12-25 16:15:08.998 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:BackgroundTask] Ending task with identifier 1 and description: <_UIBackgroundTaskInfo: 0x600001704a00>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 714 (elapsed = 0), _expireHandler: (null)
+2026-12-25 16:15:08.998 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002107200> (used by background task with identifier 1: <_UIBackgroundTaskInfo: 0x600001704a00>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 714 (elapsed = 0))
+2026-12-25 16:15:08.998 Sd rust-booster-mobile[13137:0] (79E72B83-2384-3A91-8EE7-4315E85E9A91) IOHIDManager State
+{
+    DispatchQueue = 0;
+    RunLoop = 1;
+    createOptions = 0;
+    isOpen = 0;
+    openOptions = 0;
+}
+2026-12-25 16:15:08.998 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:EventBus] Event Timing Profile for Touch: not found, path="/System/Library/EventTimingProfiles/Sim.Touch.plist"
+2026-12-25 16:15:08.998 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:EventBus] Event Timing Profile for Pencil: not found, path="/System/Library/EventTimingProfiles/Sim.Pencil.plist"
+2026-12-25 16:15:08.999 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:15:09.000 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10180b1b0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:09.001 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10180b1b0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:09.002 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:15:09.002 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:Application] Deactivation reason removed: 12; deactivation reasons: 4128 -> 32; animating application lifecycle event: 1
+2026-12-25 16:15:09.002 Df rust-booster-mobile[13137:a6ef] [com.apple.KeyboardArbiter:Client] Send setDeactivating: N (-DeactivationReason:SuspendedEventsOnly)
+2026-12-25 16:15:09.002 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:Application] Deactivation reason removed: 5; deactivation reasons: 32 -> 0; animating application lifecycle event: 0
+2026-12-25 16:15:09.016 A  rust-booster-mobile[13137:a6fd] (RunningBoardServices) didChangeInheritances
+2026-12-25 16:15:09.070 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:Orientation] <UIWindowScene: 0x10180b1b0> (48CE1486-6B23-41F0-8DD5-447726EC14B1) Scene updated orientation preferences: none -> ( Pu )
+2026-12-25 16:15:09.073 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:KeyWindow] Key window API is scene-level: YES
+2026-12-25 16:15:09.073 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:KeyWindow] UIWindowScene: 0x10180b1b0: Window became key in scene: WinitUIWindow: 0x101808350; contextId: 0xCA20EE72: reason: UIWindowScene: 0x10180b1b0: Window requested to become key in scene: 0x101808350
+2026-12-25 16:15:09.073 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x10180b1b0; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x101808350; reason: UIWindowScene: 0x10180b1b0: Window requested to become key in scene: 0x101808350
+2026-12-25 16:15:09.073 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:KeyWindow] Window did become application key: WinitUIWindow: 0x101808350; contextId: 0xCA20EE72; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:15:09.073 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:EventDeferring] [0x600002914c40] Begin local event deferring requested for token: 0x60000260cd80; environments: 1; reason: UIWindowScene: 0x10180b1b0: Begin event deferring in keyboardFocus for window: 0x101808350
+2026-12-25 16:15:09.075 Df rust-booster-mobile[13137:a6f3] [com.apple.BackBoard:EventDelivery] BKSHIDEventDeliveryManager - connection activation
+2026-12-25 16:15:09.084 Df rust-booster-mobile[13137:a6f3] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x6000026083c0; token: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default; status: ancestor> was:target
+2026-12-25 16:15:09.100 Df rust-booster-mobile[13137:a6ef] [com.apple.xpc:connection] [0x101a0e250] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-12-25 16:15:09.102 Df rust-booster-mobile[13137:a6ef] [com.apple.xpc:connection] [0x10180abd0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-12-25 16:15:09.102 Df rust-booster-mobile[13137:a6ef] [com.apple.xpc:connection] [0x101a0e380] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-12-25 16:15:09.131 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:EventDeferring] [0x600002914c40] Scene target of event deferring environments did update: scene: 0x10180b1b0; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-25 16:15:09.131 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x10180b1b0; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:15:09.131 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:UpdateScheduler] Target list changed: <CADisplay:LCD PurpleMain>
+2026-12-25 16:15:09.184 Df rust-booster-mobile[13137:a6ef] [com.apple.xpc:connection] [0x101a0baf0] activating connection: mach=true listener=false peer=false name=com.apple.IOSurface.Remote
+2026-12-25 16:15:09.198 Df rust-booster-mobile[13137:a6ef] [com.apple.xpc:connection] [0x101a080e0] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-12-25 16:15:09.226 Df rust-booster-mobile[13137:a6ef] [com.apple.KeyboardArbiter:Client] startConnection
+2026-12-25 16:15:09.227 Df rust-booster-mobile[13137:a6ef] [com.apple.KeyboardArbiter:Client] handleKeyboardChange: set currentKeyboard:N (wasKeyboard:N)
+2026-12-25 16:15:09.229 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:KeyboardArbiterClientLog] isWritingToolsHandlingKeyboardTracking:Y (WT ready:Y, Arbiter ready:Y)
+2026-12-25 16:15:09.230 Df rust-booster-mobile[13137:a6ef] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:15:09.329 Df rust-booster-mobile[13137:a6ef] [com.apple.network:activity] <nw_activity 50:1 [B96985D7-55A4-4EA0-AB3E-EC3DAE902BC6] (global parent) (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 1210ms
+2026-12-25 16:15:09.330 Df rust-booster-mobile[13137:a6ef] [com.apple.network:activity] <nw_activity 50:2 [2B2A38D7-122D-499E-82A8-485969A94EBB] (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 1210ms
+2026-12-25 16:15:09.330 Df rust-booster-mobile[13137:a6ef] [com.apple.network:activity] Unsetting the global parent activity <nw_activity 50:1 [B96985D7-55A4-4EA0-AB3E-EC3DAE902BC6] (global parent) (reporting strategy default) complete (reason success)>
+2026-12-25 16:15:09.330 Df rust-booster-mobile[13137:a6ef] [com.apple.network:activity] Unset the global parent activity
+2026-12-25 16:15:09.394 Df rust-booster-mobile[13137:a6ef] [com.apple.Accessibility:AXCommon] Read Per-App on Init: Smart invert = (null)
+2026-12-25 16:15:09.484 Df rust-booster-mobile[13137:a6f2] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 2
+2026-12-25 16:15:09.485 Df rust-booster-mobile[13137:a6f2] [com.apple.UIKit:BackgroundTask] Ending task with identifier 2 and description: <_UIBackgroundTaskInfo: 0x6000017106c0>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 714 (elapsed = 1), _expireHandler: <__NSGlobalBlock__: 0x1e61729e0>
+2026-12-25 16:15:09.485 Df rust-booster-mobile[13137:a6f2] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002107200> (used by background task with identifier 2: <_UIBackgroundTaskInfo: 0x6000017106c0>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 714 (elapsed = 1))
+2026-12-25 16:15:09.485 Df rust-booster-mobile[13137:a6f2] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x600002107200> for task identifier: 2
+2026-12-25 16:15:09.973 A  rust-booster-mobile[13137:a6f3] (RunningBoardServices) didChangeInheritances
+2026-12-25 16:15:20.098 Df rust-booster-mobile[13440:aa1e] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-25 16:15:20.115 Df rust-booster-mobile[13440:aa29] [com.apple.xpc:connection] [0x105906600] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2026-12-25 16:15:20.124 Df rust-booster-mobile[13440:aa2a] [com.apple.BoardServices:XPCErrors] [C:1] Alloc com.apple.frontboard.systemappservices
+2026-12-25 16:15:20.125 Df rust-booster-mobile[13440:aa29] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-25 16:15:20.125 Df rust-booster-mobile[13440:aa29] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-25 16:15:20.125 Df rust-booster-mobile[13440:aa29] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x60000210a8a0>
+2026-12-25 16:15:20.125 Df rust-booster-mobile[13440:aa29] [com.apple.runningboard:connection] Initializing connection
+2026-12-25 16:15:20.125 Df rust-booster-mobile[13440:aa2a] [com.apple.xpc:connection] [0x1058063c0] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 16:15:20.126 Df rust-booster-mobile[13440:aa29] [com.apple.runningboard:process] Removing all cached process handles
+2026-12-25 16:15:20.127 Df rust-booster-mobile[13440:aa29] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
+2026-12-25 16:15:20.134 Df rust-booster-mobile[13440:aa29] [com.apple.xpc:connection] [0x105908ba0] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-25 16:15:20.134 Df rust-booster-mobile[13440:aa2f] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
+2026-12-25 16:15:20.137 Df rust-booster-mobile[13440:aa2f] [com.apple.runningboard:connection] Handshake succeeded
+2026-12-25 16:15:20.137 Df rust-booster-mobile[13440:aa2f] [com.apple.runningboard:connection] Identity resolved as app<com.aadityashah.rustbooster((null))>
+2026-12-25 16:15:20.137 A  rust-booster-mobile[13440:aa2c] (RunningBoardServices) didChangeInheritances
+2026-12-25 16:15:20.139 Df rust-booster-mobile[13440:aa29] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x60000210a8a0>
+2026-12-25 16:15:20.139 A  rust-booster-mobile[13440:aa2b] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-12-25 16:15:20.141 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:Application] Deactivation reason added: 10; deactivation reasons: 0 -> 1024; animating application lifecycle event: 0
+2026-12-25 16:15:20.141 Df rust-booster-mobile[13440:aa29] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x60000170a180>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 725 (elapsed = 0).
+2026-12-25 16:15:20.143 Df rust-booster-mobile[13440:aa1e] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.open
+2026-12-25 16:15:20.144 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UIApplicationSceneKeyboardSettings on FBSSceneSettings
+2026-12-25 16:15:20.145 Df rust-booster-mobile[13440:aa1e] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.workspace-service
+2026-12-25 16:15:20.151 Df rust-booster-mobile[13440:aa1e] [com.apple.FrontBoard:Common] FBSWorkspace registering source: com.apple.frontboard.systemappservices
+2026-12-25 16:15:20.152 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneOcclusionSettings> on FBSSceneSettings
+2026-12-25 16:15:20.153 Df rust-booster-mobile[13440:aa1e] [com.apple.FrontBoard:Common] FBSWorkspace connected to endpoint : <BSServiceConnectionEndpoint: 0x60000020e220; target: com.apple.frontboard.systemappservices; service: com.apple.frontboard.workspace-service>
+2026-12-25 16:15:20.154 Df rust-booster-mobile[13440:aa1e] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x600003004360 com.apple.frontboard.systemappservices> attempting immediate handshake from activate
+2026-12-25 16:15:20.154 Df rust-booster-mobile[13440:aa1e] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x600003004360 com.apple.frontboard.systemappservices> sent handshake
+2026-12-25 16:15:20.155 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneInterfaceProtectionSettings> on FBSSceneSettings
+2026-12-25 16:15:20.155 Df rust-booster-mobile[13440:aa1e] [com.apple.runningboard:general] Added observer for process assertions expiration warning: <_RBSExpirationWarningClient: 0x60000020f660>
+2026-12-25 16:15:20.156 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferencesHostSettingsExtension on FBSSceneSettings
+2026-12-25 16:15:20.157 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneSafeAreaSettingsExtension on FBSSceneSettings
+2026-12-25 16:15:20.161 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferenceClientSettingsExtension on FBSSceneClientSettings
+2026-12-25 16:15:20.166 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UIHomeAffordanceHostSceneSettings> on FBSSceneSettings
+2026-12-25 16:15:20.167 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISystemShellSceneHostingEnvironmentSettings on FBSSceneSettings
+2026-12-25 16:15:20.170 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneRenderingEnvironmentSettings on FBSSceneSettings
+2026-12-25 16:15:20.185 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneRenderingEnvironmentClientSettings> on FBSSceneClientSettings
+2026-12-25 16:15:20.185 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneTransitioningHostSettings> on FBSSceneSettings
+2026-12-25 16:15:20.185 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x105909490> for initial
+2026-12-25 16:15:20.186 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x105909490> for CADisplay KVO
+2026-12-25 16:15:20.186 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneFocusSystemSettings> on FBSSceneSettings
+2026-12-25 16:15:20.186 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationSettingsExtension on FBSSceneSettings
+2026-12-25 16:15:20.187 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationClientSettingsExtension on FBSSceneClientSettings
+2026-12-25 16:15:20.191 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneWindowingControlClientSettings on FBSSceneClientSettings
+2026-12-25 16:15:20.191 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingContentSizePreferenceClientSettings> on FBSSceneClientSettings
+2026-12-25 16:15:20.191 Df rust-booster-mobile[13440:aa1e] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 1, category name = (null)
+2026-12-25 16:15:20.192 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneHostingTraitCollectionPropagationSettings on FBSSceneSettings
+2026-12-25 16:15:20.192 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationSettings> on FBSSceneSettings
+2026-12-25 16:15:20.192 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationClientSettings> on FBSSceneClientSettings
+2026-12-25 16:15:20.192 Df rust-booster-mobile[13440:aa1e] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 0, category name = (null)
+2026-12-25 16:15:20.196 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingEventDeferringSettings> on FBSSceneSettings
+2026-12-25 16:15:20.197 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneSettings
+2026-12-25 16:15:20.202 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneClientSettings
+2026-12-25 16:15:20.202 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingViewControllerPreferencePropagationClientSettings> on FBSSceneClientSettings
+2026-12-25 16:15:20.202 Df rust-booster-mobile[13440:aa29] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneZoomTransitionSettings> on FBSSceneSettings
+2026-12-25 16:15:20.203 Df rust-booster-mobile[13440:aa1e] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
+2026-12-25 16:15:20.203 Df rust-booster-mobile[13440:aa1e] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-25 16:15:20.205 Df rust-booster-mobile[13440:aa2e] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneSettingsCore on FBSSceneSettings
+2026-12-25 16:15:20.205 Df rust-booster-mobile[13440:aa1e] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-25 16:15:20.208 Df rust-booster-mobile[13440:aa1e] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-25 16:15:20.209 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:UpdateScheduler] Selected display: name=LCD (PurpleMain), id=1
+2026-12-25 16:15:20.227 Df rust-booster-mobile[13440:aa2e] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneClientSettingsCore on FBSSceneClientSettings
+2026-12-25 16:15:20.257 Df rust-booster-mobile[13440:aa2e] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneSettings setting counterpart class: UIApplicationSceneSettings
+2026-12-25 16:15:20.258 Df rust-booster-mobile[13440:aa2e] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneClientSettings setting counterpart class: UIApplicationSceneClientSettings
+2026-12-25 16:15:20.258 Df rust-booster-mobile[13440:aa2e] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneTransitionContextCore on FBSSceneTransitionContext
+2026-12-25 16:15:20.287 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: Persistent SceneSession Map Update, expirationHandler: <__NSGlobalBlock__: 0x1e61729e0>
+2026-12-25 16:15:20.287 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x60000210a8a0>
+2026-12-25 16:15:20.287 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x60000210a8a0>
+2026-12-25 16:15:20.287 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x60000170c380>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 725 (elapsed = 0).
+2026-12-25 16:15:20.287 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:Application] Deactivation reason added: 5; deactivation reasons: 1024 -> 1056; animating application lifecycle event: 1
+2026-12-25 16:15:20.288 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10580c270> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:20.289 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <UIWindowScene: 0x10580c270> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:20.291 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10580c270> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:20.292 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x6000029100e0>; with scene: <UIWindowScene: 0x10580c270>
+2026-12-25 16:15:20.292 Df rust-booster-mobile[13440:aa1e] [com.apple.BacklightServices:scenes] 0x600000c0e880 setDelegate:<0x600000c0e250 _UIBacklightEnvironment> hasDelegate:YES for environment:sceneID:com.aadityashah.rustbooster-default
+2026-12-25 16:15:20.292 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10580c270> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:20.293 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:EventDeferring] [0x600002910000] Initialized with scene: <UIWindowScene: 0x10580c270>; behavior: <_UIEventDeferringBehavior_iOS: 0x600000216780>; availableForProcess: 1, systemShellManagesKeyboardFocus: 1
+2026-12-25 16:15:20.293 Df rust-booster-mobile[13440:aa1e] [com.apple.BoardServices:XPCErrors] [C:2] Alloc com.apple.backboard.hid-services.xpc
+2026-12-25 16:15:20.293 Df rust-booster-mobile[13440:aa1e] [com.apple.xpc:connection] [0x105c04080] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 16:15:20.295 Df rust-booster-mobile[13440:aa30] [com.apple.BackBoard:EventDelivery] BKSHIDEventObserver - connection activation
+2026-12-25 16:15:20.295 Df rust-booster-mobile[13440:aa1e] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x600002601260; process scope; status: target> was:none
+2026-12-25 16:15:20.295 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to LastOneWins
+2026-12-25 16:15:20.295 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:KeyWindow] Scene target of keyboard event deferring environment did change: 1; scene: UIWindowScene: 0x10580c270; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:15:20.295 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:EventDeferring] [0x600002910000] Scene target of event deferring environments did update: scene: 0x10580c270; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-25 16:15:20.295 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x10580c270; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:15:20.295 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:KeyWindow] Stack[KeyWindow] 0x600000c19740: Taking no further action for migration from LastOneWins -> SystemShellManaged as there are no scenes
+2026-12-25 16:15:20.296 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to SystemShellManaged
+2026-12-25 16:15:20.296 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:KeyWindow] Key window needs update: 0; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x10580c270; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x0; reason: UIWindowScene: 0x10580c270: Window scene became target of keyboard environment
+2026-12-25 16:15:20.297 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10580c270> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:20.297 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10580c270> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:20.301 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10580c270> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:20.302 F  rust-booster-mobile[13440:aa1e] [com.apple.runtime-issues:UIKit App Config] `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+2026-12-25 16:15:20.302 A  rust-booster-mobile[13440:aa1e] (libsystem_trace.dylib) Activity for state dumps
+2026-12-25 16:15:20.303 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10580c270> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:20.304 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:15:20.305 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:Application] Ignoring already applied deactivation reason: 5; deactivation reasons: 1056
+2026-12-25 16:15:20.305 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:Application] Deactivation reason added: 11; deactivation reasons: 1056 -> 3104; animating application lifecycle event: 1
+2026-12-25 16:15:20.305 Df rust-booster-mobile[13440:aa1e] [com.apple.KeyboardArbiter:Client] startConnection
+2026-12-25 16:15:20.307 Df rust-booster-mobile[13440:aa1e] [com.apple.xpc:connection] [0x10590d520] activating connection: mach=true listener=false peer=false name=com.apple.UIKit.KeyboardManagement.hosted
+2026-12-25 16:15:20.309 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:Application] Deactivation reason removed: 10; deactivation reasons: 3104 -> 2080; animating application lifecycle event: 1
+2026-12-25 16:15:20.309 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:Application] Deactivation reason added: 12; deactivation reasons: 2080 -> 6176; animating application lifecycle event: 1
+2026-12-25 16:15:20.310 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:Application] Deactivation reason removed: 11; deactivation reasons: 6176 -> 4128; animating application lifecycle event: 1
+2026-12-25 16:15:20.310 Df rust-booster-mobile[13440:aa1e] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneIntelligenceSupportSettings> on FBSSceneSettings
+2026-12-25 16:15:20.318 Df rust-booster-mobile[13440:aa2e] [com.apple.UIIntelligenceSupport:xpc] establishing connection to agent
+2026-12-25 16:15:20.318 Df rust-booster-mobile[13440:aa2e] [com.apple.xpc:session] [0x60000210b570] Session created.
+2026-12-25 16:15:20.318 Df rust-booster-mobile[13440:aa2e] [com.apple.xpc:session] [0x60000210b570] Session created from connection [0x105804a70]
+2026-12-25 16:15:20.318 Df rust-booster-mobile[13440:aa2e] [com.apple.xpc:connection] [0x105804a70] activating connection: mach=true listener=false peer=false name=com.apple.uiintelligencesupport.agent
+2026-12-25 16:15:20.319 Df rust-booster-mobile[13440:aa2e] [com.apple.xpc:session] [0x60000210b570] Session activated
+2026-12-25 16:15:20.320 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10580c270> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:20.324 Df rust-booster-mobile[13440:aa1e] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:1 [0DD471DB-DD4E-46F8-B82E-94A65074AC5F] (reporting strategy default)>
+2026-12-25 16:15:20.324 Df rust-booster-mobile[13440:aa1e] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:2 [DD75E17A-6C5C-4C15-A400-7368EAEC3CAB] (reporting strategy default)>
+2026-12-25 16:15:20.324 Df rust-booster-mobile[13440:aa1e] [com.apple.network:activity] Set activity <nw_activity 50:1 [0DD471DB-DD4E-46F8-B82E-94A65074AC5F] (reporting strategy default)> as the global parent
+2026-12-25 16:15:20.324 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 1
+2026-12-25 16:15:20.324 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:BackgroundTask] Ending task with identifier 1 and description: <_UIBackgroundTaskInfo: 0x60000170a180>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 725 (elapsed = 1), _expireHandler: (null)
+2026-12-25 16:15:20.324 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x60000210a8a0> (used by background task with identifier 1: <_UIBackgroundTaskInfo: 0x60000170a180>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 725 (elapsed = 1))
+2026-12-25 16:15:20.324 Sd rust-booster-mobile[13440:0] (79E72B83-2384-3A91-8EE7-4315E85E9A91) IOHIDManager State
+{
+    DispatchQueue = 0;
+    RunLoop = 1;
+    createOptions = 0;
+    isOpen = 0;
+    openOptions = 0;
+}
+2026-12-25 16:15:20.324 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:EventBus] Event Timing Profile for Touch: not found, path="/System/Library/EventTimingProfiles/Sim.Touch.plist"
+2026-12-25 16:15:20.325 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:EventBus] Event Timing Profile for Pencil: not found, path="/System/Library/EventTimingProfiles/Sim.Pencil.plist"
+2026-12-25 16:15:20.325 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:15:20.325 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10580c270> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:20.328 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10580c270> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:20.329 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:15:20.329 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:Application] Deactivation reason removed: 12; deactivation reasons: 4128 -> 32; animating application lifecycle event: 1
+2026-12-25 16:15:20.329 Df rust-booster-mobile[13440:aa1e] [com.apple.KeyboardArbiter:Client] Send setDeactivating: N (-DeactivationReason:SuspendedEventsOnly)
+2026-12-25 16:15:20.329 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:Application] Deactivation reason removed: 5; deactivation reasons: 32 -> 0; animating application lifecycle event: 0
+2026-12-25 16:15:20.333 A  rust-booster-mobile[13440:aa2e] (RunningBoardServices) didChangeInheritances
+2026-12-25 16:15:20.340 A  rust-booster-mobile[13440:aa30] (RunningBoardServices) didChangeInheritances
+2026-12-25 16:15:20.389 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:Orientation] <UIWindowScene: 0x10580c270> (48CE1486-6B23-41F0-8DD5-447726EC14B1) Scene updated orientation preferences: none -> ( Pu )
+2026-12-25 16:15:20.394 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:KeyWindow] Key window API is scene-level: YES
+2026-12-25 16:15:20.394 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:KeyWindow] UIWindowScene: 0x10580c270: Window became key in scene: WinitUIWindow: 0x10580b590; contextId: 0xC0B6A85B: reason: UIWindowScene: 0x10580c270: Window requested to become key in scene: 0x10580b590
+2026-12-25 16:15:20.395 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x10580c270; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x10580b590; reason: UIWindowScene: 0x10580c270: Window requested to become key in scene: 0x10580b590
+2026-12-25 16:15:20.395 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:KeyWindow] Window did become application key: WinitUIWindow: 0x10580b590; contextId: 0xC0B6A85B; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:15:20.395 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:EventDeferring] [0x600002910000] Begin local event deferring requested for token: 0x600002601140; environments: 1; reason: UIWindowScene: 0x10580c270: Begin event deferring in keyboardFocus for window: 0x10580b590
+2026-12-25 16:15:20.401 Df rust-booster-mobile[13440:aa2b] [com.apple.BackBoard:EventDelivery] BKSHIDEventDeliveryManager - connection activation
+2026-12-25 16:15:20.406 Df rust-booster-mobile[13440:aa2b] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x600002601260; token: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default; status: ancestor> was:target
+2026-12-25 16:15:20.453 Df rust-booster-mobile[13440:aa1e] [com.apple.xpc:connection] [0x10580fc60] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-12-25 16:15:20.454 Df rust-booster-mobile[13440:aa1e] [com.apple.xpc:connection] [0x10580fd90] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-12-25 16:15:20.455 Df rust-booster-mobile[13440:aa1e] [com.apple.xpc:connection] [0x105911630] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-12-25 16:15:20.486 A  rust-booster-mobile[13440:aa30] (RunningBoardServices) didChangeInheritances
+2026-12-25 16:15:20.486 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:EventDeferring] [0x600002910000] Scene target of event deferring environments did update: scene: 0x10580c270; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-25 16:15:20.486 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x10580c270; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:15:20.486 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:UpdateScheduler] Target list changed: <CADisplay:LCD PurpleMain>
+2026-12-25 16:15:20.488 Df rust-booster-mobile[13440:aa1e] [com.apple.KeyboardArbiter:Client] startConnection
+2026-12-25 16:15:20.488 Df rust-booster-mobile[13440:aa1e] [com.apple.KeyboardArbiter:Client] handleKeyboardChange: set currentKeyboard:N (wasKeyboard:N)
+2026-12-25 16:15:20.490 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:KeyboardArbiterClientLog] isWritingToolsHandlingKeyboardTracking:Y (WT ready:Y, Arbiter ready:Y)
+2026-12-25 16:15:20.515 Df rust-booster-mobile[13440:aa1e] [com.apple.xpc:connection] [0x105c18040] activating connection: mach=true listener=false peer=false name=com.apple.IOSurface.Remote
+2026-12-25 16:15:20.536 Df rust-booster-mobile[13440:aa1e] [com.apple.xpc:connection] [0x10590e470] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-12-25 16:15:20.577 Df rust-booster-mobile[13440:aa1e] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:15:20.704 Df rust-booster-mobile[13440:aa1e] [com.apple.Accessibility:AXCommon] Read Per-App on Init: Smart invert = (null)
+2026-12-25 16:15:20.789 Df rust-booster-mobile[13440:aa29] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 2
+2026-12-25 16:15:20.789 Df rust-booster-mobile[13440:aa29] [com.apple.UIKit:BackgroundTask] Ending task with identifier 2 and description: <_UIBackgroundTaskInfo: 0x60000170c380>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 725 (elapsed = 1), _expireHandler: <__NSGlobalBlock__: 0x1e61729e0>
+2026-12-25 16:15:20.789 Df rust-booster-mobile[13440:aa29] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x60000210a8a0> (used by background task with identifier 2: <_UIBackgroundTaskInfo: 0x60000170c380>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 725 (elapsed = 1))
+2026-12-25 16:15:20.789 Df rust-booster-mobile[13440:aa29] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x60000210a8a0> for task identifier: 2
+2026-12-25 16:15:20.829 Df rust-booster-mobile[13440:aa1e] [com.apple.network:activity] <nw_activity 50:1 [0DD471DB-DD4E-46F8-B82E-94A65074AC5F] (global parent) (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 1144ms
+2026-12-25 16:15:20.829 Df rust-booster-mobile[13440:aa1e] [com.apple.network:activity] <nw_activity 50:2 [DD75E17A-6C5C-4C15-A400-7368EAEC3CAB] (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 1144ms
+2026-12-25 16:15:20.829 Df rust-booster-mobile[13440:aa1e] [com.apple.network:activity] Unsetting the global parent activity <nw_activity 50:1 [0DD471DB-DD4E-46F8-B82E-94A65074AC5F] (global parent) (reporting strategy default) complete (reason success)>
+2026-12-25 16:15:20.829 Df rust-booster-mobile[13440:aa1e] [com.apple.network:activity] Unset the global parent activity
+2026-12-25 16:15:21.295 A  rust-booster-mobile[13440:aa2b] (RunningBoardServices) didChangeInheritances
+2026-12-25 16:15:33.928 Df rust-booster-mobile[13887:ae49] [com.apple.xpc:connection] [0x101305280] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2026-12-25 16:15:33.935 Df rust-booster-mobile[13887:ae43] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-25 16:15:33.958 Df rust-booster-mobile[13887:ae49] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-25 16:15:33.958 Df rust-booster-mobile[13887:ae49] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-25 16:15:33.959 Df rust-booster-mobile[13887:ae49] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x6000021046e0>
+2026-12-25 16:15:33.959 Df rust-booster-mobile[13887:ae49] [com.apple.runningboard:connection] Initializing connection
+2026-12-25 16:15:33.959 Df rust-booster-mobile[13887:ae49] [com.apple.runningboard:process] Removing all cached process handles
+2026-12-25 16:15:33.962 Df rust-booster-mobile[13887:ae49] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
+2026-12-25 16:15:33.962 Df rust-booster-mobile[13887:ae49] [com.apple.xpc:connection] [0x101306c40] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-25 16:15:33.962 Df rust-booster-mobile[13887:ae4e] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
+2026-12-25 16:15:33.964 Df rust-booster-mobile[13887:ae43] [com.apple.BoardServices:XPCErrors] [C:1] Alloc com.apple.frontboard.systemappservices
+2026-12-25 16:15:33.965 Df rust-booster-mobile[13887:ae43] [com.apple.xpc:connection] [0x101306f50] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 16:15:33.965 Df rust-booster-mobile[13887:ae4e] [com.apple.runningboard:connection] Handshake succeeded
+2026-12-25 16:15:33.965 Df rust-booster-mobile[13887:ae4e] [com.apple.runningboard:connection] Identity resolved as app<com.aadityashah.rustbooster((null))>
+2026-12-25 16:15:33.968 Df rust-booster-mobile[13887:ae49] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000021046e0>
+2026-12-25 16:15:33.988 Df rust-booster-mobile[13887:ae49] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x6000017062c0>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 739 (elapsed = 0).
+2026-12-25 16:15:33.989 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UIApplicationSceneKeyboardSettings on FBSSceneSettings
+2026-12-25 16:15:33.991 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:Application] Deactivation reason added: 10; deactivation reasons: 0 -> 1024; animating application lifecycle event: 0
+2026-12-25 16:15:33.992 Df rust-booster-mobile[13887:ae43] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.open
+2026-12-25 16:15:33.993 Df rust-booster-mobile[13887:ae43] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.workspace-service
+2026-12-25 16:15:33.994 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneOcclusionSettings> on FBSSceneSettings
+2026-12-25 16:15:33.994 Df rust-booster-mobile[13887:ae43] [com.apple.FrontBoard:Common] FBSWorkspace registering source: com.apple.frontboard.systemappservices
+2026-12-25 16:15:33.995 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneInterfaceProtectionSettings> on FBSSceneSettings
+2026-12-25 16:15:33.998 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferencesHostSettingsExtension on FBSSceneSettings
+2026-12-25 16:15:33.999 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneSafeAreaSettingsExtension on FBSSceneSettings
+2026-12-25 16:15:34.000 Df rust-booster-mobile[13887:ae43] [com.apple.FrontBoard:Common] FBSWorkspace connected to endpoint : <BSServiceConnectionEndpoint: 0x60000020f460; target: com.apple.frontboard.systemappservices; service: com.apple.frontboard.workspace-service>
+2026-12-25 16:15:34.000 Df rust-booster-mobile[13887:ae43] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x6000030006c0 com.apple.frontboard.systemappservices> attempting immediate handshake from activate
+2026-12-25 16:15:34.002 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferenceClientSettingsExtension on FBSSceneClientSettings
+2026-12-25 16:15:34.003 Df rust-booster-mobile[13887:ae43] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x6000030006c0 com.apple.frontboard.systemappservices> sent handshake
+2026-12-25 16:15:34.004 Df rust-booster-mobile[13887:ae43] [com.apple.runningboard:general] Added observer for process assertions expiration warning: <_RBSExpirationWarningClient: 0x600000213200>
+2026-12-25 16:15:34.006 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UIHomeAffordanceHostSceneSettings> on FBSSceneSettings
+2026-12-25 16:15:34.007 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISystemShellSceneHostingEnvironmentSettings on FBSSceneSettings
+2026-12-25 16:15:34.011 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneRenderingEnvironmentSettings on FBSSceneSettings
+2026-12-25 16:15:34.011 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneRenderingEnvironmentClientSettings> on FBSSceneClientSettings
+2026-12-25 16:15:34.011 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneTransitioningHostSettings> on FBSSceneSettings
+2026-12-25 16:15:34.013 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x1013082c0> for initial
+2026-12-25 16:15:34.013 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x1013082c0> for CADisplay KVO
+2026-12-25 16:15:34.014 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneFocusSystemSettings> on FBSSceneSettings
+2026-12-25 16:15:34.017 Df rust-booster-mobile[13887:ae43] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 1, category name = (null)
+2026-12-25 16:15:34.017 Df rust-booster-mobile[13887:ae43] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 0, category name = (null)
+2026-12-25 16:15:34.017 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationSettingsExtension on FBSSceneSettings
+2026-12-25 16:15:34.018 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationClientSettingsExtension on FBSSceneClientSettings
+2026-12-25 16:15:34.018 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneWindowingControlClientSettings on FBSSceneClientSettings
+2026-12-25 16:15:34.019 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingContentSizePreferenceClientSettings> on FBSSceneClientSettings
+2026-12-25 16:15:34.021 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneHostingTraitCollectionPropagationSettings on FBSSceneSettings
+2026-12-25 16:15:34.028 Df rust-booster-mobile[13887:ae43] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
+2026-12-25 16:15:34.028 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationSettings> on FBSSceneSettings
+2026-12-25 16:15:34.028 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationClientSettings> on FBSSceneClientSettings
+2026-12-25 16:15:34.028 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingEventDeferringSettings> on FBSSceneSettings
+2026-12-25 16:15:34.028 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneSettings
+2026-12-25 16:15:34.029 Df rust-booster-mobile[13887:ae43] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-25 16:15:34.029 Df rust-booster-mobile[13887:ae43] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-25 16:15:34.029 Df rust-booster-mobile[13887:ae43] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-25 16:15:34.029 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneClientSettings
+2026-12-25 16:15:34.030 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingViewControllerPreferencePropagationClientSettings> on FBSSceneClientSettings
+2026-12-25 16:15:34.030 Df rust-booster-mobile[13887:ae49] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneZoomTransitionSettings> on FBSSceneSettings
+2026-12-25 16:15:34.031 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:UpdateScheduler] Selected display: name=LCD (PurpleMain), id=1
+2026-12-25 16:15:34.031 Df rust-booster-mobile[13887:ae4f] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneSettingsCore on FBSSceneSettings
+2026-12-25 16:15:34.038 Df rust-booster-mobile[13887:ae4f] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneClientSettingsCore on FBSSceneClientSettings
+2026-12-25 16:15:34.053 Df rust-booster-mobile[13887:ae4f] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneSettings setting counterpart class: UIApplicationSceneSettings
+2026-12-25 16:15:34.054 Df rust-booster-mobile[13887:ae4f] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneClientSettings setting counterpart class: UIApplicationSceneClientSettings
+2026-12-25 16:15:34.054 Df rust-booster-mobile[13887:ae4f] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneTransitionContextCore on FBSSceneTransitionContext
+2026-12-25 16:15:34.068 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: Persistent SceneSession Map Update, expirationHandler: <__NSGlobalBlock__: 0x1e61729e0>
+2026-12-25 16:15:34.068 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x6000021046e0>
+2026-12-25 16:15:34.068 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x6000021046e0>
+2026-12-25 16:15:34.069 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001701a00>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 739 (elapsed = 0).
+2026-12-25 16:15:34.070 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:Application] Deactivation reason added: 5; deactivation reasons: 1024 -> 1056; animating application lifecycle event: 1
+2026-12-25 16:15:34.070 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x1014121e0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:34.071 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <UIWindowScene: 0x1014121e0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:34.072 A  rust-booster-mobile[13887:ae4b] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-12-25 16:15:34.074 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x1014121e0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:34.074 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x600002914a80>; with scene: <UIWindowScene: 0x1014121e0>
+2026-12-25 16:15:34.074 Df rust-booster-mobile[13887:ae43] [com.apple.BacklightServices:scenes] 0x600000c0df50 setDelegate:<0x600000c13510 _UIBacklightEnvironment> hasDelegate:YES for environment:sceneID:com.aadityashah.rustbooster-default
+2026-12-25 16:15:34.075 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x1014121e0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:34.075 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:EventDeferring] [0x600002914af0] Initialized with scene: <UIWindowScene: 0x1014121e0>; behavior: <_UIEventDeferringBehavior_iOS: 0x60000021d960>; availableForProcess: 1, systemShellManagesKeyboardFocus: 1
+2026-12-25 16:15:34.076 Df rust-booster-mobile[13887:ae43] [com.apple.BoardServices:XPCErrors] [C:2] Alloc com.apple.backboard.hid-services.xpc
+2026-12-25 16:15:34.076 Df rust-booster-mobile[13887:ae43] [com.apple.xpc:connection] [0x101409e90] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 16:15:34.078 Df rust-booster-mobile[13887:ae43] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x600002600cc0; process scope; status: target> was:none
+2026-12-25 16:15:34.079 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to LastOneWins
+2026-12-25 16:15:34.079 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:KeyWindow] Scene target of keyboard event deferring environment did change: 1; scene: UIWindowScene: 0x1014121e0; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:15:34.079 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:EventDeferring] [0x600002914af0] Scene target of event deferring environments did update: scene: 0x1014121e0; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-25 16:15:34.080 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x1014121e0; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:15:34.080 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:KeyWindow] Stack[KeyWindow] 0x600000c15a40: Taking no further action for migration from LastOneWins -> SystemShellManaged as there are no scenes
+2026-12-25 16:15:34.080 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to SystemShellManaged
+2026-12-25 16:15:34.080 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:KeyWindow] Key window needs update: 0; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x1014121e0; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x0; reason: UIWindowScene: 0x1014121e0: Window scene became target of keyboard environment
+2026-12-25 16:15:34.081 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x1014121e0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:34.081 A  rust-booster-mobile[13887:ae4e] (RunningBoardServices) didChangeInheritances
+2026-12-25 16:15:34.082 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x1014121e0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:34.084 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x1014121e0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:34.086 F  rust-booster-mobile[13887:ae43] [com.apple.runtime-issues:UIKit App Config] `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+2026-12-25 16:15:34.086 A  rust-booster-mobile[13887:ae43] (libsystem_trace.dylib) Activity for state dumps
+2026-12-25 16:15:34.086 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x1014121e0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:34.087 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:15:34.088 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:Application] Ignoring already applied deactivation reason: 5; deactivation reasons: 1056
+2026-12-25 16:15:34.089 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:Application] Deactivation reason added: 11; deactivation reasons: 1056 -> 3104; animating application lifecycle event: 1
+2026-12-25 16:15:34.090 Df rust-booster-mobile[13887:ae43] [com.apple.KeyboardArbiter:Client] startConnection
+2026-12-25 16:15:34.091 Df rust-booster-mobile[13887:ae43] [com.apple.xpc:connection] [0x10130b830] activating connection: mach=true listener=false peer=false name=com.apple.UIKit.KeyboardManagement.hosted
+2026-12-25 16:15:34.092 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:Application] Deactivation reason removed: 10; deactivation reasons: 3104 -> 2080; animating application lifecycle event: 1
+2026-12-25 16:15:34.093 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:Application] Deactivation reason added: 12; deactivation reasons: 2080 -> 6176; animating application lifecycle event: 1
+2026-12-25 16:15:34.093 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:Application] Deactivation reason removed: 11; deactivation reasons: 6176 -> 4128; animating application lifecycle event: 1
+2026-12-25 16:15:34.094 Df rust-booster-mobile[13887:ae43] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneIntelligenceSupportSettings> on FBSSceneSettings
+2026-12-25 16:15:34.095 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x1014121e0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:34.099 Df rust-booster-mobile[13887:ae43] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:1 [33D74B99-9B82-45B3-BC1A-125A3ACBBEF0] (reporting strategy default)>
+2026-12-25 16:15:34.099 Df rust-booster-mobile[13887:ae43] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:2 [6C7ED0F2-9407-4BB5-95DE-E4607411ECDB] (reporting strategy default)>
+2026-12-25 16:15:34.100 Df rust-booster-mobile[13887:ae43] [com.apple.network:activity] Set activity <nw_activity 50:1 [33D74B99-9B82-45B3-BC1A-125A3ACBBEF0] (reporting strategy default)> as the global parent
+2026-12-25 16:15:34.100 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 1
+2026-12-25 16:15:34.100 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:BackgroundTask] Ending task with identifier 1 and description: <_UIBackgroundTaskInfo: 0x6000017062c0>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 739 (elapsed = 0), _expireHandler: (null)
+2026-12-25 16:15:34.100 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000021046e0> (used by background task with identifier 1: <_UIBackgroundTaskInfo: 0x6000017062c0>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 739 (elapsed = 0))
+2026-12-25 16:15:34.101 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:EventBus] Event Timing Profile for Touch: not found, path="/System/Library/EventTimingProfiles/Sim.Touch.plist"
+2026-12-25 16:15:34.101 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:EventBus] Event Timing Profile for Pencil: not found, path="/System/Library/EventTimingProfiles/Sim.Pencil.plist"
+2026-12-25 16:15:34.102 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:15:34.103 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x1014121e0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:34.105 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x1014121e0> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:34.105 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:15:34.105 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:Application] Deactivation reason removed: 12; deactivation reasons: 4128 -> 32; animating application lifecycle event: 1
+2026-12-25 16:15:34.105 Df rust-booster-mobile[13887:ae43] [com.apple.KeyboardArbiter:Client] Send setDeactivating: N (-DeactivationReason:SuspendedEventsOnly)
+2026-12-25 16:15:34.105 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:Application] Deactivation reason removed: 5; deactivation reasons: 32 -> 0; animating application lifecycle event: 0
+2026-12-25 16:15:34.139 Df rust-booster-mobile[13887:ae4b] [com.apple.UIIntelligenceSupport:xpc] establishing connection to agent
+2026-12-25 16:15:34.140 Df rust-booster-mobile[13887:ae4e] [com.apple.BackBoard:EventDelivery] BKSHIDEventObserver - connection activation
+2026-12-25 16:15:34.142 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:Orientation] <UIWindowScene: 0x1014121e0> (48CE1486-6B23-41F0-8DD5-447726EC14B1) Scene updated orientation preferences: none -> ( Pu )
+2026-12-25 16:15:34.143 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:KeyWindow] Key window API is scene-level: YES
+2026-12-25 16:15:34.144 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:KeyWindow] UIWindowScene: 0x1014121e0: Window became key in scene: WinitUIWindow: 0x10130cee0; contextId: 0xCDED6897: reason: UIWindowScene: 0x1014121e0: Window requested to become key in scene: 0x10130cee0
+2026-12-25 16:15:34.144 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x1014121e0; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x10130cee0; reason: UIWindowScene: 0x1014121e0: Window requested to become key in scene: 0x10130cee0
+2026-12-25 16:15:34.144 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:KeyWindow] Window did become application key: WinitUIWindow: 0x10130cee0; contextId: 0xCDED6897; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:15:34.144 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:EventDeferring] [0x600002914af0] Begin local event deferring requested for token: 0x60000260fae0; environments: 1; reason: UIWindowScene: 0x1014121e0: Begin event deferring in keyboardFocus for window: 0x10130cee0
+2026-12-25 16:15:34.155 Df rust-booster-mobile[13887:ae4b] [com.apple.xpc:session] [0x600002105860] Session created.
+2026-12-25 16:15:34.160 Df rust-booster-mobile[13887:ae49] [com.apple.BackBoard:EventDelivery] BKSHIDEventDeliveryManager - connection activation
+2026-12-25 16:15:34.161 A  rust-booster-mobile[13887:ae50] (RunningBoardServices) didChangeInheritances
+2026-12-25 16:15:34.162 Df rust-booster-mobile[13887:ae4b] [com.apple.xpc:session] [0x600002105860] Session created from connection [0x101505a90]
+2026-12-25 16:15:34.162 Df rust-booster-mobile[13887:ae4b] [com.apple.xpc:connection] [0x101505a90] activating connection: mach=true listener=false peer=false name=com.apple.uiintelligencesupport.agent
+2026-12-25 16:15:34.163 Df rust-booster-mobile[13887:ae43] [com.apple.xpc:connection] [0x101313e80] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-12-25 16:15:34.163 Df rust-booster-mobile[13887:ae4b] [com.apple.xpc:session] [0x600002105860] Session activated
+2026-12-25 16:15:34.165 Df rust-booster-mobile[13887:ae43] [com.apple.xpc:connection] [0x10150bb70] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-12-25 16:15:34.166 Df rust-booster-mobile[13887:ae43] [com.apple.xpc:connection] [0x101412a40] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-12-25 16:15:34.170 Df rust-booster-mobile[13887:ae4a] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x600002600cc0; token: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default; status: ancestor> was:target
+2026-12-25 16:15:34.189 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:EventDeferring] [0x600002914af0] Scene target of event deferring environments did update: scene: 0x1014121e0; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-25 16:15:34.189 Sd rust-booster-mobile[13887:0] (79E72B83-2384-3A91-8EE7-4315E85E9A91) IOHIDManager State
+{
+    DispatchQueue = 0;
+    RunLoop = 1;
+    createOptions = 0;
+    isOpen = 0;
+    openOptions = 0;
+}
+2026-12-25 16:15:34.189 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x1014121e0; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:15:34.190 Df rust-booster-mobile[13887:ae43] [com.apple.KeyboardArbiter:Client] startConnection
+2026-12-25 16:15:34.190 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:15:34.205 Df rust-booster-mobile[13887:ae43] [com.apple.xpc:connection] [0x1014139d0] activating connection: mach=true listener=false peer=false name=com.apple.IOSurface.Remote
+2026-12-25 16:15:34.222 Df rust-booster-mobile[13887:ae43] [com.apple.xpc:connection] [0x101409fd0] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-12-25 16:15:34.245 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:UpdateScheduler] Target list changed: <CADisplay:LCD PurpleMain>
+2026-12-25 16:15:34.246 Df rust-booster-mobile[13887:ae43] [com.apple.KeyboardArbiter:Client] handleKeyboardChange: set currentKeyboard:N (wasKeyboard:N)
+2026-12-25 16:15:34.249 Df rust-booster-mobile[13887:ae43] [com.apple.UIKit:KeyboardArbiterClientLog] isWritingToolsHandlingKeyboardTracking:Y (WT ready:Y, Arbiter ready:Y)
+2026-12-25 16:15:34.332 Df rust-booster-mobile[13887:ae43] [com.apple.network:activity] <nw_activity 50:1 [33D74B99-9B82-45B3-BC1A-125A3ACBBEF0] (global parent) (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 1031ms
+2026-12-25 16:15:34.332 Df rust-booster-mobile[13887:ae43] [com.apple.network:activity] <nw_activity 50:2 [6C7ED0F2-9407-4BB5-95DE-E4607411ECDB] (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 1031ms
+2026-12-25 16:15:34.332 Df rust-booster-mobile[13887:ae43] [com.apple.network:activity] Unsetting the global parent activity <nw_activity 50:1 [33D74B99-9B82-45B3-BC1A-125A3ACBBEF0] (global parent) (reporting strategy default) complete (reason success)>
+2026-12-25 16:15:34.332 Df rust-booster-mobile[13887:ae43] [com.apple.network:activity] Unset the global parent activity
+2026-12-25 16:15:34.541 Df rust-booster-mobile[13887:ae43] [com.apple.Accessibility:AXCommon] Read Per-App on Init: Smart invert = (null)
+2026-12-25 16:15:34.594 Df rust-booster-mobile[13887:ae4c] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 2
+2026-12-25 16:15:34.595 Df rust-booster-mobile[13887:ae4c] [com.apple.UIKit:BackgroundTask] Ending task with identifier 2 and description: <_UIBackgroundTaskInfo: 0x600001701a00>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 739 (elapsed = 1), _expireHandler: <__NSGlobalBlock__: 0x1e61729e0>
+2026-12-25 16:15:34.595 Df rust-booster-mobile[13887:ae4c] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x6000021046e0> (used by background task with identifier 2: <_UIBackgroundTaskInfo: 0x600001701a00>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 739 (elapsed = 1))
+2026-12-25 16:15:34.595 Df rust-booster-mobile[13887:ae4c] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x6000021046e0> for task identifier: 2
+2026-12-25 16:15:35.163 A  rust-booster-mobile[13887:ae4c] (RunningBoardServices) didChangeInheritances
+2026-12-25 16:15:45.602 Df rust-booster-mobile[14582:b48d] [com.apple.xpc:connection] [0x102f05b10] activating connection: mach=true listener=false peer=false name=com.apple.cfprefsd.daemon
+2026-12-25 16:15:45.603 Df rust-booster-mobile[14582:b48a] (libMobileGestalt.dylib) No persisted cache on this platform.
+2026-12-25 16:15:45.611 Df rust-booster-mobile[14582:b48a] [com.apple.BoardServices:XPCErrors] [C:1] Alloc com.apple.frontboard.systemappservices
+2026-12-25 16:15:45.613 Df rust-booster-mobile[14582:b48a] [com.apple.xpc:connection] [0x104006630] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 16:15:45.613 Df rust-booster-mobile[14582:b48d] [com.apple.UIKit:BackgroundTask] Creating new assertion because there is no existing background assertion.
+2026-12-25 16:15:45.613 Df rust-booster-mobile[14582:b48d] [com.apple.UIKit:BackgroundTask] Creating new background assertion
+2026-12-25 16:15:45.614 Df rust-booster-mobile[14582:b48d] [com.apple.UIKit:BackgroundTask] Created new background assertion <BKSProcessAssertion: 0x600002101540>
+2026-12-25 16:15:45.623 Df rust-booster-mobile[14582:b48d] [com.apple.runningboard:connection] Initializing connection
+2026-12-25 16:15:45.624 Df rust-booster-mobile[14582:b48d] [com.apple.runningboard:process] Removing all cached process handles
+2026-12-25 16:15:45.625 Df rust-booster-mobile[14582:b48d] [com.apple.runningboard:connection] Creating connection to com.apple.runningboard
+2026-12-25 16:15:45.625 Df rust-booster-mobile[14582:b48d] [com.apple.xpc:connection] [0x104005780] activating connection: mach=true listener=false peer=false name=com.apple.runningboard
+2026-12-25 16:15:45.625 Df rust-booster-mobile[14582:b491] [com.apple.runningboard:connection] Sending handshake request attempt #1 to server
+2026-12-25 16:15:45.633 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:Application] Deactivation reason added: 10; deactivation reasons: 0 -> 1024; animating application lifecycle event: 0
+2026-12-25 16:15:45.634 Df rust-booster-mobile[14582:b48a] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.open
+2026-12-25 16:15:45.634 Df rust-booster-mobile[14582:b48a] [com.apple.BoardServices:Injection] activating monitor for service com.apple.frontboard.workspace-service
+2026-12-25 16:15:45.634 Df rust-booster-mobile[14582:b491] [com.apple.runningboard:connection] Handshake succeeded
+2026-12-25 16:15:45.635 Df rust-booster-mobile[14582:b491] [com.apple.runningboard:connection] Identity resolved as app<com.aadityashah.rustbooster((null))>
+2026-12-25 16:15:45.637 Df rust-booster-mobile[14582:b48d] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002101540>
+2026-12-25 16:15:45.637 Df rust-booster-mobile[14582:b48d] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x600001701340>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 751 (elapsed = 0).
+2026-12-25 16:15:45.638 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UIApplicationSceneKeyboardSettings on FBSSceneSettings
+2026-12-25 16:15:45.638 Df rust-booster-mobile[14582:b48a] [com.apple.FrontBoard:Common] FBSWorkspace registering source: com.apple.frontboard.systemappservices
+2026-12-25 16:15:45.639 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneOcclusionSettings> on FBSSceneSettings
+2026-12-25 16:15:45.641 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneInterfaceProtectionSettings> on FBSSceneSettings
+2026-12-25 16:15:45.641 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferencesHostSettingsExtension on FBSSceneSettings
+2026-12-25 16:15:45.641 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneSafeAreaSettingsExtension on FBSSceneSettings
+2026-12-25 16:15:45.643 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneLayoutPreferenceClientSettingsExtension on FBSSceneClientSettings
+2026-12-25 16:15:45.643 Df rust-booster-mobile[14582:b48a] [com.apple.FrontBoard:Common] FBSWorkspace connected to endpoint : <BSServiceConnectionEndpoint: 0x60000020bbe0; target: com.apple.frontboard.systemappservices; service: com.apple.frontboard.workspace-service>
+2026-12-25 16:15:45.643 Df rust-booster-mobile[14582:b48a] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x6000030041b0 com.apple.frontboard.systemappservices> attempting immediate handshake from activate
+2026-12-25 16:15:45.643 Df rust-booster-mobile[14582:b48a] [com.apple.FrontBoard:Common] <FBSWorkspaceScenesClient:0x6000030041b0 com.apple.frontboard.systemappservices> sent handshake
+2026-12-25 16:15:45.644 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UIHomeAffordanceHostSceneSettings> on FBSSceneSettings
+2026-12-25 16:15:45.644 Df rust-booster-mobile[14582:b48a] [com.apple.runningboard:general] Added observer for process assertions expiration warning: <_RBSExpirationWarningClient: 0x6000002118c0>
+2026-12-25 16:15:45.644 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISystemShellSceneHostingEnvironmentSettings on FBSSceneSettings
+2026-12-25 16:15:45.645 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneRenderingEnvironmentSettings on FBSSceneSettings
+2026-12-25 16:15:45.646 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneRenderingEnvironmentClientSettings> on FBSSceneClientSettings
+2026-12-25 16:15:45.646 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneTransitioningHostSettings> on FBSSceneSettings
+2026-12-25 16:15:45.646 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneFocusSystemSettings> on FBSSceneSettings
+2026-12-25 16:15:45.646 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationSettingsExtension on FBSSceneSettings
+2026-12-25 16:15:45.647 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneOrientationClientSettingsExtension on FBSSceneClientSettings
+2026-12-25 16:15:45.648 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneWindowingControlClientSettings on FBSSceneClientSettings
+2026-12-25 16:15:45.649 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingContentSizePreferenceClientSettings> on FBSSceneClientSettings
+2026-12-25 16:15:45.649 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension _UISceneHostingTraitCollectionPropagationSettings on FBSSceneSettings
+2026-12-25 16:15:45.650 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationSettings> on FBSSceneSettings
+2026-12-25 16:15:45.651 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x102f06360> for initial
+2026-12-25 16:15:45.651 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingSheetPresentationClientSettings> on FBSSceneClientSettings
+2026-12-25 16:15:45.651 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:UIScreen] Evaluated capturing state as 0 on <UIScreen: 0x102f06360> for CADisplay KVO
+2026-12-25 16:15:45.651 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingEventDeferringSettings> on FBSSceneSettings
+2026-12-25 16:15:45.652 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneSettings
+2026-12-25 16:15:45.653 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <UIKit__UITypedKeyValueSceneSettings> on FBSSceneClientSettings
+2026-12-25 16:15:45.653 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneHostingViewControllerPreferencePropagationClientSettings> on FBSSceneClientSettings
+2026-12-25 16:15:45.653 Df rust-booster-mobile[14582:b48d] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneZoomTransitionSettings> on FBSSceneSettings
+2026-12-25 16:15:45.654 Df rust-booster-mobile[14582:b48e] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneSettingsCore on FBSSceneSettings
+2026-12-25 16:15:45.655 Df rust-booster-mobile[14582:b48e] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneClientSettingsCore on FBSSceneClientSettings
+2026-12-25 16:15:45.658 Df rust-booster-mobile[14582:b48a] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 1, category name = (null)
+2026-12-25 16:15:45.658 Df rust-booster-mobile[14582:b48a] [com.apple.Accessibility:AXSupportCommon] Read CategoryName: per-app = 0, category name = (null)
+2026-12-25 16:15:45.665 Df rust-booster-mobile[14582:b48e] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneSettings setting counterpart class: UIApplicationSceneSettings
+2026-12-25 16:15:45.665 Df rust-booster-mobile[14582:b48e] [com.apple.FrontBoard:SceneExtension] UIMutableApplicationSceneClientSettings setting counterpart class: UIApplicationSceneClientSettings
+2026-12-25 16:15:45.665 Df rust-booster-mobile[14582:b48a] [com.apple.dt.xctest:Default] Registering for test daemon availability notify post.
+2026-12-25 16:15:45.665 Df rust-booster-mobile[14582:b48e] [com.apple.FrontBoard:SceneExtension] Realizing settings extension FBSSceneTransitionContextCore on FBSSceneTransitionContext
+2026-12-25 16:15:45.667 Df rust-booster-mobile[14582:b48a] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-25 16:15:45.667 Df rust-booster-mobile[14582:b48a] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-25 16:15:45.667 Df rust-booster-mobile[14582:b48a] [com.apple.dt.xctest:Default] notify_get_state check indicated test daemon not ready.
+2026-12-25 16:15:45.670 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:UpdateScheduler] Selected display: name=LCD (PurpleMain), id=1
+2026-12-25 16:15:45.678 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:BackgroundTask] Will add backgroundTask with taskName: Persistent SceneSession Map Update, expirationHandler: <__NSGlobalBlock__: 0x1e61729e0>
+2026-12-25 16:15:45.682 A  rust-booster-mobile[14582:b491] (RunningBoardServices) didChangeInheritances
+2026-12-25 16:15:45.683 A  rust-booster-mobile[14582:b48f] (CoreFoundation) Loading Preferences From User Session CFPrefsD
+2026-12-25 16:15:45.685 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:BackgroundTask] Reusing background assertion <BKSProcessAssertion: 0x600002101540>
+2026-12-25 16:15:45.685 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:BackgroundTask] Incrementing reference count for background assertion <BKSProcessAssertion: 0x600002101540>
+2026-12-25 16:15:45.686 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:BackgroundTask] Created background task <_UIBackgroundTaskInfo: 0x60000170a6c0>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 751 (elapsed = 0).
+2026-12-25 16:15:45.686 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:Application] Deactivation reason added: 5; deactivation reasons: 1024 -> 1056; animating application lifecycle event: 1
+2026-12-25 16:15:45.687 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10410b170> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:45.687 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:InterfaceStyle] Should send trait collection or coordinate space update, interface style 1 -> 1, <UIWindowScene: 0x10410b170> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:45.688 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10410b170> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:45.688 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:HomeAffordanceObservation] Initializing: <_UIHomeAffordanceSceneNotifier: 0x6000029153b0>; with scene: <UIWindowScene: 0x10410b170>
+2026-12-25 16:15:45.689 Df rust-booster-mobile[14582:b48a] [com.apple.BacklightServices:scenes] 0x600000c05f20 setDelegate:<0x600000c10690 _UIBacklightEnvironment> hasDelegate:YES for environment:sceneID:com.aadityashah.rustbooster-default
+2026-12-25 16:15:45.689 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10410b170> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:45.689 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:EventDeferring] [0x600002915420] Initialized with scene: <UIWindowScene: 0x10410b170>; behavior: <_UIEventDeferringBehavior_iOS: 0x60000021c1e0>; availableForProcess: 1, systemShellManagesKeyboardFocus: 1
+2026-12-25 16:15:45.690 Df rust-booster-mobile[14582:b48a] [com.apple.BoardServices:XPCErrors] [C:2] Alloc com.apple.backboard.hid-services.xpc
+2026-12-25 16:15:45.691 Df rust-booster-mobile[14582:b48a] [com.apple.xpc:connection] [0x102f07590] activating connection: mach=false listener=false peer=false name=(anonymous)
+2026-12-25 16:15:45.693 Df rust-booster-mobile[14582:b48a] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x60000260dc20; process scope; status: target> was:none
+2026-12-25 16:15:45.693 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to LastOneWins
+2026-12-25 16:15:45.694 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:KeyWindow] Scene target of keyboard event deferring environment did change: 1; scene: UIWindowScene: 0x10410b170; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:15:45.694 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:EventDeferring] [0x600002915420] Scene target of event deferring environments did update: scene: 0x10410b170; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-25 16:15:45.694 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x10410b170; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:15:45.694 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:KeyWindow] Stack[KeyWindow] 0x600000c01230: Taking no further action for migration from LastOneWins -> SystemShellManaged as there are no scenes
+2026-12-25 16:15:45.694 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:KeyWindow] Setting default evaluation strategy for UIUserInterfaceIdiomPhone to SystemShellManaged
+2026-12-25 16:15:45.694 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:KeyWindow] Key window needs update: 0; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x10410b170; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x0; reason: UIWindowScene: 0x10410b170: Window scene became target of keyboard environment
+2026-12-25 16:15:45.695 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10410b170> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:45.695 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10410b170> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:45.698 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10410b170> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:45.698 F  rust-booster-mobile[14582:b48a] [com.apple.runtime-issues:UIKit App Config] `UIScene` lifecycle will soon be required. Failure to adopt will result in an assert in the future.
+2026-12-25 16:15:45.698 A  rust-booster-mobile[14582:b48a] (libsystem_trace.dylib) Activity for state dumps
+2026-12-25 16:15:45.699 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10410b170> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:45.699 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:15:45.700 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:Application] Ignoring already applied deactivation reason: 5; deactivation reasons: 1056
+2026-12-25 16:15:45.700 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:Application] Deactivation reason added: 11; deactivation reasons: 1056 -> 3104; animating application lifecycle event: 1
+2026-12-25 16:15:45.700 Df rust-booster-mobile[14582:b48a] [com.apple.KeyboardArbiter:Client] startConnection
+2026-12-25 16:15:45.700 Df rust-booster-mobile[14582:b491] [com.apple.BackBoard:EventDelivery] BKSHIDEventObserver - connection activation
+2026-12-25 16:15:45.700 Df rust-booster-mobile[14582:b48a] [com.apple.xpc:connection] [0x1040072f0] activating connection: mach=true listener=false peer=false name=com.apple.UIKit.KeyboardManagement.hosted
+2026-12-25 16:15:45.702 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:Application] Deactivation reason removed: 10; deactivation reasons: 3104 -> 2080; animating application lifecycle event: 1
+2026-12-25 16:15:45.703 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:Application] Deactivation reason added: 12; deactivation reasons: 2080 -> 6176; animating application lifecycle event: 1
+2026-12-25 16:15:45.703 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:Application] Deactivation reason removed: 11; deactivation reasons: 6176 -> 4128; animating application lifecycle event: 1
+2026-12-25 16:15:45.704 Df rust-booster-mobile[14582:b48a] [com.apple.FrontBoard:SceneExtension] Realizing settings extension <_UISceneIntelligenceSupportSettings> on FBSSceneSettings
+2026-12-25 16:15:45.705 Df rust-booster-mobile[14582:b492] [com.apple.UIIntelligenceSupport:xpc] establishing connection to agent
+2026-12-25 16:15:45.705 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10410b170> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:45.706 Df rust-booster-mobile[14582:b492] [com.apple.xpc:session] [0x60000210c320] Session created.
+2026-12-25 16:15:45.706 Df rust-booster-mobile[14582:b492] [com.apple.xpc:session] [0x60000210c320] Session created from connection [0x104004510]
+2026-12-25 16:15:45.706 Df rust-booster-mobile[14582:b492] [com.apple.xpc:connection] [0x104004510] activating connection: mach=true listener=false peer=false name=com.apple.uiintelligencesupport.agent
+2026-12-25 16:15:45.708 Df rust-booster-mobile[14582:b48a] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:1 [E6392F45-312C-47AE-9A2E-245F634E9598] (reporting strategy default)>
+2026-12-25 16:15:45.708 Df rust-booster-mobile[14582:b48a] [com.apple.network:activity] Create activity from XPC object <nw_activity 50:2 [A0EF95E4-EA6B-4FDD-B512-633D30608075] (reporting strategy default)>
+2026-12-25 16:15:45.708 Df rust-booster-mobile[14582:b48a] [com.apple.network:activity] Set activity <nw_activity 50:1 [E6392F45-312C-47AE-9A2E-245F634E9598] (reporting strategy default)> as the global parent
+2026-12-25 16:15:45.708 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 1
+2026-12-25 16:15:45.708 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:BackgroundTask] Ending task with identifier 1 and description: <_UIBackgroundTaskInfo: 0x600001701340>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 751 (elapsed = 0), _expireHandler: (null)
+2026-12-25 16:15:45.709 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002101540> (used by background task with identifier 1: <_UIBackgroundTaskInfo: 0x600001701340>: taskID = 1, taskName = Launch Background Task for Coalescing, creationTime = 751 (elapsed = 0))
+2026-12-25 16:15:45.709 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:EventBus] Event Timing Profile for Touch: not found, path="/System/Library/EventTimingProfiles/Sim.Touch.plist"
+2026-12-25 16:15:45.709 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:EventBus] Event Timing Profile for Pencil: not found, path="/System/Library/EventTimingProfiles/Sim.Pencil.plist"
+2026-12-25 16:15:45.710 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:15:45.710 Df rust-booster-mobile[14582:b492] [com.apple.xpc:session] [0x60000210c320] Session activated
+2026-12-25 16:15:45.710 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10410b170> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:45.711 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:InterfaceStyle] Not push traits update to screen for new style 1, <UIWindowScene: 0x10410b170> (48CE1486-6B23-41F0-8DD5-447726EC14B1)
+2026-12-25 16:15:45.712 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:15:45.712 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:Application] Deactivation reason removed: 12; deactivation reasons: 4128 -> 32; animating application lifecycle event: 1
+2026-12-25 16:15:45.712 Df rust-booster-mobile[14582:b48a] [com.apple.KeyboardArbiter:Client] Send setDeactivating: N (-DeactivationReason:SuspendedEventsOnly)
+2026-12-25 16:15:45.713 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:Application] Deactivation reason removed: 5; deactivation reasons: 32 -> 0; animating application lifecycle event: 0
+2026-12-25 16:15:45.715 Sd rust-booster-mobile[14582:0] (79E72B83-2384-3A91-8EE7-4315E85E9A91) IOHIDManager State
+{
+    DispatchQueue = 0;
+    RunLoop = 1;
+    createOptions = 0;
+    isOpen = 0;
+    openOptions = 0;
+}
+2026-12-25 16:15:45.726 A  rust-booster-mobile[14582:b491] (RunningBoardServices) didChangeInheritances
+2026-12-25 16:15:45.760 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:Orientation] <UIWindowScene: 0x10410b170> (48CE1486-6B23-41F0-8DD5-447726EC14B1) Scene updated orientation preferences: none -> ( Pu )
+2026-12-25 16:15:45.762 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:KeyWindow] Key window API is scene-level: YES
+2026-12-25 16:15:45.762 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:KeyWindow] UIWindowScene: 0x10410b170: Window became key in scene: WinitUIWindow: 0x1040096c0; contextId: 0x8F261E36: reason: UIWindowScene: 0x10410b170: Window requested to become key in scene: 0x1040096c0
+2026-12-25 16:15:45.762 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:KeyWindow] Key window needs update: 1; currentKeyWindowScene: 0x0; evaluatedKeyWindowScene: 0x10410b170; currentApplicationKeyWindow: 0x0; evaluatedApplicationKeyWindow: 0x1040096c0; reason: UIWindowScene: 0x10410b170: Window requested to become key in scene: 0x1040096c0
+2026-12-25 16:15:45.762 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:KeyWindow] Window did become application key: WinitUIWindow: 0x1040096c0; contextId: 0x8F261E36; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:15:45.763 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:EventDeferring] [0x600002915420] Begin local event deferring requested for token: 0x6000026018c0; environments: 1; reason: UIWindowScene: 0x10410b170: Begin event deferring in keyboardFocus for window: 0x1040096c0
+2026-12-25 16:15:45.768 Df rust-booster-mobile[14582:b491] [com.apple.BackBoard:EventDelivery] BKSHIDEventDeliveryManager - connection activation
+2026-12-25 16:15:45.783 Df rust-booster-mobile[14582:b48a] [com.apple.xpc:connection] [0x104107420] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-12-25 16:15:45.784 Df rust-booster-mobile[14582:b48a] [com.apple.xpc:connection] [0x102f0ccc0] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-12-25 16:15:45.784 Df rust-booster-mobile[14582:b48a] [com.apple.xpc:connection] [0x104108180] activating connection: mach=true listener=false peer=false name=com.apple.metal.simulator
+2026-12-25 16:15:45.786 Df rust-booster-mobile[14582:b48e] [com.apple.BackBoard:EventDelivery] policyStatus:<BKSHIDEventDeliveryPolicyObserver: 0x60000260dc20; token: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default; status: ancestor> was:target
+2026-12-25 16:15:45.825 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:UpdateScheduler] Target list changed: <CADisplay:LCD PurpleMain>
+2026-12-25 16:15:45.868 Df rust-booster-mobile[14582:b48a] [com.apple.xpc:connection] [0x102f1ddc0] activating connection: mach=true listener=false peer=false name=com.apple.IOSurface.Remote
+2026-12-25 16:15:45.882 Df rust-booster-mobile[14582:b48a] [com.apple.xpc:connection] [0x104007cf0] activating connection: mach=true listener=false peer=false name=com.apple.lsd.mapdb
+2026-12-25 16:15:45.910 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:EventDeferring] [0x600002915420] Scene target of event deferring environments did update: scene: 0x10410b170; current systemShellManagesKeyboardFocus: 1; systemShellManagesKeyboardFocusForScene: 1; eligibleForRecordRemoval: 1;
+2026-12-25 16:15:45.910 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:KeyWindow] Scene became target of keyboard event deferring environment: UIWindowScene: 0x10410b170; scene identity: com.apple.frontboard.systemappservices/FBSceneManager:sceneID%3Acom.aadityashah.rustbooster-default
+2026-12-25 16:15:45.911 Df rust-booster-mobile[14582:b48a] [com.apple.KeyboardArbiter:Client] startConnection
+2026-12-25 16:15:45.911 Df rust-booster-mobile[14582:b48a] [com.apple.KeyboardArbiter:Client] handleKeyboardChange: set currentKeyboard:N (wasKeyboard:N)
+2026-12-25 16:15:45.915 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:KeyboardArbiterClientLog] isWritingToolsHandlingKeyboardTracking:Y (WT ready:Y, Arbiter ready:Y)
+2026-12-25 16:15:45.916 Df rust-booster-mobile[14582:b48a] [com.apple.UIKit:AppLifecycle] sceneOfRecord: sceneID: sceneID:com.aadityashah.rustbooster-default  persistentID: 48CE1486-6B23-41F0-8DD5-447726EC14B1
+2026-12-25 16:15:45.980 Df rust-booster-mobile[14582:b48a] [com.apple.network:activity] <nw_activity 50:1 [E6392F45-312C-47AE-9A2E-245F634E9598] (global parent) (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 825ms
+2026-12-25 16:15:45.980 Df rust-booster-mobile[14582:b48a] [com.apple.network:activity] <nw_activity 50:2 [A0EF95E4-EA6B-4FDD-B512-633D30608075] (reporting strategy default) complete (reason success)> complete with reason 2 (success), duration 825ms
+2026-12-25 16:15:45.980 Df rust-booster-mobile[14582:b48a] [com.apple.network:activity] Unsetting the global parent activity <nw_activity 50:1 [E6392F45-312C-47AE-9A2E-245F634E9598] (global parent) (reporting strategy default) complete (reason success)>
+2026-12-25 16:15:45.980 Df rust-booster-mobile[14582:b48a] [com.apple.network:activity] Unset the global parent activity
+2026-12-25 16:15:46.170 Df rust-booster-mobile[14582:b48a] [com.apple.Accessibility:AXCommon] Read Per-App on Init: Smart invert = (null)
+2026-12-25 16:15:46.208 Df rust-booster-mobile[14582:b48e] [com.apple.UIKit:BackgroundTask] Ending background task with UIBackgroundTaskIdentifier: 2
+2026-12-25 16:15:46.208 Df rust-booster-mobile[14582:b48e] [com.apple.UIKit:BackgroundTask] Ending task with identifier 2 and description: <_UIBackgroundTaskInfo: 0x60000170a6c0>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 751 (elapsed = 0), _expireHandler: <__NSGlobalBlock__: 0x1e61729e0>
+2026-12-25 16:15:46.208 Df rust-booster-mobile[14582:b48e] [com.apple.UIKit:BackgroundTask] Decrementing reference count for assertion <BKSProcessAssertion: 0x600002101540> (used by background task with identifier 2: <_UIBackgroundTaskInfo: 0x60000170a6c0>: taskID = 2, taskName = Persistent SceneSession Map Update, creationTime = 751 (elapsed = 0))
+2026-12-25 16:15:46.208 Df rust-booster-mobile[14582:b48e] [com.apple.UIKit:BackgroundTask] Will invalidate assertion: <BKSProcessAssertion: 0x600002101540> for task identifier: 2
+2026-12-25 16:15:46.786 A  rust-booster-mobile[14582:b491] (RunningBoardServices) didChangeInheritances
