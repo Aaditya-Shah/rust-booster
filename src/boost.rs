@@ -1,0 +1,330 @@
+//! The boost engine: applies a profile, launches the game, watches it, and
+//! restores everything afterwards. Every step is reported back for the log.
+
+use crate::config::{BoostProfile, Game, LogKind};
+use crate::monitor::ProcInfo;
+use crate::platform::{self, Priority};
+use std::path::PathBuf;
+
+#[derive(Clone, Debug)]
+pub struct ClosedApp {
+    pub name: String,
+    pub exe: Option<PathBuf>,
+}
+
+#[derive(Clone, Debug)]
+pub struct BoostSession {
+    pub game: Option<Game>,
+    pub profile: BoostProfile,
+    pub started: i64,
+    pub prev_power: Option<String>,
+    pub closed: Vec<ClosedApp>,
+    pub boosted_pids: Vec<u32>,
+    pub game_seen: bool,
+    pub missing_ticks: u32,
+    pub waiting_ticks: u32,
+    pub priority_warned: bool,
+    pub mem_freed_mb: u64,
+}
+
+pub type Report = Vec<(LogKind, String)>;
+
+/// Processes Rust Booster never closes, whatever the list says.
+const PROTECTED: &[&str] = &[
+    "system", "idle", "registry", "smss", "csrss", "wininit", "winlogon", "services", "lsass", "svchost", "dwm",
+    "explorer", "fontdrvhost", "sihost", "ctfmon", "audiodg", "conhost", "runtimebroker", "searchhost", "startmenuexperiencehost",
+    "shellexperiencehost", "textinputhost", "securityhealthservice", "msmpeng", "init", "systemd", "kthreadd", "xorg", "xwayland",
+    "gnome-shell", "kwin_x11", "kwin_wayland", "plasmashell", "pipewire", "pipewire-pulse", "wireplumber", "pulseaudio", "dbus-daemon",
+    "sddm", "gdm", "lightdm", "launchd", "kernel_task", "windowserver", "loginwindow", "finder", "dock", "systemuiserver",
+    "coreaudiod", "steam", "steamwebhelper", "steamservice", "epicgameslauncher", "galaxyclient", "rust-booster", "rust booster",
+];
+
+pub fn norm_name(name: &str) -> String {
+    let n = name.trim().to_lowercase();
+    n.strip_suffix(".exe").map(String::from).unwrap_or(n)
+}
+
+pub fn is_protected(name: &str) -> bool {
+    let n = norm_name(name);
+    PROTECTED.contains(&n.as_str())
+}
+
+/// Apps that are usually safe to close while gaming.
+pub fn suggestions() -> Vec<(&'static str, &'static str)> {
+    if cfg!(windows) {
+        vec![
+            ("onedrive", "OneDrive sync"),
+            ("dropbox", "Dropbox sync"),
+            ("googledrivefs", "Google Drive sync"),
+            ("spotify", "Spotify"),
+            ("ms-teams", "Microsoft Teams"),
+            ("teams", "Microsoft Teams (classic)"),
+            ("slack", "Slack"),
+            ("skype", "Skype"),
+            ("zoom", "Zoom"),
+            ("adobearm", "Adobe updater"),
+            ("ccxprocess", "Adobe Creative Cloud"),
+            ("chrome", "Google Chrome"),
+            ("msedge", "Microsoft Edge"),
+            ("firefox", "Firefox"),
+            ("opera", "Opera"),
+            ("brave", "Brave"),
+            ("discord", "Discord"),
+        ]
+    } else if cfg!(target_os = "macos") {
+        vec![
+            ("dropbox", "Dropbox"),
+            ("google drive", "Google Drive"),
+            ("onedrive", "OneDrive"),
+            ("spotify", "Spotify"),
+            ("microsoft teams", "Microsoft Teams"),
+            ("slack", "Slack"),
+            ("zoom.us", "Zoom"),
+            ("google chrome", "Google Chrome"),
+            ("safari", "Safari"),
+            ("firefox", "Firefox"),
+            ("discord", "Discord"),
+        ]
+    } else {
+        vec![
+            ("dropbox", "Dropbox"),
+            ("insync", "Insync"),
+            ("spotify", "Spotify"),
+            ("teams-for-linux", "Teams for Linux"),
+            ("slack", "Slack"),
+            ("zoom", "Zoom"),
+            ("tracker-miner-fs-3", "GNOME file indexer"),
+            ("baloo_file", "KDE file indexer"),
+            ("chrome", "Google Chrome"),
+            ("firefox", "Firefox"),
+            ("discord", "Discord"),
+        ]
+    }
+}
+
+/// The list a new install starts with: sync clients, chat and updaters. Browsers and Discord are offered, not preselected.
+pub fn default_close_list() -> Vec<String> {
+    suggestions()
+        .into_iter()
+        .map(|(n, _)| n.to_string())
+        .filter(|n| !matches!(n.as_str(), "chrome" | "msedge" | "firefox" | "opera" | "brave" | "discord" | "google chrome" | "safari"))
+        .collect()
+}
+
+fn matches_game(p: &ProcInfo, game: &Game) -> bool {
+    if let (Some(exe), Some(gexe)) = (&p.exe, &game.exe) {
+        if exe == gexe {
+            return true;
+        }
+    }
+    if let (Some(exe), Some(dir)) = (&p.exe, &game.install_dir) {
+        if exe.starts_with(dir) {
+            return true;
+        }
+    }
+    false
+}
+
+pub fn game_processes<'a>(procs: &'a [ProcInfo], game: &Game) -> Vec<&'a ProcInfo> {
+    procs.iter().filter(|p| matches_game(p, game)).collect()
+}
+
+/// Runs on a worker thread.
+pub fn start(profile: BoostProfile, game: Option<Game>, procs: Vec<ProcInfo>) -> (BoostSession, Report, u64) {
+    let mut rep: Report = Vec::new();
+    let mut s = BoostSession {
+        game: game.clone(),
+        profile: profile.clone(),
+        started: crate::config::now(),
+        prev_power: None,
+        closed: Vec::new(),
+        boosted_pids: Vec::new(),
+        game_seen: false,
+        missing_ticks: 0,
+        waiting_ticks: 0,
+        priority_warned: false,
+        mem_freed_mb: 0,
+    };
+    let label = game.as_ref().map(|g| g.name.clone()).unwrap_or_else(|| "manual boost".into());
+    rep.push((LogKind::Info, format!("Boost started ({label}).")));
+
+    // 1. Power plan
+    if profile.performance_power {
+        if cfg!(target_os = "macos") && !platform::is_admin() {
+            rep.push((LogKind::Warning, "Skipped the power mode change: macOS needs your password for that. Use the Tweaks page.".into()));
+        } else {
+            match (platform::power_current(), platform::power_performance_id()) {
+                (Some(cur), Some(perf)) if cur.id != perf => match platform::power_set(&perf) {
+                    Ok(()) => {
+                        rep.push((LogKind::Change, format!("Switched power mode from {} to performance.", cur.label)));
+                        s.prev_power = Some(cur.id);
+                    }
+                    Err(e) => rep.push((LogKind::Warning, format!("Couldn't switch the power mode: {e}"))),
+                },
+                (Some(_), Some(_)) => rep.push((LogKind::Info, "Power mode was already set for performance.".into())),
+                _ => rep.push((LogKind::Warning, format!("Skipped the power mode: {}", platform::power_unavailable_reason()))),
+            }
+        }
+    }
+
+    // 2. Close background apps
+    if profile.close_apps && !profile.apps_to_close.is_empty() {
+        let wanted: Vec<String> = profile.apps_to_close.iter().map(|n| norm_name(n)).collect();
+        let me = std::process::id();
+        let mut sys = sysinfo::System::new().expect("system info");
+        sys.refresh_processes(sysinfo::ProcessesToUpdate::All, true);
+        let mut closed_names = std::collections::BTreeSet::new();
+        for p in &procs {
+            let n = norm_name(&p.name);
+            if p.pid == me || is_protected(&n) || !wanted.contains(&n) {
+                continue;
+            }
+            if let Some(g) = &game {
+                if matches_game(p, g) {
+                    continue;
+                }
+            }
+            if let Some(proc_) = sys.process(sysinfo::Pid::from_u32(p.pid)) {
+                if proc_.kill() {
+                    if closed_names.insert(n.clone()) {
+                        s.closed.push(ClosedApp { name: p.name.clone(), exe: p.exe.clone() });
+                    }
+                }
+            }
+        }
+        if s.closed.is_empty() {
+            rep.push((LogKind::Info, "None of the apps on your close list were running.".into()));
+        } else {
+            let names: Vec<_> = s.closed.iter().map(|c| c.name.clone()).collect();
+            rep.push((LogKind::Change, format!("Closed {} background app(s): {}.", names.len(), names.join(", "))));
+        }
+    }
+
+    // 3. Memory
+    let mut freed = 0u64;
+    if profile.clean_memory {
+        if platform::memory_clean_needs_admin() {
+            rep.push((LogKind::Info, "Skipped the memory clean-up during boost because it needs admin rights. You can run it from the Memory page.".into()));
+        } else {
+            let before = available_mb();
+            match platform::clean_memory() {
+                Ok(msg) => {
+                    std::thread::sleep(std::time::Duration::from_millis(400));
+                    freed = available_mb().saturating_sub(before);
+                    s.mem_freed_mb = freed;
+                    rep.push((LogKind::Change, format!("{msg} About {freed} MB more is free.")));
+                }
+                Err(e) => rep.push((LogKind::Warning, format!("Memory clean-up failed: {e}"))),
+            }
+        }
+    }
+
+    // 4. DNS
+    if profile.flush_dns && !cfg!(target_os = "macos") {
+        match platform::flush_dns() {
+            Ok(m) => rep.push((LogKind::Change, m)),
+            Err(e) => rep.push((LogKind::Warning, format!("DNS flush skipped: {e}"))),
+        }
+    }
+
+    // 5. Launch
+    if let Some(g) = &game {
+        let r = if let Some(exe) = &g.exe {
+            if exe.exists() {
+                platform::launch_exe(exe, profile.use_gamemode).map(|_| ())
+            } else if let Some(u) = &g.launch_url {
+                platform::open_url(u)
+            } else {
+                Err(format!("{} was not found.", exe.display()))
+            }
+        } else if let Some(u) = &g.launch_url {
+            platform::open_url(u)
+        } else {
+            Err("No way to launch this game is known.".into())
+        };
+        match r {
+            Ok(()) => rep.push((LogKind::Info, format!("Launched {}.", g.name))),
+            Err(e) => rep.push((LogKind::Error, format!("Couldn't launch {}: {e}", g.name))),
+        }
+    }
+    (s, rep, freed)
+}
+
+fn available_mb() -> u64 {
+    let mut sys = sysinfo::System::new().expect("system info");
+    sys.refresh_memory();
+    sys.available_memory() / (1024 * 1024)
+}
+
+/// Called every monitor tick while a boost with a game is running.
+/// Returns true when the game has exited and the boost should end.
+pub fn watch(s: &mut BoostSession, procs: &[ProcInfo], rep: &mut Report) -> bool {
+    let Some(game) = s.game.clone() else { return false };
+    let mine = game_processes(procs, &game);
+    if mine.is_empty() {
+        if s.game_seen {
+            s.missing_ticks += 1;
+            return s.missing_ticks >= 6;
+        }
+        s.waiting_ticks += 1;
+        if s.waiting_ticks == 240 {
+            rep.push((LogKind::Warning, format!("Didn't see {} start. The boost stays on until you end it.", game.name)));
+        }
+        return false;
+    }
+    s.missing_ticks = 0;
+    if !s.game_seen {
+        s.game_seen = true;
+        rep.push((LogKind::Info, format!("Detected {} running.", game.name)));
+    }
+    if s.profile.high_priority {
+        for p in mine {
+            if s.boosted_pids.contains(&p.pid) {
+                continue;
+            }
+            s.boosted_pids.push(p.pid);
+            match platform::set_priority(p.pid, Priority::High) {
+                Ok(()) => rep.push((LogKind::Change, format!("Set {} to high priority.", p.name))),
+                Err(e) => {
+                    if !s.priority_warned {
+                        s.priority_warned = true;
+                        rep.push((LogKind::Warning, format!("Couldn't raise {}'s priority: {e}", p.name)));
+                    }
+                }
+            }
+        }
+    }
+    false
+}
+
+/// Undoes everything the session changed. Runs on a worker thread.
+pub fn restore(s: BoostSession) -> Report {
+    let mut rep: Report = Vec::new();
+    if let Some(prev) = &s.prev_power {
+        match platform::power_set(prev) {
+            Ok(()) => rep.push((LogKind::Undo, "Restored your previous power mode.".into())),
+            Err(e) => rep.push((LogKind::Error, format!("Couldn't restore the power mode: {e}"))),
+        }
+    }
+    for pid in &s.boosted_pids {
+        let _ = platform::set_priority(*pid, Priority::Normal);
+    }
+    if s.profile.relaunch_closed_apps {
+        let mut n = 0;
+        for c in &s.closed {
+            if let Some(exe) = &c.exe {
+                if platform::launch_exe(exe, false).is_ok() {
+                    n += 1;
+                }
+            }
+        }
+        if n > 0 {
+            rep.push((LogKind::Undo, format!("Reopened {n} app(s) that were closed for the boost.")));
+        }
+    } else if !s.closed.is_empty() {
+        rep.push((LogKind::Info, format!("{} app(s) were closed for the boost and left closed (you can change this in the profile).", s.closed.len())));
+    }
+    let mins = (crate::config::now() - s.started).max(0) / 60;
+    rep.push((LogKind::Undo, format!("Boost ended after {mins} min. Everything it changed is back.")));
+    rep
+}

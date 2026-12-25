@@ -1,0 +1,8 @@
+[Desktop Entry]
+Type=Application
+Name=Rust Booster
+Comment=Game booster and system monitor
+Exec=rust-booster
+Icon=rust-booster
+Categories=Game;Utility;System;
+Terminal=false

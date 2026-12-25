@@ -1,0 +1,12 @@
+name: Feature request
+description: Suggest an idea for Rust Booster
+labels: [enhancement]
+body:
+  - type: textarea
+    attributes:
+      label: What would you like?
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Why would it help?

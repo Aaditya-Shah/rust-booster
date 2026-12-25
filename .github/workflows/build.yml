@@ -1,0 +1,110 @@
+name: Build
+
+on:
+  push:
+    branches: [main]
+    tags: ["v*"]
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+env:
+  CARGO_TERM_COLOR: always
+
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo build --release
+      - name: Package
+        shell: pwsh
+        run: |
+          New-Item -ItemType Directory -Force dist/RustBooster | Out-Null
+          Copy-Item target/release/rust-booster.exe "dist/RustBooster/Rust Booster.exe"
+          Copy-Item README.md dist/RustBooster/
+          Compress-Archive -Path dist/RustBooster/* -DestinationPath dist/RustBooster-windows-x64.zip
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RustBooster-windows-x64
+          path: dist/RustBooster-windows-x64.zip
+
+  linux:
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+      - uses: Swatinem/rust-cache@v2
+      - run: cargo build --release
+      - name: Package
+        run: |
+          mkdir -p dist/rust-booster
+          cp target/release/rust-booster dist/rust-booster/
+          cp packaging/rust-booster.desktop assets/icon.png README.md dist/rust-booster/
+          cat > dist/rust-booster/install.sh <<'SH'
+          #!/bin/sh
+          # Installs Rust Booster for your user account (no root needed).
+          set -e
+          d="$(cd "$(dirname "$0")" && pwd)"
+          mkdir -p "$HOME/.local/bin" "$HOME/.local/share/applications" "$HOME/.local/share/icons/hicolor/1024x1024/apps"
+          install -m 755 "$d/rust-booster" "$HOME/.local/bin/rust-booster"
+          install -m 644 "$d/icon.png" "$HOME/.local/share/icons/hicolor/1024x1024/apps/rust-booster.png"
+          sed "s|Exec=rust-booster|Exec=$HOME/.local/bin/rust-booster|" "$d/rust-booster.desktop" > "$HOME/.local/share/applications/rust-booster.desktop"
+          echo "Rust Booster is installed. Find it in your app menu."
+          SH
+          chmod +x dist/rust-booster/install.sh
+          tar -C dist -czf dist/RustBooster-linux-x64.tar.gz rust-booster
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RustBooster-linux-x64
+          path: dist/RustBooster-linux-x64.tar.gz
+
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
+      - uses: Swatinem/rust-cache@v2
+      - run: |
+          cargo build --release --target aarch64-apple-darwin
+          cargo build --release --target x86_64-apple-darwin
+      - name: Package universal .app
+        run: |
+          VERSION=$(grep -m1 '^version' Cargo.toml | cut -d'"' -f2)
+          APP="dist/Rust Booster.app"
+          mkdir -p "$APP/Contents/MacOS" "$APP/Contents/Resources"
+          lipo -create -output "$APP/Contents/MacOS/rust-booster" \
+            target/aarch64-apple-darwin/release/rust-booster target/x86_64-apple-darwin/release/rust-booster
+          sed "s/VERSION/$VERSION/g" packaging/Info.plist > "$APP/Contents/Info.plist"
+          mkdir -p AppIcon.iconset
+          for s in 16 32 128 256 512; do
+            sips -z $s $s assets/icon.png --out AppIcon.iconset/icon_${s}x${s}.png >/dev/null
+            d=$((s*2)); sips -z $d $d assets/icon.png --out AppIcon.iconset/icon_${s}x${s}@2x.png >/dev/null
+          done
+          iconutil -c icns AppIcon.iconset -o "$APP/Contents/Resources/AppIcon.icns"
+          codesign --force --deep -s - "$APP"
+          hdiutil create -volname "Rust Booster" -srcfolder "$APP" -ov -format UDZO dist/RustBooster-macos-universal.dmg
+      - uses: actions/upload-artifact@v4
+        with:
+          name: RustBooster-macos-universal
+          path: dist/RustBooster-macos-universal.dmg
+
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [windows, linux, macos]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+          merge-multiple: true
+      - uses: softprops/action-gh-release@v2
+        with:
+          files: artifacts/*
+          generate_release_notes: true

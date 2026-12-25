@@ -1,0 +1,24 @@
+name: Bug report
+description: Something isn't working
+labels: [bug]
+body:
+  - type: textarea
+    attributes:
+      label: What happened?
+      description: What did you do, and what did you expect instead?
+    validations:
+      required: true
+  - type: dropdown
+    attributes:
+      label: Operating system
+      options: [Windows 11, Windows 10, Linux, macOS]
+    validations:
+      required: true
+  - type: input
+    attributes:
+      label: Rust Booster version
+      description: Shown on the About page.
+  - type: textarea
+    attributes:
+      label: Activity log
+      description: Paste relevant lines from Activity → Export. Remove anything private first.
