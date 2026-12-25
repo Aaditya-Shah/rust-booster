@@ -1,6 +1,6 @@
 #!/usr/bin/env bash
 # Boots an iPhone Simulator, opens every tab with made-up demo data and saves screenshots.
-set -euo pipefail
+set -uo pipefail
 APP=$1; SHOTS=$2
 ID=com.aadityashah.rustbooster
 mkdir -p "$SHOTS"
@@ -25,4 +25,6 @@ xcrun simctl terminate "$DEV" "$ID" 2>/dev/null || true
 xcrun simctl launch "$DEV" "$ID"
 sleep 10
 xcrun simctl io "$DEV" screenshot "$SHOTS/ios-real-run.png"
-xcrun simctl spawn "$DEV" launchctl list | grep -q "$ID" && echo "App is running" || { echo "App is not running"; exit 1; }
+xcrun simctl spawn "$DEV" log show --last 3m --style compact --predicate 'process == "rust-booster-mobile"' > "$SHOTS/ios-log.txt" 2>&1 || true
+cp ~/Library/Logs/DiagnosticReports/rust-booster-mobile* "$SHOTS/" 2>/dev/null || true
+if xcrun simctl spawn "$DEV" launchctl list | grep -q "$ID"; then echo "App is running"; else echo "App is not running"; tail -50 "$SHOTS/ios-log.txt"; exit 1; fi

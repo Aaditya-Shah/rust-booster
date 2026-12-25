@@ -111,6 +111,29 @@ jobs:
           name: RustBooster-ios-screenshots
           path: shots
 
+  # Puts the latest builds and screenshots on the "mobile-builds" branch, so they
+  # can be fetched with plain git (handy for tools that can't open Actions artifacts).
+  publish-builds:
+    if: always() && github.event_name != 'pull_request'
+    needs: [android, android-test, ios]
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v4
+        with:
+          path: out
+          merge-multiple: true
+      - name: Push to mobile-builds branch
+        run: |
+          cd out
+          ls -la
+          git init -q -b mobile-builds
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          echo "Mobile builds from ${GITHUB_SHA::7} (run ${GITHUB_RUN_NUMBER}). Android: ${{ needs.android.result }}, emulator test: ${{ needs.android-test.result }}, iOS: ${{ needs.ios.result }}" > README.md
+          git add -A
+          git commit -q -m "Mobile builds from ${GITHUB_SHA::7}"
+          git push -f "https://x-access-token:${{ github.token }}@github.com/${GITHUB_REPOSITORY}.git" mobile-builds
+
   release:
     if: startsWith(github.ref, 'refs/tags/v') || inputs.release_tag != ''
     needs: [android, android-test, ios]
