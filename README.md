@@ -13,7 +13,7 @@
 ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Linux%20%7C%20macOS-60a5fa)
 [![Stars](https://img.shields.io/github/stars/Aaditya-Shah/rust-booster?style=social)](https://github.com/Aaditya-Shah/rust-booster/stargazers)
 
-**🎉 Rust Booster 0.1.0 is out for Windows, Linux and macOS. [Get it here](https://github.com/Aaditya-Shah/rust-booster/releases/tag/v0.1.0).**
+**🎉 Rust Booster 0.1.0 is out for Windows, Linux and macOS, and now for Android and iPhone too. [Get it here](https://github.com/Aaditya-Shah/rust-booster/releases/tag/v0.1.0).**
 
 [**Download**](#download) · [**Website**](https://skillaaditya.me/rust-booster/) · [**Features**](#features) · [**Screenshots**](#screenshots)
 
@@ -65,8 +65,32 @@
 | **Windows 10/11** | [RustBooster-windows-x64.zip](https://github.com/Aaditya-Shah/rust-booster/releases/latest/download/RustBooster-windows-x64.zip) (3.4 MB) | Unzip and run `Rust Booster.exe`. If SmartScreen warns, choose *More info → Run anyway*. |
 | **Linux x64** | [RustBooster-linux-x64.tar.gz](https://github.com/Aaditya-Shah/rust-booster/releases/latest/download/RustBooster-linux-x64.tar.gz) (4.1 MB) | Extract, then run `./install.sh` (adds it to your app menu) or `./rust-booster`. |
 | **macOS 11+** | [RustBooster-macos-universal.dmg](https://github.com/Aaditya-Shah/rust-booster/releases/latest/download/RustBooster-macos-universal.dmg) (7.0 MB, Apple Silicon and Intel) | Drag to Applications. First launch: right-click → *Open* (the app isn't notarised yet). |
+| **Android 8+** | [RustBooster-android.apk](https://github.com/Aaditya-Shah/rust-booster/releases/latest/download/RustBooster-android.apk) (15 MB) | Open the APK on your phone and allow *Install unknown apps* when Android asks. |
+| **iPhone and iPad, iOS 15+** | [RustBooster-ios-unsigned.ipa](https://github.com/Aaditya-Shah/rust-booster/releases/latest/download/RustBooster-ios-unsigned.ipa) (4 MB) | Not on the App Store yet, and iOS only installs signed apps. Sideload it with [AltStore](https://altstore.io) or [Sideloadly](https://sideloadly.io) and your own Apple ID (a free ID needs re-signing every 7 days), or sign it with an Apple Developer account. |
 
 All versions are on the [Releases page](https://github.com/Aaditya-Shah/rust-booster/releases). Every commit is also built by [GitHub Actions](https://github.com/Aaditya-Shah/rust-booster/actions).
+
+## On your phone
+
+The Android and iPhone apps share the desktop app's look and do what each phone system allows, without root or jailbreak.
+
+<p>
+<img src="docs/screenshots/mobile/android-home.png" alt="Home" width="200">
+<img src="docs/screenshots/mobile/android-games.png" alt="Games" width="200">
+<img src="docs/screenshots/mobile/android-boost.png" alt="Game mode" width="200">
+<img src="docs/screenshots/mobile/ios-games.png" alt="iPhone checklists" width="200">
+</p>
+
+| Feature | Android | iPhone |
+|---|---|---|
+| Live CPU, memory, battery, heat and storage | ✅ | ✅ |
+| Games list with a Play button and per-game settings | ✅ | – iOS doesn't let apps see other apps |
+| Game mode: Do Not Disturb while you play | ✅ after you allow it once | – use a Focus from Control Center |
+| Play timer and break reminder | ✅ | ✅ |
+| Latency test | ✅ | ✅ |
+| Closing other apps, overclocking | – not possible without root | – not possible |
+
+The app says plainly inside which of these your phone allows. Screenshots use made-up demo data.
 
 ## What works where
 
@@ -95,9 +119,13 @@ cd rust-booster
 cargo run --release
 ```
 
+The phone app lives in [`mobile/`](mobile) and is built by the *Mobile* workflow: `mobile/android/build-apk.sh` (Android SDK, NDK and `cargo-ndk`) and `mobile/ios/build-ios.sh` (a Mac with Xcode). `cargo run --release` in `mobile/` opens a phone-sized preview on a computer, and `--demo` shows made-up data.
+
 Needs Rust 1.85 or newer. No extra system libraries are needed to build on Linux. Run with `--demo` to see the app with made-up data.
 
 ## What's new
+
+**Phones (Dec 25, 2026):** Android app (APK) and iPhone app (unsigned .ipa), with live monitor, games list, game mode, latency test and storage.
 
 **0.1.0 (Dec 25, 2026):** first public release, with builds for Windows, Linux and macOS, the game library, one-click boost, live monitor, processes, memory clean-up, latency check, startup apps, tweaks and the activity log.
 
@@ -107,6 +135,8 @@ Needs Rust 1.85 or newer. No extra system libraries are needed to build on Linux
 - [ ] In-game FPS overlay
 - [ ] Lutris and Battle.net libraries
 - [ ] Signed and notarised builds
+- [ ] Google Play and App Store releases
+- [ ] Phone app as a remote panel for the desktop app
 
 Ideas welcome: [open an issue](https://github.com/Aaditya-Shah/rust-booster/issues/new/choose).
 

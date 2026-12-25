@@ -59,6 +59,8 @@ h2{font-size:clamp(30px,4vw,44px);letter-spacing:-.02em;text-align:center;margin
 .step::before{counter-increment:s;content:counter(s);position:absolute;top:18px;right:20px;font-size:40px;font-weight:800;color:rgba(255,96,54,.18)}
 .step h3{font-size:16px;margin-bottom:6px}
 .step p{color:var(--dim);font-size:14px}
+.phones{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:16px;margin-top:24px}
+.phones img{width:100%;border-radius:22px;border:1px solid rgba(255,255,255,.08);box-shadow:0 18px 48px rgba(0,0,0,.45)}
 .dl{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
 .dl .card{text-align:center}
 .dl .big{font-size:40px;margin-bottom:6px}
@@ -77,7 +79,7 @@ footer a:hover{color:var(--text)}
 <body>
 <nav><div class="wrap">
   <a class="brand" href="#"><img src="assets/logo.png" alt="">Rust Booster</a>
-  <div class="links"><a href="#features">Features</a><a href="#tour">Tour</a><a href="#safety">Safety</a><a href="#download">Download</a></div>
+  <div class="links"><a href="#features">Features</a><a href="#tour">Tour</a><a href="#safety">Safety</a><a href="#phones">Phones</a><a href="#download">Download</a></div>
   <a class="btn ghost" href="https://github.com/Aaditya-Shah/rust-booster">★ Star on GitHub</a>
 </div></nav>
 
@@ -138,6 +140,17 @@ footer a:hover{color:var(--text)}
   </div>
 </div></section>
 
+<section id="phones"><div class="wrap">
+  <h2>On your phone too</h2>
+  <p class="sub">Android and iPhone apps with the same look. Live battery, heat and memory, your games with a Play button, game mode with Do Not Disturb, and a latency test. No root, no jailbreak, and the app says plainly what each phone allows.</p>
+  <div class="phones">
+    <img src="screenshots/mobile/android-home.png" alt="Rust Booster on Android: home" loading="lazy">
+    <img src="screenshots/mobile/android-games.png" alt="Rust Booster on Android: games" loading="lazy">
+    <img src="screenshots/mobile/android-boost.png" alt="Rust Booster on Android: game mode" loading="lazy">
+    <img src="screenshots/mobile/ios-home.png" alt="Rust Booster on iPhone: home" loading="lazy">
+  </div>
+</div></section>
+
 <section id="download"><div class="wrap">
   <h2>Download Rust Booster</h2>
   <p class="sub">Version 0.1.0, free forever. Pick your system. <a href="https://github.com/Aaditya-Shah/rust-booster/releases/tag/v0.1.0" style="color:var(--b)">Release notes</a> · <a href="https://github.com/Aaditya-Shah/rust-booster/releases" style="color:var(--b)">All versions</a></p>
@@ -145,6 +158,8 @@ footer a:hover{color:var(--text)}
     <div class="card"><div class="big">🪟</div><h3>Windows</h3><p>Windows 10 and 11, 64-bit</p><a class="btn primary" href="https://github.com/Aaditya-Shah/rust-booster/releases/latest/download/RustBooster-windows-x64.zip">Download .zip · 3.4 MB</a><small>Unzip and run Rust Booster.exe</small></div>
     <div class="card"><div class="big">🐧</div><h3>Linux</h3><p>x86-64, X11 and Wayland</p><a class="btn primary" href="https://github.com/Aaditya-Shah/rust-booster/releases/latest/download/RustBooster-linux-x64.tar.gz">Download .tar.gz · 4.1 MB</a><small>Extract and run ./install.sh</small></div>
     <div class="card"><div class="big">🍎</div><h3>macOS</h3><p>macOS 11+, Apple Silicon and Intel</p><a class="btn primary" href="https://github.com/Aaditya-Shah/rust-booster/releases/latest/download/RustBooster-macos-universal.dmg">Download .dmg · 7.0 MB</a><small>First launch: right-click → Open</small></div>
+    <div class="card"><div class="big">🤖</div><h3>Android</h3><p>Android 8 and newer</p><a class="btn primary" href="https://github.com/Aaditya-Shah/rust-booster/releases/latest/download/RustBooster-android.apk">Download .apk · 15 MB</a><small>Open it and allow Install unknown apps</small></div>
+    <div class="card"><div class="big">📱</div><h3>iPhone and iPad</h3><p>iOS 15 and newer</p><a class="btn primary" href="https://github.com/Aaditya-Shah/rust-booster/releases/latest/download/RustBooster-ios-unsigned.ipa">Download .ipa · 4 MB</a><small>Not on the App Store yet: sideload with AltStore or Sideloadly and your Apple ID</small></div>
   </div>
 </div></section>
 
