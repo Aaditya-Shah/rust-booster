@@ -1,3 +1,5 @@
 /target
 /dist
 *.pam
+/mobile/target
+/mobile/build
