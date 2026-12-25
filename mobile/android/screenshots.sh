@@ -22,5 +22,5 @@ done
 adb shell am start -S -W -n "$ACT" >/dev/null
 sleep 10
 adb exec-out screencap -p > "$SHOTS/android-real-run.png"
-adb logcat -d -s RustBooster:* AndroidRuntime:E DEBUG:* libc:F > "$SHOTS/logcat.txt" || true
+adb logcat -d -v brief RustBooster:V AndroidRuntime:E System.err:W DEBUG:V libc:F "*:S" > "$SHOTS/logcat.txt" || true
 if adb shell pidof "$PKG" >/dev/null; then echo "App is running"; else echo "App crashed"; cat "$SHOTS/logcat.txt"; exit 1; fi

@@ -323,7 +323,7 @@ impl eframe::App for MobileApp {
 
         egui::Panel::bottom("tabs")
             .resizable(false)
-            .frame(egui::Frame::new().fill(SIDEBAR).stroke(Stroke::new(1.0, BORDER)).inner_margin(Margin { left: 4, right: 4, top: 4, bottom: 6 }))
+            .frame(egui::Frame::new().fill(SIDEBAR).stroke(Stroke::new(1.0, BORDER)).inner_margin(Margin { left: 4, right: 4, top: 4, bottom: if cfg!(target_os = "android") { 18 } else { 6 } }))
             .show(ui, |ui| self.tab_bar(ui));
 
         egui::CentralPanel::default()

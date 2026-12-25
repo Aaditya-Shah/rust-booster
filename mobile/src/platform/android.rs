@@ -73,7 +73,7 @@ impl Backend {
                 n += 1;
             }
         }
-        let (cur_mhz, max_mhz, speed_pct) = if n > 0 && max > 0 {
+        let (cur_mhz, max_mhz, speed_pct) = if n > 0 && max > 0 && cur > 0 {
             let avg = cur / n;
             (Some((avg / 1000) as u32), Some((max / 1000) as u32), Some(avg as f32 / max as f32 * 100.0))
         } else {
@@ -164,6 +164,12 @@ impl Backend {
 
 /// A string extra from the launch intent (`adb shell am start ... --es page games`).
 pub fn extra(name: &str) -> Option<String> {
+    let v = extra_inner(name);
+    log::info!("launch extra {name}: {v:?}");
+    v
+}
+
+fn extra_inner(name: &str) -> Option<String> {
     with_env(|env, activity| {
         let intent = env.call_method(activity, "getIntent", "()Landroid/content/Intent;", &[])?.l()?;
         if intent.is_null() {
