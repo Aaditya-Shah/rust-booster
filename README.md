@@ -13,6 +13,8 @@
 ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Linux%20%7C%20macOS-60a5fa)
 [![Stars](https://img.shields.io/github/stars/Aaditya-Shah/rust-booster?style=social)](https://github.com/Aaditya-Shah/rust-booster/stargazers)
 
+**🎉 Rust Booster 0.1.0 is out for Windows, Linux and macOS. [Get it here](https://github.com/Aaditya-Shah/rust-booster/releases/tag/v0.1.0).**
+
 [**Download**](#download) · [**Website**](https://skillaaditya.me/rust-booster/) · [**Features**](#features) · [**Screenshots**](#screenshots)
 
 <img src="docs/screenshots/dashboard.png" alt="Rust Booster dashboard" width="900">
@@ -58,13 +60,13 @@
 
 ## Download
 
-| System | File | How to run |
+| System | File (v0.1.0) | How to run |
 |---|---|---|
-| **Windows 10/11** | [RustBooster-windows-x64.zip](https://github.com/Aaditya-Shah/rust-booster/releases/latest/download/RustBooster-windows-x64.zip) | Unzip and run `Rust Booster.exe`. If SmartScreen warns, choose *More info → Run anyway*. |
-| **Linux x64** | [RustBooster-linux-x64.tar.gz](https://github.com/Aaditya-Shah/rust-booster/releases/latest/download/RustBooster-linux-x64.tar.gz) | Extract, then run `./install.sh` (adds it to your app menu) or `./rust-booster`. |
-| **macOS 11+** | [RustBooster-macos-universal.dmg](https://github.com/Aaditya-Shah/rust-booster/releases/latest/download/RustBooster-macos-universal.dmg) | Drag to Applications. First launch: right-click → *Open* (the app isn't notarised yet). |
+| **Windows 10/11** | [RustBooster-windows-x64.zip](https://github.com/Aaditya-Shah/rust-booster/releases/latest/download/RustBooster-windows-x64.zip) (3.4 MB) | Unzip and run `Rust Booster.exe`. If SmartScreen warns, choose *More info → Run anyway*. |
+| **Linux x64** | [RustBooster-linux-x64.tar.gz](https://github.com/Aaditya-Shah/rust-booster/releases/latest/download/RustBooster-linux-x64.tar.gz) (4.1 MB) | Extract, then run `./install.sh` (adds it to your app menu) or `./rust-booster`. |
+| **macOS 11+** | [RustBooster-macos-universal.dmg](https://github.com/Aaditya-Shah/rust-booster/releases/latest/download/RustBooster-macos-universal.dmg) (7.0 MB, Apple Silicon and Intel) | Drag to Applications. First launch: right-click → *Open* (the app isn't notarised yet). |
 
-Every commit is also built by [GitHub Actions](https://github.com/Aaditya-Shah/rust-booster/actions).
+All versions are on the [Releases page](https://github.com/Aaditya-Shah/rust-booster/releases). Every commit is also built by [GitHub Actions](https://github.com/Aaditya-Shah/rust-booster/actions).
 
 ## What works where
 
@@ -94,6 +96,10 @@ cargo run --release
 ```
 
 Needs Rust 1.85 or newer. No extra system libraries are needed to build on Linux. Run with `--demo` to see the app with made-up data.
+
+## What's new
+
+**0.1.0 (Dec 25, 2026):** first public release, with builds for Windows, Linux and macOS, the game library, one-click boost, live monitor, processes, memory clean-up, latency check, startup apps, tweaks and the activity log.
 
 ## Roadmap
 
