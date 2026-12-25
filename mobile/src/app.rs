@@ -109,7 +109,7 @@ impl MobileApp {
                     game: platform::demo_apps().into_iter().nth(1),
                     started: Instant::now() - std::time::Duration::from_secs(23 * 60 + 14),
                     prev_dnd: Some(false),
-                    dnd_set: true,
+                    dnd_set: platform::CAN_DND,
                     break_minutes: 45,
                     reminded: false,
                 });
@@ -321,13 +321,16 @@ impl eframe::App for MobileApp {
             platform::keep_screen_on(want_on);
         }
 
+        // Keep clear of the notch, Dynamic Island and home indicator (iOS reports these).
+        let ins = ctx.input(|i| i.safe_area_insets()).0;
+        let m = |base: f32, extra: f32| (base + extra.max(0.0)).min(127.0) as i8;
         egui::Panel::bottom("tabs")
             .resizable(false)
-            .frame(egui::Frame::new().fill(SIDEBAR).stroke(Stroke::new(1.0, BORDER)).inner_margin(Margin { left: 4, right: 4, top: 4, bottom: if cfg!(target_os = "android") { 18 } else { 6 } }))
+            .frame(egui::Frame::new().fill(SIDEBAR).stroke(Stroke::new(1.0, BORDER)).inner_margin(Margin { left: m(4.0, ins.left), right: m(4.0, ins.right), top: 4, bottom: m(if cfg!(target_os = "android") { 18.0 } else { 6.0 }, ins.bottom * 0.6) }))
             .show(ui, |ui| self.tab_bar(ui));
 
         egui::CentralPanel::default()
-            .frame(egui::Frame::new().fill(theme::BG).inner_margin(Margin { left: 16, right: 16, top: 14, bottom: 0 }))
+            .frame(egui::Frame::new().fill(theme::BG).inner_margin(Margin { left: m(16.0, ins.left), right: m(16.0, ins.right), top: m(14.0, ins.top), bottom: 0 }))
             .show(ui, |ui| {
                 self.header(ui);
                 ui.add_space(12.0);

@@ -7,6 +7,9 @@ PKG=com.aadityashah.rustbooster
 ACT=$PKG/android.app.NativeActivity
 mkdir -p "$SHOTS"
 adb install -r "$APK"
+# The emulator's launcher sometimes shows "isn't responding" right after boot; let it settle.
+sleep 25
+adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS >/dev/null 2>&1 || true
 # Clean status bar: fixed clock, full battery, no notifications.
 adb shell settings put global sysui_demo_allowed 1
 adb shell am broadcast -a com.android.systemui.demo -e command enter >/dev/null
@@ -16,6 +19,8 @@ adb shell am broadcast -a com.android.systemui.demo -e command notifications -e 
 for p in home games boost network more; do
   adb shell am start -S -W -n "$ACT" --es demo 1 --es page "$p" >/dev/null
   sleep 7
+  adb shell am broadcast -a android.intent.action.CLOSE_SYSTEM_DIALOGS >/dev/null 2>&1 || true
+  sleep 1
   adb exec-out screencap -p > "$SHOTS/android-$p.png"
 done
 # Real run (emulator data only): must still be alive after 10 s.

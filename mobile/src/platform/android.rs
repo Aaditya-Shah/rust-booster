@@ -75,7 +75,7 @@ impl Backend {
                 n += 1;
             }
         }
-        let (cur_mhz, max_mhz, speed_pct) = if n > 0 && max > 0 && cur > 0 {
+        let (cur_mhz, max_mhz, speed_pct) = if n > 0 && max >= 100_000 && cur / n >= 100_000 {
             let avg = cur / n;
             (Some((avg / 1000) as u32), Some((max / 1000) as u32), Some(avg as f32 / max as f32 * 100.0))
         } else {

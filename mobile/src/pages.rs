@@ -145,7 +145,7 @@ impl MobileApp {
 
     // ---------------------------------------------------------------- Games
     pub fn page_games(&mut self, ui: &mut Ui) {
-        if !platform::CAN_LIST_APPS && !platform::demo() {
+        if !platform::CAN_LIST_APPS {
             return self.page_games_ios(ui);
         }
         self.load_apps();
@@ -347,7 +347,7 @@ impl MobileApp {
             full(ui);
             widgets::section_title(ui, "Settings");
             ui.add_space(4.0);
-            if platform::CAN_DND || platform::demo() {
+            if platform::CAN_DND {
                 let note = match self.dnd_access {
                     Some(true) => "Allowed. Alarms and starred contacts still come through.",
                     _ => "Android asks you once to allow this.",
@@ -376,7 +376,7 @@ impl MobileApp {
             full(ui);
             widgets::section_title(ui, "What a phone booster can and can't do");
             ui.add_space(6.0);
-            if android || platform::demo() {
+            if android {
                 support_row(ui, Some(true), "Open games with your settings", "Your games are listed and start from the Games tab.");
                 support_row(ui, self.dnd_access.filter(|a| *a), "Do Not Disturb while you play", "Turns on when game mode starts and goes back after.");
                 support_row(ui, Some(true), "Live battery, heat, memory and storage", "Read straight from Android.");
@@ -482,13 +482,13 @@ impl MobileApp {
             ui.add_space(4.0);
             widgets::muted(
                 ui,
-                if platform::CAN_DND || platform::demo() {
+                if platform::CAN_DND {
                     "Android doesn't let apps clear other apps' caches. Settings shows which apps use the most space and lets you clear them."
                 } else {
                     "iOS clears app caches by itself when space runs low. Settings, General, iPhone Storage shows what uses the most."
                 },
             );
-            if (platform::CAN_DND || platform::demo()) && widgets::ghost_button(ui, &format!("{}  Open storage settings", ic::HARD_DRIVES)).clicked() {
+            if (platform::CAN_DND) && widgets::ghost_button(ui, &format!("{}  Open storage settings", ic::HARD_DRIVES)).clicked() {
                 if let Err(e) = platform::open_settings(SettingsPage::Storage) {
                     self.toast(e);
                 }
@@ -511,7 +511,7 @@ impl MobileApp {
             if !state.is_empty() {
                 widgets::muted(ui, state);
             }
-            if (platform::CAN_DND || platform::demo()) && widgets::ghost_button(ui, &format!("{}  Battery settings", ic::BATTERY_CHARGING)).clicked() {
+            if (platform::CAN_DND) && widgets::ghost_button(ui, &format!("{}  Battery settings", ic::BATTERY_CHARGING)).clicked() {
                 if let Err(e) = platform::open_settings(SettingsPage::Battery) {
                     self.toast(e);
                 }
