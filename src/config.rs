@@ -108,6 +108,16 @@ pub struct Settings {
     pub temperature_fahrenheit: bool,
     pub confirm_before_closing_apps: bool,
     pub auto_scan_on_start: bool,
+    /// Apps that Optimize never closes (lowercase names without extension).
+    #[serde(default = "default_keep")]
+    pub keep_apps: Vec<String>,
+}
+
+pub fn default_keep() -> Vec<String> {
+    ["steam", "epicgameslauncher", "galaxyclient", "discord", "obs", "obs64", "nvidia share", "nvcontainer", "radeonsoftware", "code", "terminal", "windowsterminal"]
+        .iter()
+        .map(|s| s.to_string())
+        .collect()
 }
 
 impl Default for Settings {
@@ -120,6 +130,7 @@ impl Default for Settings {
             temperature_fahrenheit: false,
             confirm_before_closing_apps: true,
             auto_scan_on_start: true,
+            keep_apps: default_keep(),
         }
     }
 }

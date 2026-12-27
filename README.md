@@ -35,7 +35,8 @@
 | 🎮 **Game library** | Finds games from Steam, Epic Games, GOG and Heroic, plus anything you add. Favourites, search, filters, play stats. |
 | ⚡ **One-click boost** | Per-game profiles: close chosen apps, high CPU priority, performance power mode, memory clean-up, DNS flush, Feral GameMode on Linux. Ends and restores itself when the game closes, and even recovers after a crash or power cut. |
 | 📈 **Live monitor** | CPU per core, memory, GPU load, temperatures, disks and network, with smooth live charts and a health score. |
-| 🧩 **Processes** | Search, sort, change priority or end any process. System processes are protected from boosts. |
+| 🧹 **Optimize** | One click closes background apps to free RAM, except the apps on your keep list. Shows how much memory it freed. `Ctrl+O`. |
+| 🧩 **Processes** | Closable apps show in red with a Close button, heavy ones flagged. System processes are always protected. Change priority or keep any app. |
 | 🧹 **Memory clean-up** | Working-set trim on Windows, page-cache drop on Linux, `purge` on macOS. |
 | 📡 **Latency check** | Latency, jitter and loss to Cloudflare, Google, Quad9, Steam, Epic and Xbox Live, graded S to D. |
 | 🚀 **Startup apps** | Turn apps off at sign-in and back on later. Nothing is deleted. |
@@ -48,6 +49,8 @@
 <table>
 <tr><td><img src="docs/screenshots/games.png" alt="Games"></td><td><img src="docs/screenshots/boost.png" alt="Boost"></td></tr>
 <tr><td align="center">Game library</td><td align="center">Boost in progress</td></tr>
+<tr><td><img src="docs/screenshots/optimize.png" alt="Optimize"></td><td><img src="docs/screenshots/dashboard.png" alt="Dashboard"></td></tr>
+<tr><td align="center">One-click Optimize</td><td align="center">Dashboard</td></tr>
 <tr><td><img src="docs/screenshots/processes.png" alt="Processes"></td><td><img src="docs/screenshots/network.png" alt="Network"></td></tr>
 <tr><td align="center">Processes</td><td align="center">Latency check</td></tr>
 <tr><td><img src="docs/screenshots/tweaks.png" alt="Tweaks"></td><td><img src="docs/screenshots/memory.png" alt="Memory"></td></tr>
@@ -125,6 +128,8 @@ The phone app lives in [`mobile/`](mobile) and is built by the *Mobile* workflow
 Needs Rust 1.85 or newer. No extra system libraries are needed to build on Linux. Run with `--demo` to see the app with made-up data.
 
 ## What's new
+
+**0.3.0 (Dec 27, 2026):** Optimize button that frees RAM by closing background apps you don't keep, and red closable rows with a Close button on the Processes page.
 
 **0.2.0 (Dec 25, 2026):** crash-safe restore. If Rust Booster closes unexpectedly during a boost, it undoes the boost the next time it starts.
 

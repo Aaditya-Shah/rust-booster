@@ -206,9 +206,41 @@ impl RustBooster {
         ui.add_space(14.0);
         theme::card(ui, |ui| {
             ui.set_width(ui.available_width());
+            widgets::section_title(ui, "Optimize keep list");
+            widgets::faint(ui, "Optimize never closes these apps. System processes are always protected too.");
+            ui.add_space(6.0);
+            let mut remove = None;
+            ui.horizontal_wrapped(|ui| {
+                for (i, n) in self.cfg.settings.keep_apps.iter().enumerate() {
+                    let chip = egui::Button::new(RichText::new(format!("{} {n}  {}", ic::PUSH_PIN, ic::X)).size(12.5).color(TEXT))
+                        .fill(theme::CARD_HI)
+                        .corner_radius(CornerRadius::same(255));
+                    if ui.add(chip).on_hover_text("Remove from the keep list").clicked() {
+                        remove = Some(i);
+                    }
+                }
+            });
+            if let Some(i) = remove {
+                self.cfg.settings.keep_apps.remove(i);
+            }
+            ui.horizontal(|ui| {
+                let r = ui.add(egui::TextEdit::singleline(&mut self.new_keep_name).hint_text("Add an app name, e.g. spotify").desired_width(240.0));
+                let enter = r.lost_focus() && ui.input(|i| i.key_pressed(egui::Key::Enter));
+                if (ui.button(format!("{} Keep", ic::PLUS)).clicked() || enter) && !self.new_keep_name.trim().is_empty() {
+                    let n = crate::boost::norm_name(&self.new_keep_name);
+                    if !self.cfg.settings.keep_apps.contains(&n) {
+                        self.cfg.settings.keep_apps.push(n);
+                    }
+                    self.new_keep_name.clear();
+                }
+            });
+        });
+        ui.add_space(14.0);
+        theme::card(ui, |ui| {
+            ui.set_width(ui.available_width());
             widgets::section_title(ui, "Shortcuts");
             ui.add_space(6.0);
-            for (k, v) in [("Ctrl + B", "Start or end a boost"), ("Ctrl + 1 … 9", "Jump to a page"), ("Right-click a game", "More options")] {
+            for (k, v) in [("Ctrl + B", "Start or end a boost"), ("Ctrl + O", "Optimize: close background apps"), ("Ctrl + 1 … 9", "Jump to a page"), ("Right-click a game", "More options")] {
                 ui.horizontal(|ui| {
                     widgets::badge(ui, k, pal.a);
                     ui.label(RichText::new(v).color(TEXT_DIM));

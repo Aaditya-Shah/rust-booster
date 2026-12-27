@@ -41,9 +41,11 @@ pub fn snapshot(tick: u64) -> Snapshot {
     s.gpu_usage = Some(wave(t, 71.0, 12.0, 0.18, 0.5).clamp(0.0, 100.0));
     s.uptime_secs = 3 * 3600 + 27 * 60 + tick;
     s.os_label = "Linux (demo data)".into();
-    let procs: [(&str, f32, u64); 14] = [
+    let procs: [(&str, f32, u64); 16] = [
         ("NeonDrift", 38.0, 6200),
         ("chrome", 6.5, 1850),
+        ("chrome", 2.0, 620),
+        ("teams", 1.8, 870),
         ("discord", 2.1, 640),
         ("steamwebhelper", 1.4, 520),
         ("spotify", 1.1, 410),
@@ -63,7 +65,12 @@ pub fn snapshot(tick: u64) -> Snapshot {
         .map(|(i, (n, c, m))| ProcInfo {
             pid: 1200 + i as u32 * 137,
             name: n.to_string(),
-            exe: None,
+            exe: Some(std::path::PathBuf::from(match *n {
+                "explorer" => "C:/Windows/explorer.exe".to_string(),
+                "systemd" | "pipewire" => format!("/usr/lib/systemd/{n}"),
+                "NeonDrift" => "/games/NeonDrift/NeonDrift".to_string(),
+                _ => format!("/opt/{n}/{n}"),
+            })),
             cpu: (wave(t, *c, c * 0.3, 0.4, i as f32)).max(0.0),
             mem: m * MB,
         })

@@ -43,8 +43,10 @@ impl RustBooster {
                         if widgets::primary_button(ui, &label, pal, 150.0).clicked() && !self.boosting && !self.restoring {
                             if self.session.is_some() { self.end_boost() } else { self.request_boost(None) }
                         }
-                        if widgets::ghost_button(ui, &format!("{}  Clean memory", ic::BROOM)).clicked() {
-                            self.memory_action();
+                        let n = self.closable_now().len();
+                        let opt = if self.optimizing { format!("{}  Optimizing…", ic::SPINNER) } else { format!("{}  Optimize ({n})", ic::BROOM) };
+                        if widgets::ghost_button(ui, &opt).on_hover_text("Close background apps to free memory (Ctrl+O)").clicked() {
+                            self.open_optimize();
                         }
                         if widgets::ghost_button(ui, &format!("{}  Check latency", ic::WIFI_HIGH)).clicked() {
                             crate::netcheck::start(self.net.clone(), ui.ctx().clone());

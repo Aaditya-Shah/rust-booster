@@ -102,7 +102,8 @@ footer a:hover{color:var(--text)}
     <div class="card reveal"><div class="ico">🎮</div><h3>Your whole library</h3><p>Finds games from Steam, Epic Games, GOG and Heroic. Add anything else yourself. Favourites, search and play stats.</p></div>
     <div class="card reveal"><div class="ico">⚡</div><h3>One-click boost</h3><p>Per-game profiles choose what happens. The boost ends and restores itself when the game closes.</p></div>
     <div class="card reveal"><div class="ico">📈</div><h3>Live monitor</h3><p>CPU per core, memory, GPU load, temperatures, disks and network, with smooth live charts.</p></div>
-    <div class="card reveal"><div class="ico">🧹</div><h3>Memory clean-up</h3><p>Hands unused RAM back to the system before you play, on every OS.</p></div>
+    <div class="card reveal"><div class="ico">🧹</div><h3>One-click Optimize</h3><p>Closes background apps to free RAM, except the ones on your keep list, and shows how much it freed. Closable apps glow red so you can spot them.</p></div>
+    <div class="card reveal"><div class="ico">💾</div><h3>Memory clean-up</h3><p>Hands unused RAM back to the system before you play, on every OS.</p></div>
     <div class="card reveal"><div class="ico">📡</div><h3>Latency check</h3><p>Ping, jitter and loss to Cloudflare, Google, Steam, Epic and Xbox Live, with an S-to-D grade.</p></div>
     <div class="card reveal"><div class="ico">🚀</div><h3>Startup apps</h3><p>Stop apps from starting at sign-in, and turn them back on later. Nothing is deleted.</p></div>
     <div class="card reveal"><div class="ico">🎛️</div><h3>Gaming tweaks</h3><p>Game Mode, power plans, CPU governor, swappiness and more, each explained in plain English and undoable.</p></div>
@@ -174,7 +175,7 @@ footer a:hover{color:var(--text)}
 </div></footer>
 
 <script>
-const pages=[["games","Games"],["boost","Boost"],["dashboard","Dashboard"],["processes","Processes"],["memory","Memory"],["network","Network"],["startup","Startup apps"],["tweaks","Tweaks"],["activity","Activity"],["settings","Settings"]];
+const pages=[["optimize","Optimize"],["games","Games"],["boost","Boost"],["dashboard","Dashboard"],["processes","Processes"],["memory","Memory"],["network","Network"],["startup","Startup apps"],["tweaks","Tweaks"],["activity","Activity"],["settings","Settings"]];
 const tabs=document.getElementById('tabs'),img=document.getElementById('tourimg');
 let cur=0,timer;
 function show(i){cur=i;img.style.animation='none';img.offsetHeight;img.style.animation='';img.src='screenshots/'+pages[i][0]+'.png';img.alt=pages[i][1];[...tabs.children].forEach((t,j)=>t.classList.toggle('on',j===i));}

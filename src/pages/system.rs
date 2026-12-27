@@ -10,17 +10,42 @@ use egui_phosphor::regular as ic;
 impl RustBooster {
     // ---- Processes --------------------------------------------------------
     pub fn page_processes(&mut self, ui: &mut Ui) {
+        use crate::boost::ProcStatus;
         let pal = self.pal();
+        let keep = self.cfg.settings.keep_apps.clone();
+        let groups = self.closable_now();
+        let closable_mem: u64 = groups.iter().map(|g| g.mem).sum();
+        // Optimize banner
+        theme::card(ui, |ui| {
+            ui.set_width(ui.available_width());
+            ui.horizontal(|ui| {
+                let (r, _) = ui.allocate_exact_size(vec2(44.0, 44.0), Sense::hover());
+                ui.painter().rect_filled(r, CornerRadius::same(12), alpha(theme::BAD, 0.15));
+                ui.painter().text(r.center(), egui::Align2::CENTER_CENTER, ic::BROOM, FontId::proportional(22.0), theme::BAD);
+                ui.vertical(|ui| {
+                    ui.spacing_mut().item_spacing.y = 2.0;
+                    ui.label(RichText::new(format!("{} app{} can be closed", groups.len(), if groups.len() == 1 { "" } else { "s" })).font(FontId::new(16.0, theme::bold())).color(TEXT));
+                    ui.label(RichText::new(format!("They use {} of memory. Red rows are safe to close; system processes and apps you keep are protected.", fmt_bytes(closable_mem))).color(TEXT_DIM).size(12.5));
+                });
+                ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                    let label = if self.optimizing { format!("{}  Optimizing…", ic::SPINNER) } else { format!("{}  Optimize", ic::BROOM) };
+                    if widgets::primary_button(ui, &label, pal, 140.0).on_hover_text("Ctrl+O").clicked() {
+                        self.open_optimize();
+                    }
+                });
+            });
+        });
+        ui.add_space(12.0);
         ui.horizontal(|ui| {
             ui.add(
                 egui::TextEdit::singleline(&mut self.proc_search)
                     .hint_text(format!("{}  Filter by name or PID", ic::MAGNIFYING_GLASS))
-                    .desired_width(280.0)
+                    .desired_width(260.0)
                     .margin(Margin::symmetric(10, 8)),
             );
-            for (i, l) in ["Memory", "CPU", "Name"].iter().enumerate() {
+            for (i, l) in ["Memory", "CPU", "Name", "Closable first"].iter().enumerate() {
                 let sel = self.proc_sort == i as u8;
-                let b = egui::Button::new(RichText::new(format!("Sort: {l}")).color(if sel { Color32::WHITE } else { TEXT_DIM }))
+                let b = egui::Button::new(RichText::new(*l).color(if sel { Color32::WHITE } else { TEXT_DIM }))
                     .fill(if sel { alpha(pal.a, 0.35) } else { theme::CARD })
                     .corner_radius(CornerRadius::same(255));
                 if ui.add(b).clicked() {
@@ -38,32 +63,39 @@ impl RustBooster {
             .processes
             .iter()
             .filter(|p| q.is_empty() || p.name.to_lowercase().contains(&q) || p.pid.to_string() == q)
-            .cloned()
+            .map(|p| (p.clone(), crate::boost::status_of(p, &keep)))
             .collect();
         match self.proc_sort {
-            1 => list.sort_by(|a, b| b.cpu.partial_cmp(&a.cpu).unwrap_or(std::cmp::Ordering::Equal)),
-            2 => list.sort_by_key(|p| p.name.to_lowercase()),
+            1 => list.sort_by(|a, b| b.0.cpu.partial_cmp(&a.0.cpu).unwrap_or(std::cmp::Ordering::Equal)),
+            2 => list.sort_by_key(|p| p.0.name.to_lowercase()),
+            3 => list.sort_by_key(|p| (p.1 != ProcStatus::Closable, std::cmp::Reverse(p.0.mem))),
             _ => {}
         }
         let total_mem = self.snap.mem_total.max(1) as f32;
+        let mut keep_toggle: Option<(String, bool)> = None;
         card_frame().inner_margin(Margin::symmetric(8, 10)).show(ui, |ui| {
             ui.set_width(ui.available_width());
             let w = ui.available_width();
-            let cols = [w - 470.0, 70.0, 80.0, 110.0, 200.0];
-            ui.horizontal(|ui| {
-                for (i, h) in ["Name", "PID", "CPU", "Memory", ""].iter().enumerate() {
-                    ui.allocate_ui(vec2(cols[i], 20.0), |ui| {
-                        ui.add_space(8.0);
-                        ui.label(RichText::new(*h).size(12.0).color(TEXT_FAINT));
-                    });
+            let cols = [w - 600.0, 64.0, 70.0, 110.0, 110.0, 246.0];
+            {
+                let (hr, _) = ui.allocate_exact_size(vec2(w, 20.0), Sense::hover());
+                let mut x = hr.left() + 8.0;
+                for (i, h) in ["Name", "PID", "CPU", "Memory", "Status", ""].iter().enumerate() {
+                    ui.painter().text(egui::pos2(x, hr.center().y), egui::Align2::LEFT_CENTER, *h, FontId::proportional(12.0), TEXT_FAINT);
+                    x += if i == 0 { cols[0] - 8.0 } else { cols[i] };
                 }
-            });
+            }
             ui.separator();
             let row_h = 34.0;
             let mut act: Option<(u32, String, Option<Priority>)> = None;
-            for p in list.iter().take(400) {
+            for (p, st) in list.iter().take(400) {
+                let st = *st;
+                let closable = st == ProcStatus::Closable;
+                let heavy = p.mem > 500 * 1024 * 1024 || p.cpu > 15.0;
                 let (rect, resp) = ui.allocate_exact_size(vec2(w, row_h), Sense::hover());
-                if resp.hovered() {
+                if closable {
+                    ui.painter().rect_filled(rect, CornerRadius::same(8), alpha(theme::BAD, if resp.hovered() { 0.14 } else { 0.07 }));
+                } else if resp.hovered() {
                     ui.painter().rect_filled(rect, CornerRadius::same(8), theme::CARD_HI);
                 }
                 let mut x = rect.left() + 8.0;
@@ -73,12 +105,9 @@ impl RustBooster {
                     f(&mut c);
                     x += width;
                 };
-                let protected = crate::boost::is_protected(&p.name);
                 child(ui, cols[0] - 8.0, &mut |ui| {
-                    ui.add(egui::Label::new(RichText::new(&p.name).color(TEXT)).truncate());
-                    if protected {
-                        ui.label(RichText::new(ic::SHIELD_CHECK).color(TEXT_FAINT)).on_hover_text("System process, protected from boosts");
-                    }
+                    let col = if closable { theme::BAD } else { TEXT };
+                    ui.add(egui::Label::new(RichText::new(&p.name).color(col)).truncate());
                 });
                 child(ui, cols[1], &mut |ui| {
                     ui.label(RichText::new(p.pid.to_string()).color(TEXT_DIM).size(12.5));
@@ -90,14 +119,46 @@ impl RustBooster {
                     ui.vertical(|ui| {
                         ui.spacing_mut().item_spacing.y = 2.0;
                         ui.add_space(5.0);
-                        ui.label(RichText::new(fmt_bytes(p.mem)).color(TEXT_DIM).size(12.5));
+                        let mc = if closable && heavy { theme::BAD } else { TEXT_DIM };
+                        ui.label(RichText::new(fmt_bytes(p.mem)).color(mc).size(12.5));
                         ui.set_width(90.0);
-                        widgets::bar(ui, p.mem as f32 / total_mem * 4.0, alpha(pal.b, 0.8), 3.0);
+                        widgets::bar(ui, p.mem as f32 / total_mem * 4.0, if closable { theme::BAD } else { alpha(pal.b, 0.8) }, 3.0);
                     });
                 });
-                child(ui, cols[4], &mut |ui| {
-                    if resp.hovered() || ui.rect_contains_pointer(ui.max_rect()) {
-                        ui.menu_button(RichText::new(format!("{} Priority", ic::GAUGE)).size(12.5), |ui| {
+                child(ui, cols[4], &mut |ui| match st {
+                    ProcStatus::Closable => {
+                        widgets::badge(ui, if heavy { "Heavy · closable" } else { "Closable" }, theme::BAD);
+                    }
+                    ProcStatus::Kept => {
+                        widgets::badge(ui, "Kept", theme::INFO);
+                    }
+                    ProcStatus::System => {
+                        widgets::badge(ui, "System", TEXT_FAINT).on_hover_text("Part of your system. Rust Booster won't close it.");
+                    }
+                    ProcStatus::Me => {
+                        widgets::badge(ui, "Rust Booster", pal.a);
+                    }
+                });
+                child(ui, cols[5], &mut |ui| {
+                    if closable {
+                        let b = egui::Button::new(RichText::new(format!("{} Close", ic::X_CIRCLE)).size(12.5).color(Color32::WHITE))
+                            .fill(Color32::from_rgb(190, 52, 60))
+                            .corner_radius(CornerRadius::same(8));
+                        if ui.add(b).on_hover_text("Closes this app. Unsaved work in it will be lost.").clicked() {
+                            act = Some((p.pid, p.name.clone(), None));
+                        }
+                    }
+                    let hovered = resp.hovered() || ui.rect_contains_pointer(ui.max_rect());
+                    if hovered && matches!(st, ProcStatus::Closable | ProcStatus::Kept) {
+                        let kept = st == ProcStatus::Kept;
+                        let label = if kept { format!("{} Unkeep", ic::PUSH_PIN_SLASH) } else { format!("{} Keep", ic::PUSH_PIN) };
+                        if ui.small_button(label).on_hover_text("Apps you keep are never closed by Optimize").clicked() {
+                            keep_toggle = Some((crate::boost::norm_name(&p.name), !kept));
+                        }
+                    }
+                    if hovered && st != ProcStatus::Me {
+                        ui.menu_button(RichText::new(ic::GAUGE).size(13.0), |ui| {
+                            ui.label(RichText::new("Priority").size(12.0).color(TEXT_FAINT));
                             let cur = platform::get_priority(p.pid);
                             for pr in Priority::ALL {
                                 let mark = if Some(pr) == cur { ic::CHECK } else { " " };
@@ -107,9 +168,6 @@ impl RustBooster {
                                 }
                             }
                         });
-                        if !protected && ui.button(RichText::new(format!("{} End", ic::X_CIRCLE)).size(12.5).color(theme::BAD)).clicked() {
-                            act = Some((p.pid, p.name.clone(), None));
-                        }
                     }
                 });
             }
@@ -123,6 +181,18 @@ impl RustBooster {
                 }
             }
         });
+        if let Some((n, add)) = keep_toggle {
+            if add {
+                if !self.cfg.settings.keep_apps.contains(&n) {
+                    self.cfg.settings.keep_apps.push(n.clone());
+                }
+                self.toast(crate::config::LogKind::Info, format!("{n} is on your keep list. Optimize won't close it."));
+            } else {
+                self.cfg.settings.keep_apps.retain(|k| crate::boost::norm_name(k) != n);
+                self.toast(crate::config::LogKind::Info, format!("{n} is off your keep list."));
+            }
+            self.cfg.save();
+        }
     }
 
     // ---- Memory -----------------------------------------------------------
@@ -141,6 +211,11 @@ impl RustBooster {
                     let label = if self.mem_busy { format!("{}  Cleaning…", ic::SPINNER) } else { format!("{}  Clean memory", ic::BROOM) };
                     if widgets::primary_button(ui, &label, pal, 200.0).clicked() && !self.mem_busy {
                         self.memory_action();
+                    }
+                    ui.add_space(6.0);
+                    let n = self.closable_now().len();
+                    if widgets::ghost_button(ui, &format!("{}  Optimize: close {n} background app{}", ic::BROOM, if n == 1 { "" } else { "s" })).clicked() {
+                        self.open_optimize();
                     }
                     ui.add_space(6.0);
                     ui.label(RichText::new(platform::memory_clean_description()).color(TEXT_DIM).size(12.5));

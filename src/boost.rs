@@ -392,3 +392,145 @@ pub fn recover(mut s: BoostSession) -> Report {
     }
     rep
 }
+
+// ---- Optimize: which running apps are safe to close -------------------------
+
+#[derive(Clone, Copy, PartialEq, Eq, Debug)]
+pub enum ProcStatus {
+    /// Part of the operating system or desktop; never offered for closing.
+    System,
+    /// On the user's keep list.
+    Kept,
+    /// Rust Booster itself.
+    Me,
+    /// An ordinary app that can be closed safely.
+    Closable,
+}
+
+/// Folders that only hold operating-system programs.
+fn is_system_path(exe: &std::path::Path) -> bool {
+    let p = exe.to_string_lossy().to_lowercase().replace('\\', "/");
+    if cfg!(windows) {
+        p.starts_with("c:/windows/") || p.contains("/windowsapps/microsoft.windows")
+    } else if cfg!(target_os = "macos") {
+        p.starts_with("/system/") || p.starts_with("/usr/") || p.starts_with("/sbin/") || p.starts_with("/library/apple/")
+    } else {
+        p.starts_with("/usr/lib/systemd") || p.starts_with("/usr/libexec/") || p.starts_with("/usr/sbin/") || p.starts_with("/sbin/") || p.starts_with("/lib/") || p.starts_with("/usr/lib/xorg")
+    }
+}
+
+/// Desktop parts on Linux and macOS that live outside the system folders.
+const DESKTOP: &[&str] = &[
+    "gnome-shell", "gnome-session-binary", "gsd-", "kwin", "plasmashell", "ksmserver", "kded", "xfwm4", "xfce4-panel", "xfdesktop",
+    "mutter", "budgie", "cinnamon", "nautilus-desktop", "ibus", "fcitx", "xdg-desktop-portal", "at-spi", "gvfsd", "dconf", "polkit",
+    "nm-applet", "pulseaudio", "pipewire", "wireplumber", "bash", "zsh", "fish", "sh", "sshd", "tmux", "screen", "login",
+];
+
+pub fn status_of(p: &ProcInfo, keep: &[String]) -> ProcStatus {
+    let n = norm_name(&p.name);
+    if p.pid == std::process::id() || n == "rust-booster" || n == "rust booster" {
+        return ProcStatus::Me;
+    }
+    if is_protected(&n) || p.pid <= 4 {
+        return ProcStatus::System;
+    }
+    match &p.exe {
+        // No path usually means a kernel thread or another user's process we can't touch.
+        None => return ProcStatus::System,
+        Some(e) if is_system_path(e) => return ProcStatus::System,
+        _ => {}
+    }
+    if !cfg!(windows) && DESKTOP.iter().any(|d| if d.ends_with('-') { n.starts_with(d) } else { n == *d }) {
+        return ProcStatus::System;
+    }
+    if keep.iter().any(|k| norm_name(k) == n) {
+        return ProcStatus::Kept;
+    }
+    ProcStatus::Closable
+}
+
+/// One row per app name, summing all of its processes (browsers run many).
+#[derive(Clone, Debug)]
+pub struct AppGroup {
+    pub name: String,
+    pub pids: Vec<u32>,
+    pub mem: u64,
+    pub cpu: f32,
+}
+
+pub fn closable_groups(procs: &[ProcInfo], keep: &[String], game: Option<&Game>) -> Vec<AppGroup> {
+    let mut map: std::collections::BTreeMap<String, AppGroup> = Default::default();
+    for p in procs {
+        if status_of(p, keep) != ProcStatus::Closable {
+            continue;
+        }
+        if let Some(g) = game {
+            if matches_game(p, g) {
+                continue;
+            }
+        }
+        let key = norm_name(&p.name);
+        let e = map.entry(key).or_insert_with(|| AppGroup { name: p.name.clone(), pids: Vec::new(), mem: 0, cpu: 0.0 });
+        e.pids.push(p.pid);
+        e.mem += p.mem;
+        e.cpu += p.cpu;
+    }
+    let mut v: Vec<AppGroup> = map.into_values().collect();
+    v.sort_by(|a, b| b.mem.cmp(&a.mem));
+    v
+}
+
+/// Closes the chosen apps. Runs on a worker thread. Returns (closed names, failed names, MB freed).
+pub fn optimize(groups: Vec<AppGroup>) -> (Vec<String>, Vec<String>, u64) {
+    let before = available_mb();
+    let mut sys = sysinfo::System::new().expect("system info");
+    sys.refresh_processes(sysinfo::ProcessesToUpdate::All, true);
+    let (mut ok, mut failed) = (Vec::new(), Vec::new());
+    for g in groups {
+        let mut any = false;
+        let mut all = true;
+        for pid in &g.pids {
+            match sys.process(sysinfo::Pid::from_u32(*pid)) {
+                Some(p) => {
+                    if p.kill() {
+                        any = true;
+                    } else {
+                        all = false;
+                    }
+                }
+                None => any = true, // already gone
+            }
+        }
+        if any && all { ok.push(g.name) } else if any { ok.push(g.name) } else { failed.push(g.name) }
+    }
+    std::thread::sleep(std::time::Duration::from_millis(900));
+    let freed = available_mb().saturating_sub(before);
+    (ok, failed, freed)
+}
+
+#[cfg(all(test, unix))]
+mod tests {
+    use super::*;
+
+    #[test]
+    fn optimize_closes_a_normal_app_and_protects_system() {
+        // A copy of `sleep` outside system folders behaves like an ordinary app.
+        let dir = std::env::temp_dir().join("rb-opt-test");
+        let _ = std::fs::create_dir_all(&dir);
+        let exe = dir.join("demoapp");
+        std::fs::copy("/bin/sleep", &exe).unwrap();
+        let mut child = std::process::Command::new(&exe).arg("60").spawn().unwrap();
+        let pid = child.id();
+        let p = ProcInfo { pid, name: "demoapp".into(), exe: Some(exe.clone()), cpu: 0.0, mem: 1 };
+        assert_eq!(status_of(&p, &[]), ProcStatus::Closable);
+        assert_eq!(status_of(&p, &["demoapp".into()]), ProcStatus::Kept);
+        let sys = ProcInfo { pid: 1, name: "systemd".into(), exe: Some("/usr/lib/systemd/systemd".into()), cpu: 0.0, mem: 1 };
+        assert_eq!(status_of(&sys, &[]), ProcStatus::System);
+        let groups = closable_groups(&[p], &[], None);
+        assert_eq!(groups.len(), 1);
+        let (ok, failed, _) = optimize(groups);
+        assert_eq!(ok, vec!["demoapp".to_string()]);
+        assert!(failed.is_empty());
+        assert!(child.wait().is_ok());
+    }
+}

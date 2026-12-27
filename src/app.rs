@@ -103,6 +103,7 @@ pub enum Job {
     TweakUndone(String, Result<(), String>),
     MemCleaned(Result<String, String>, u64),
     Recovered(Report, Vec<boost::ClosedApp>),
+    Optimized(Vec<String>, Vec<String>, u64),
 }
 
 #[derive(Clone)]
@@ -158,6 +159,10 @@ pub struct RustBooster {
     pub style_dirty: bool,
     pub ctx: egui::Context,
     pub ticks_seen: u64,
+    pub optimize_open: bool,
+    pub optimize_skip: std::collections::HashSet<String>,
+    pub optimizing: bool,
+    pub new_keep_name: String,
 }
 
 impl RustBooster {
@@ -209,6 +214,10 @@ impl RustBooster {
             style_dirty: false,
             ctx: cc.egui_ctx.clone(),
             ticks_seen: 0,
+            optimize_open: false,
+            optimize_skip: Default::default(),
+            optimizing: false,
+            new_keep_name: String::new(),
         };
         app.cfg.log(LogKind::Info, format!("Rust Booster {} started on {}.", env!("CARGO_PKG_VERSION"), platform::OS_NAME));
         if crate::demo::enabled() {
@@ -217,6 +226,9 @@ impl RustBooster {
                 let mut n = app.net.lock().unwrap();
                 n.results = crate::demo::net_results();
                 n.finished_at = Some(crate::config::now() - 40);
+            }
+            if std::env::args().any(|a| a == "--demo-optimize") {
+                app.optimize_open = true;
             }
             if std::env::args().any(|a| a == "--demo-boost") {
                 let game = app.cfg.games.first().cloned();
@@ -495,6 +507,25 @@ impl RustBooster {
                     if !closed.is_empty() {
                         self.confirm = Some(Confirm::ReopenApps(closed));
                     }
+                    self.cfg.save();
+                }
+                Job::Optimized(ok, failed, freed) => {
+                    self.optimizing = false;
+                    self.cfg.apps_closed += ok.len() as u64;
+                    self.cfg.memory_freed_mb += freed;
+                    if !ok.is_empty() {
+                        self.cfg.log(LogKind::Change, format!("Optimize closed {} app(s): {}.", ok.len(), ok.join(", ")));
+                    }
+                    if !failed.is_empty() {
+                        self.cfg.log(LogKind::Warning, format!("Couldn't close: {}. They may need admin rights.", failed.join(", ")));
+                    }
+                    let msg = if ok.is_empty() {
+                        "Optimize couldn't close any apps.".to_string()
+                    } else {
+                        format!("Optimized: closed {} app(s) and freed about {}.", ok.len(), fmt_mb(freed))
+                    };
+                    self.toast(if ok.is_empty() { LogKind::Warning } else { LogKind::Change }, msg);
+                    self.monitor.force.store(true, std::sync::atomic::Ordering::Relaxed);
                     self.cfg.save();
                 }
                 Job::Log(k, t) => self.cfg.log(k, t),
@@ -939,10 +970,10 @@ impl RustBooster {
     }
 
     fn shortcuts(&mut self, ctx: &egui::Context) {
-        if self.confirm.is_some() || self.edit_profile.is_some() {
+        if self.confirm.is_some() || self.edit_profile.is_some() || self.optimize_open {
             return;
         }
-        let (mut goto, mut boost) = (None, false);
+        let (mut goto, mut boost, mut optimize) = (None, false, false);
         ctx.input(|i| {
             if i.modifiers.command {
                 let keys = [Key::Num1, Key::Num2, Key::Num3, Key::Num4, Key::Num5, Key::Num6, Key::Num7, Key::Num8, Key::Num9];
@@ -954,13 +985,123 @@ impl RustBooster {
                 if i.key_pressed(Key::B) {
                     boost = true;
                 }
+                if i.key_pressed(Key::O) {
+                    optimize = true;
+                }
             }
         });
         if let Some(p) = goto {
             self.go(p);
         }
+        if optimize {
+            self.open_optimize();
+        }
         if boost && !self.boosting && !self.restoring {
             if self.session.is_some() { self.end_boost() } else { self.request_boost(None) }
+        }
+    }
+}
+
+pub fn fmt_mb(mb: u64) -> String {
+    if mb >= 1024 { format!("{:.1} GB", mb as f64 / 1024.0) } else { format!("{mb} MB") }
+}
+
+impl RustBooster {
+    pub fn open_optimize(&mut self) {
+        if self.optimizing {
+            return;
+        }
+        self.optimize_skip.clear();
+        self.optimize_open = true;
+    }
+
+    pub fn closable_now(&self) -> Vec<boost::AppGroup> {
+        let game = self.session.as_ref().and_then(|s| s.game.as_ref());
+        boost::closable_groups(&self.snap.processes, &self.cfg.settings.keep_apps, game)
+    }
+
+    fn optimize_ui(&mut self, ctx: &egui::Context) {
+        if !self.optimize_open {
+            return;
+        }
+        let pal = self.pal();
+        let groups = self.closable_now();
+        let chosen: Vec<&boost::AppGroup> = groups.iter().filter(|g| !self.optimize_skip.contains(&boost::norm_name(&g.name))).collect();
+        let total: u64 = chosen.iter().map(|g| g.mem).sum();
+        let mut go = false;
+        let mut close = false;
+        let mut keep_add: Option<String> = None;
+        let frame = egui::Frame::new().fill(theme::CARD).stroke(Stroke::new(1.0, BORDER)).corner_radius(CornerRadius::same(18)).inner_margin(Margin::same(24));
+        let resp = egui::Modal::new(Id::unique("optimize")).frame(frame).backdrop_color(Color32::from_black_alpha(170)).show(ctx, |ui| {
+            ui.set_width(520.0);
+            ui.horizontal(|ui| {
+                ui.label(RichText::new(ic::BROOM).size(26.0).color(pal.a));
+                ui.vertical(|ui| {
+                    ui.label(RichText::new("Optimize").font(FontId::new(20.0, theme::bold())).color(TEXT));
+                    ui.label(RichText::new("Close background apps to free memory. System processes and apps on your keep list are never touched.").color(TEXT_DIM).size(13.0));
+                });
+            });
+            ui.add_space(10.0);
+            if groups.is_empty() {
+                widgets::empty_state(ui, ic::CHECK_CIRCLE, "Nothing to close", "Only system processes and apps you keep are running.");
+            } else {
+                egui::ScrollArea::vertical().max_height(300.0).show(ui, |ui| {
+                    for g in &groups {
+                        let key = boost::norm_name(&g.name);
+                        let mut on = !self.optimize_skip.contains(&key);
+                        ui.horizontal(|ui| {
+                            if ui.checkbox(&mut on, "").changed() {
+                                if on { self.optimize_skip.remove(&key); } else { self.optimize_skip.insert(key.clone()); }
+                            }
+                            let heavy = g.mem > 500 * 1024 * 1024;
+                            ui.label(RichText::new(&g.name).color(if on { theme::BAD } else { TEXT_DIM }));
+                            if g.pids.len() > 1 {
+                                ui.label(RichText::new(format!("×{}", g.pids.len())).size(11.5).color(TEXT_FAINT));
+                            }
+                            ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                                if ui.small_button(format!("{} Keep", ic::PUSH_PIN)).on_hover_text("Never close this app").clicked() {
+                                    keep_add = Some(key.clone());
+                                }
+                                ui.label(RichText::new(crate::monitor::fmt_bytes(g.mem)).color(if heavy { theme::BAD } else { TEXT_DIM }));
+                            });
+                        });
+                    }
+                });
+                ui.add_space(6.0);
+                widgets::faint(ui, "Unsaved work in these apps will be lost. Untick anything you're using.");
+            }
+            ui.add_space(14.0);
+            ui.horizontal(|ui| {
+                ui.with_layout(egui::Layout::right_to_left(egui::Align::Center), |ui| {
+                    if !chosen.is_empty() {
+                        let label = format!("{}  Close {} app{} · free ~{}", ic::BROOM, chosen.len(), if chosen.len() == 1 { "" } else { "s" }, crate::monitor::fmt_bytes(total));
+                        if widgets::primary_button(ui, &label, pal, 200.0).clicked() {
+                            go = true;
+                        }
+                    }
+                    if widgets::ghost_button(ui, "Cancel").clicked() {
+                        close = true;
+                    }
+                });
+            });
+        });
+        if let Some(k) = keep_add {
+            if !self.cfg.settings.keep_apps.contains(&k) {
+                self.cfg.settings.keep_apps.push(k.clone());
+                self.cfg.save();
+                self.toast(LogKind::Info, format!("{k} is on your keep list now."));
+            }
+        }
+        if go {
+            let selected: Vec<boost::AppGroup> = chosen.into_iter().cloned().collect();
+            self.optimize_open = false;
+            self.optimizing = true;
+            self.spawn(move || {
+                let (ok, failed, freed) = boost::optimize(selected);
+                Job::Optimized(ok, failed, freed)
+            });
+        } else if close || resp.should_close() {
+            self.optimize_open = false;
         }
     }
 }
@@ -1036,6 +1177,7 @@ impl eframe::App for RustBooster {
             });
 
         self.profile_editor(&ctx);
+        self.optimize_ui(&ctx);
         self.confirm_ui(&ctx);
         self.toasts_ui(&ctx);
     }
