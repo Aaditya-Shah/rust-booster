@@ -13,7 +13,7 @@
 ![Platforms](https://img.shields.io/badge/platforms-Windows%20%7C%20Linux%20%7C%20macOS-60a5fa)
 [![Stars](https://img.shields.io/github/stars/Aaditya-Shah/rust-booster?style=social)](https://github.com/Aaditya-Shah/rust-booster/stargazers)
 
-**🎉 Rust Booster 0.2.0 is out for Windows, Linux and macOS, now with crash-safe restore, and there's an app for Android and iPhone too. [Get it here](https://github.com/Aaditya-Shah/rust-booster/releases/tag/v0.2.0).**
+**🎉 Rust Booster 0.3.0 is out for Windows, Linux and macOS, now with one-click Optimize to free RAM, and there's an app for Android and iPhone too. [Get it here](https://github.com/Aaditya-Shah/rust-booster/releases/tag/v0.3.0).**
 
 [**Download**](#download) · [**Website**](https://skillaaditya.me/rust-booster/) · [**Features**](#features) · [**Screenshots**](#screenshots)
 
